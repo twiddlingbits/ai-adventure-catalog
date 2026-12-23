@@ -15,7 +15,7 @@ The [engine repository](https://github.com/twiddlingbits/ai-adventure) maintains
 
 ## Check and play locally
 
-Use Node.js 24 or newer. In a trusted checkout, install the locked [AI Adventure npm package](https://www.npmjs.com/package/@twiddlingbits/ai-adventure) and run the offline checks. This works without cloning the engine or website.
+Use Node.js 24 or newer. In a trusted checkout, install the locked [AI Adventure npm package](https://www.npmjs.com/package/ai-adventure) and run the offline checks. This works without cloning the engine or website.
 
 ```sh
 npm ci --ignore-scripts
