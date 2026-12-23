@@ -1,0 +1,128 @@
+import { lstatSync, readFileSync, readdirSync } from "node:fs";
+import { join, resolve } from "node:path";
+import { prepare, replay } from "@twiddlingbits/ai-adventure";
+
+const engines = ["classic", "thinking"];
+const identifier = /^[a-z][a-z0-9-]{0,39}$/;
+const reserved = /^(?:constructor|con|prn|aux|nul|com\d|lpt\d)(?:\.|$)/;
+const testName = /^[a-z0-9][a-z0-9-]{0,58}\.json$/;
+const classicCase = /^[a-z0-9][a-z0-9-]{0,58}\.case\.json$/;
+
+function check(condition, message) {
+  if (!condition) throw Error(message);
+}
+
+function directory(path) {
+  check(lstatSync(path).isDirectory(), "Expected a directory without links");
+  return readdirSync(path);
+}
+
+function read(path, limit, budget) {
+  const info = lstatSync(path);
+  check(info.isFile() && info.nlink === 1, "Expected a regular file without links");
+  check(info.size > 0 && info.size <= limit, "File must contain 1 to " + limit + " bytes");
+  budget.bytes += info.size;
+  check(budget.bytes <= 128 * 1024 * 1024, "Catalog exceeds 128 MiB");
+  if (path.endsWith(".webp")) return;
+  const text = new TextDecoder("utf-8", { fatal: true }).decode(readFileSync(path));
+  check(text.trim() && !/[\r\0]/.test(text), "Use nonempty UTF-8 text with LF line endings");
+  if (path.endsWith(".json")) return JSON.parse(text);
+}
+
+async function validateGame(root, engine, name, seen, budget) {
+  const path = join(root, engine, name);
+  const classic = engine === "classic";
+  const permitted = new Set(["cover.webp", "tests", "NOTES.md", "ART-PROMPTS.md",
+    ...(classic ? ["adventure.json"] : ["listing.json", "module.md", "images"])]);
+  const entries = directory(path);
+  check(entries.includes("tests"), "Include a tests folder");
+  check(classic ? entries.includes("adventure.json") : entries.includes("listing.json") && entries.includes("module.md"),
+    "Missing adventure source");
+  let adventure;
+  let images = [];
+  for (const file of entries) {
+    check(permitted.has(file), "Unexpected file or folder " + file);
+    if (file === "tests") continue;
+    if (file === "images") {
+      images = directory(join(path, file));
+      check(images.includes("images.json") && images.length <= 65, "Expected images.json and at most 64 pictures");
+      for (const image of images) {
+        check(!reserved.test(image) && (image === "images.json" || /^[a-z0-9][a-z0-9-]{0,58}\.webp$/.test(image)),
+          "Unexpected picture file " + image);
+        read(join(path, file, image), image === "images.json" ? 65_536 : 4 * 1024 * 1024, budget);
+      }
+    } else {
+      const limit = file === "cover.webp" ? 4 * 1024 * 1024 : file === "adventure.json" ? 4_000_000 : 65_536;
+      const value = read(join(path, file), limit, budget);
+      if (file === "adventure.json") adventure = value;
+    }
+  }
+
+  const tests = directory(join(path, "tests"));
+  check(tests.length > 0 && tests.length <= 64, "Include 1 to 64 test files");
+  const cases = new Map();
+  for (const file of tests) {
+    const allowed = classic ? classicCase.test(file) || ["movement.json", "commands.json"].includes(file)
+      : testName.test(file) || file === "rehearsal.md";
+    check(allowed && !reserved.test(file), "Unexpected test file " + file);
+    const data = read(join(path, "tests", file), 1_000_000, budget);
+    if (file.endsWith(".json")) check(data && typeof data === "object" && Object.keys(data).length, "Empty test " + file);
+    if (classicCase.test(file)) {
+      check(Array.isArray(data.turns) && data.turns.length, "Missing turns in " + file);
+      cases.set(file, data);
+    }
+  }
+  check(!classic || cases.size, "Include a nonempty Classic .case.json test");
+
+  // Only regular, bounded source files reach the toolkit. A scenario never supplies code.
+  const { id, files } = prepare(path, engine);
+  check(identifier.test(id) && !reserved.test(id) && !seen.has(id), "Invalid or duplicate story ID " + id);
+  seen.add(id);
+  for (const image of images) check(files.has("images/" + image), "Unused picture " + image);
+  for (const [file, data] of cases) {
+    try { await replay(adventure, data); }
+    catch (error) { throw Error(file + " " + error.message); }
+  }
+  return cases.size;
+}
+
+export async function validate(root) {
+  const names = directory(root);
+  for (const name of ["catalog.json", ...engines]) {
+    check(names.includes(name) && names.filter(n => n.toLowerCase() === name).length === 1,
+      "Missing or incorrectly capitalized " + name);
+  }
+  const budget = { bytes: 0 };
+  const selection = read(join(root, "catalog.json"), 65_536, budget);
+  check(selection && Object.keys(selection).length === 2 && engines.every(engine => Array.isArray(selection[engine])),
+    "Expected classic and thinking lists in catalog.json");
+  let cases = 0;
+  for (const engine of engines) {
+    const list = selection[engine];
+    const folders = directory(join(root, engine));
+    check(list.length <= 128 && list.length === new Set(list).size && list.length === folders.length,
+      "List each " + engine + " folder exactly once");
+    const seen = new Set();
+    for (const name of list) {
+      check(typeof name === "string" && identifier.test(name) && !reserved.test(name) && folders.includes(name),
+        "Invalid or missing " + engine + " folder in catalog.json");
+      try { cases += await validateGame(root, engine, name, seen, budget); }
+      catch (error) { throw Error(engine + "/" + name + " " + error.message); }
+    }
+  }
+  check(selection.classic.length + selection.thinking.length, "Empty catalog");
+  return { classic: selection.classic.length, thinking: selection.thinking.length, cases };
+}
+
+if (import.meta.main) {
+  try {
+    check(process.argv.length <= 3, "Expected at most one catalog directory");
+    const summary = await validate(resolve(process.argv[2] ?? "."));
+    console.log(`Validated ${summary.classic} Classic and ${summary.thinking} Thinking games. Passed ${summary.cases} Classic cases.`);
+    console.log("Rehearse Thinking scenarios separately with a Game Master.");
+  } catch (error) {
+    // Keep candidate text on one log line, including on GitHub Actions.
+    console.error("Catalog check failed " + JSON.stringify(error.message.slice(0, 500)));
+    process.exitCode = 1;
+  }
+}
