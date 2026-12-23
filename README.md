@@ -1,6 +1,6 @@
 # AI Adventure catalog
 
-This is the public source collection for [Take a Lantern](https://www.takealantern.com/). **Expect spoilers.** The story files include solutions, private Game Master directions and test scenarios. To discover a story as a player, start on the website.
+This repository holds adventure source files, artwork and playtests for [Take a Lantern](https://www.takealantern.com/). **Expect spoilers.** The story files include solutions, private Game Master directions and test scenarios. To discover a story as a player, start on the website.
 
 [catalog.json](catalog.json) lists the source folders in display order. A story can appear in both engines. Classic checks actions against JSON rules. Thinking gives the Game Master a Markdown module and a private notebook.
 
@@ -11,9 +11,11 @@ This is the public source collection for [Take a Lantern](https://www.takealante
 | The Dragon’s Small Lair | | [Module](thinking/the-dragons-small-lair/) |
 | Telling the Bees | | [Module](thinking/telling-the-bees/) |
 
+The [engine repository](https://github.com/twiddlingbits/ai-adventure) maintains the toolkit and Markdown author guides. The [website](https://github.com/twiddlingbits/take-a-lantern) builds a reviewed revision of this catalog using a published toolkit version. Merging a story here does not deploy it.
+
 ## Check and play locally
 
-Use Node.js 24 or newer. In a trusted checkout, install the locked [AI Adventure toolkit](https://github.com/twiddlingbits/ai-adventure/releases/tag/v0.3.0) and run the offline checks.
+Use Node.js 24 or newer. In a trusted checkout, install the locked [AI Adventure npm package](https://www.npmjs.com/package/@twiddlingbits/ai-adventure) and run the offline checks. This works without cloning the engine or website.
 
 ```sh
 npm ci --ignore-scripts
@@ -68,6 +70,10 @@ npm run validate -- ../candidate
 Review the exact commit, including the diff, story permissions, cover, public opening, saved-game compatibility and playtest evidence. Never install dependencies or run scripts from the candidate. The [pull request workflow](.github/workflows/catalog.yml) uses a read-only token, installs from the base lockfile and checks the proposed merge data. Protect workflow changes with human review.
 
 Merging changes the source catalog and runs all validation checks again. The website pins a reviewed catalog revision and promotes it separately. Retain the previous pin for rollback. Serve player-visible assets only. Keep rules, modules and answer keys out of the browser bundle.
+
+## Validator upgrades
+
+Game-only changes keep the existing npm pin. Maintainers can update the validator after a matching npm and GitHub release, separately from any public story submission. Commit the exact version and lockfile together. Check all games and coordinate the website dependency update before submitting a story that uses a new feature. See [AGENTS.md](AGENTS.md) for repository boundaries.
 
 ## Credits and license
 
