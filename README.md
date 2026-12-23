@@ -13,7 +13,7 @@ This is the public source collection for [Take a Lantern](https://www.takealante
 
 ## Check and play locally
 
-Use Node.js 24 or newer. In a trusted checkout, install the locked [AI Adventure toolkit](https://github.com/twiddlingbits/ai-adventure/releases/tag/v0.2.0) and run the offline checks.
+Use Node.js 24 or newer. In a trusted checkout, install the locked [AI Adventure toolkit](https://github.com/twiddlingbits/ai-adventure/releases/tag/v0.2.1) and run the offline checks.
 
 ```sh
 npm ci --ignore-scripts
@@ -67,7 +67,7 @@ npm run validate -- ../candidate
 
 Review the exact commit, including the diff, story permissions, cover, public opening, saved-game compatibility and playtest evidence. Never install dependencies or run scripts from the candidate. The [pull request workflow](.github/workflows/catalog.yml) uses a read-only token, installs from the base lockfile and checks the proposed merge data. Protect workflow changes with human review.
 
-Merging changes the source catalog. The website pins a reviewed catalog revision and promotes it separately. Retain the previous pin for rollback. Serve player-visible assets only. Keep rules, modules and answer keys out of the browser bundle.
+Merging changes the source catalog and runs all validation checks again. The website pins a reviewed catalog revision and promotes it separately. Retain the previous pin for rollback. Serve player-visible assets only. Keep rules, modules and answer keys out of the browser bundle.
 
 ## Credits and license
 

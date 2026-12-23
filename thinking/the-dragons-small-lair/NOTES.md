@@ -1,6 +1,6 @@
 # The Dragon’s Small Lair · author playtest notes
 
-This is the [Thinking module](module.md) for the [Classic puzzle](../../../classic/test/one-heartbeat/adventure.json). The challenge is working out where and when to strike. The player can find the path and sword immediately. The public cover shows neither the solution nor the ending.
+This is the [Thinking module](module.md) for the [Classic puzzle](https://github.com/twiddlingbits/ai-adventure/blob/4b2e329cc606440931966047ba4bae963e091839/adventures/classic/test/one-heartbeat/adventure.json). The challenge is working out where and when to strike. The player can find the path and sword immediately. The public cover shows neither the solution nor the ending.
 
 ## What the port taught us
 
