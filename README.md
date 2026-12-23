@@ -13,7 +13,7 @@ This is the public source collection for [Take a Lantern](https://www.takealante
 
 ## Check and play locally
 
-Use Node.js 24 or newer. In a trusted checkout, install the locked [AI Adventure toolkit](https://github.com/twiddlingbits/ai-adventure/releases/tag/v0.2.1) and run the offline checks.
+Use Node.js 24 or newer. In a trusted checkout, install the locked [AI Adventure toolkit](https://github.com/twiddlingbits/ai-adventure/releases/tag/v0.3.0) and run the offline checks.
 
 ```sh
 npm ci --ignore-scripts
