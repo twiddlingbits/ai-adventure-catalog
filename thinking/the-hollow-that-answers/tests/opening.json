@@ -1,0 +1,36 @@
+{
+  "location": "Survey hut",
+  "description": "A brass lamp and a field notebook are beside the stove. Bars cover the shaft. Daylight fades a few steps into the east tunnel.",
+  "exits": [
+    {
+      "label": "East into the tunnel",
+      "marker": "east-tunnel"
+    }
+  ],
+  "inventory": [],
+  "objective": "Bring the sunstone back to the survey hut",
+  "optionalObjectives": [],
+  "image": "hut.webp",
+  "visibleObjects": [
+    {
+      "name": "Brass lamp (unlit, 20/20)",
+      "image": "lamp.webp"
+    },
+    {
+      "name": "Field notebook",
+      "image": "notebook.webp"
+    },
+    {
+      "name": "Oil drum",
+      "image": "drum.webp"
+    },
+    {
+      "name": "Barred shaft",
+      "image": "grate.webp"
+    },
+    {
+      "name": "Expedition register",
+      "image": "register.webp"
+    }
+  ]
+}

@@ -1,6 +1,8 @@
 {
   "scene": {
     "location": "Old orchard",
+    "objective": "Bring Tam’s bees home and tell them he has died",
+    "optionalObjectives": [],
     "image": "orchard.webp",
     "description": "The pear branch is bare. The rusty bolt is within reach.",
     "visibleObjects": [

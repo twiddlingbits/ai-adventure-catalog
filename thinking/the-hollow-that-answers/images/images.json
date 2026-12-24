@@ -1,34 +1,5 @@
 {
   "theme": "storybook",
-  "opening": {
-    "image": "hut.webp",
-    "exitMarkers": [
-      "east-tunnel"
-    ],
-    "visibleObjects": [
-      {
-        "name": "Brass lamp (unlit, 20/20)",
-        "image": "lamp.webp"
-      },
-      {
-        "name": "Field notebook",
-        "image": "notebook.webp"
-      },
-      {
-        "name": "Oil drum",
-        "image": "drum.webp"
-      },
-      {
-        "name": "Barred shaft",
-        "image": "grate.webp"
-      },
-      {
-        "name": "Expedition register",
-        "image": "register.webp"
-      }
-    ],
-    "inventory": []
-  },
   "images": [
     {
       "file": "hut.webp",

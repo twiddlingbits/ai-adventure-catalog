@@ -1,0 +1,28 @@
+{
+  "location": "The dragon’s lair",
+  "description": "A black dragon sleeps on a mountain of coins. A rocky path climbs the left wall to a high ledge.",
+  "exits": [
+    {
+      "label": "Climb the rocky path",
+      "marker": "rocky-path"
+    }
+  ],
+  "inventory": [],
+  "objective": "Slay the armored dragon",
+  "optionalObjectives": [],
+  "image": "lair.webp",
+  "visibleObjects": [
+    {
+      "name": "Long sword",
+      "image": "sword.webp"
+    },
+    {
+      "name": "Purse of gold",
+      "image": "gold.webp"
+    },
+    {
+      "name": "Sleeping dragon",
+      "image": "sleeping.webp"
+    }
+  ]
+}

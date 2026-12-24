@@ -1,15 +1,5 @@
 {
   "theme": "storybook",
-  "opening": {
-    "image": "lair.webp",
-    "exitMarkers": ["rocky-path"],
-    "visibleObjects": [
-      {"name": "Long sword", "image": "sword.webp"},
-      {"name": "Purse of gold", "image": "gold.webp"},
-      {"name": "Sleeping dragon", "image": "sleeping.webp"}
-    ],
-    "inventory": []
-  },
   "images": [
     {
       "file": "lair.webp", "kind": "location",

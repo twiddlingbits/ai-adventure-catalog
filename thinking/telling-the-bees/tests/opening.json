@@ -1,0 +1,32 @@
+{
+  "location": "Tam’s kitchen",
+  "description": "Embers glow in the stove. Tam’s almanac lies open. The key hangs by the door and a cold smoker sits on the hob.",
+  "exits": [
+    {
+      "label": "South to the bee yard",
+      "marker": "yard-door"
+    }
+  ],
+  "inventory": [],
+  "objective": "Bring Tam’s bees home and tell them he has died",
+  "optionalObjectives": [],
+  "image": "kitchen.webp",
+  "visibleObjects": [
+    {
+      "name": "Almanac",
+      "image": "almanac.webp"
+    },
+    {
+      "name": "Iron door key",
+      "image": "key.webp"
+    },
+    {
+      "name": "Cold smoker",
+      "image": "smoker.webp"
+    },
+    {
+      "name": "Iron stove",
+      "image": "stove.webp"
+    }
+  ]
+}

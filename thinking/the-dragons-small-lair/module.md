@@ -1,6 +1,6 @@
 # The Dragon's Small Lair
 
-## Opening for the player
+## Opening
 
 You wake with a gold coin stuck to your cheek. The face on it looks worried.
 
@@ -10,22 +10,13 @@ You get off the tail.
 
 The black dragon snores on. Behind its head, a narrow path zigzags up the cave wall to a jutting ledge.
 
-## Private directions
+## Running the adventure
 
 Run a classic text adventure. Be dry, vivid and brief. Measure danger in breaths. Give the player the evidence and leave the aim to them. The dragon has a cat’s interest in small moving things. It never speaks.
 
 ### Starting scene
 
-```json
-{
-  "location": "The dragon’s lair",
-  "description": "A black dragon sleeps on a mountain of coins. A rocky path climbs the left wall to a high ledge.",
-  "exits": ["Climb the rocky path"],
-  "inventory": [],
-  "objective": "Slay the armored dragon",
-  "optionalObjectives": []
-}
-```
+Start on the floor of the dragon’s lair, empty-handed. The goal is to slay the armored dragon. Show the long sword, the split purse of gold and the sleeping dragon. The only way up is the rocky path on the left wall. Keep the joke about the tail.
 
 ### The hoard
 
@@ -33,7 +24,7 @@ There is one cave with four positions. Start on the floor. The player can explor
 
 The long sword and purse of gold are the only things the player can carry. On examination the sword has a point as fine as a needle, but the blade would snap against a scale. The coins bear the face of a very worried king. Bronze plates overlap from the dragon’s snout to the tip of its tail. Even its eyelids are armored.
 
-From above, the hoard and anything left there are visible but beyond reach. Keep floor items in view, marked “below”. Dropping anything from the path, the ledge or midair sends it all the way to the floor. Never fetch, draw or swap in a tool the player left behind.
+From the path, ledge or air the hoard is far below. Leave anything on the floor out of the nearby objects and the player’s inventory. Keep what the player carried up in their inventory. When they return to the floor, show the things still lying there again. Dropping anything from the path, the ledge or midair sends it all the way to the floor. Never fetch, draw or swap in a tool the player left behind.
 
 ### The climb
 

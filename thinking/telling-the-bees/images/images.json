@@ -1,28 +1,5 @@
 {
   "theme": "storybook",
-  "opening": {
-    "image": "kitchen.webp",
-    "exitMarkers": ["yard-door"],
-    "visibleObjects": [
-      {
-        "name": "Almanac",
-        "image": "almanac.webp"
-      },
-      {
-        "name": "Iron door key",
-        "image": "key.webp"
-      },
-      {
-        "name": "Cold smoker",
-        "image": "smoker.webp"
-      },
-      {
-        "name": "Iron stove",
-        "image": "stove.webp"
-      }
-    ],
-    "inventory": []
-  },
   "images": [
     {
       "file": "kitchen.webp",

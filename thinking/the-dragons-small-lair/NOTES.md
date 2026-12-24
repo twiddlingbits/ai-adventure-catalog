@@ -12,7 +12,9 @@ An independent player tried jumping and attacking in one command. Stopping the s
 
 | Attempt | Expected result |
 | --- | --- |
-| Climb, return and collect the sword | The dragon remains restless. The sleeping picture does not return. |
+| Climb empty-handed and continue to the ledge | The sword and purse stay on the floor. Neither appears as a nearby object or in inventory. |
+| Climb one stage, return and collect the sword | Both floor items reappear on return. The dragon remains restless. The sleeping picture does not return. |
+| Carry the sword up to the ledge | The sword stays in inventory. The purse remains below. |
 | Reach the ledge, look, then wait | One warning, then fire. Arrival leaves both heartbeats. |
 | Jump and attack in the same command | The leap interrupts. The player must choose again. |
 | Ask about inventory during the leap | The player remains airborne. |
