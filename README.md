@@ -57,6 +57,8 @@ In your private working copy, put `OPENAI_API_KEY=your-key-here` in a file named
 - Thinking requires `listing.json` with a public title, a prose `module.md` for the Game Master and scenarios in `tests/rehearsal.md` or `tests/name.json`. Optional illustrations use `images/images.json` and up to 64 referenced WebP files. The illustration set can total 24 MiB.
 - Both formats allow `cover.webp`, `NOTES.md` and `ART-PROMPTS.md`. Each WebP can be up to 4 MiB. Use 1–64 test files, at most 1,000,000 bytes each. Other text files are limited to 65,536 bytes. The catalog allows up to 128 games per engine and 128 MiB of data in total.
 
+For generated art, [keep a prompt history](https://github.com/twiddlingbits/ai-adventure/blob/main/authoring/thinking/ILLUSTRATIONS.md#keep-a-prompt-history) in `ART-PROMPTS.md` next to your adventure. Append each revision, its references and the independent visual check. Check for private details before sharing this public source. Prompt history stays out of playable builds.
+
 ## Review a contribution
 
 Keep the trusted base checkout separate from the proposed merge. Run these commands **from the trusted base**. The first check compares committed Git trees and rejects changes outside the data paths and executable or linked game files. The validator can also read an extracted source directory without Git.
