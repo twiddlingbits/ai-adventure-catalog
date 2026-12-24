@@ -69,7 +69,7 @@ test("duplicate story IDs are rejected even in different folders", async t => {
   await assert.rejects(validate(root), /duplicate story ID/);
 });
 
-test("Thinking requires real scenario data and a valid public opening", async t => {
+test("Thinking accepts freeform GM notes and requires a listing title and scenario data", async t => {
   const { root, folder } = candidate(t);
   const source = join("thinking", folder);
   const game = join(root, "thinking", folder);
@@ -80,6 +80,8 @@ test("Thinking requires real scenario data and a valid public opening", async t 
   await assert.rejects(validate(root), /nonempty UTF-8/);
   writeFileSync(join(game, "tests", "rehearsal.md"), "Check that the lamp loses oil after a step.");
   assert.equal((await validate(root)).thinking, 1);
-  writeFileSync(join(game, "module.md"), "# Draft\n## Private directions\nSpoilers.");
-  await assert.rejects(validate(root), /public\/private/);
+  writeFileSync(join(game, "module.md"), "Open beside the cave. Keep the way out a secret.");
+  assert.equal((await validate(root)).thinking, 1);
+  writeFileSync(join(game, "listing.json"), JSON.stringify({id:"draft",description:"A dark cave."}));
+  await assert.rejects(validate(root), /title/);
 });

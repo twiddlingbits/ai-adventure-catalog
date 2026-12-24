@@ -22,7 +22,7 @@ npm ci --ignore-scripts
 npm test
 ```
 
-The checks validate both formats and replay every Classic `.case.json` file. Thinking checks the module, opening scene and picture references. Rehearse the scenarios in its `tests/` folder separately to judge the story and the Game Master's decisions.
+The checks validate both formats and replay every Classic `.case.json` file. Thinking checks the listing, module size and picture references. Rehearse the opening and the scenarios in its `tests/` folder separately to judge the story and the Game Master's decisions.
 
 ### Use your coding assistant as Game Master
 
@@ -40,7 +40,7 @@ Open the printed address. Leave the preview running. Ask your coding assistant t
 
 ### Use paid OpenAI calls
 
-In your private working copy, put `OPENAI_API_KEY=your-key-here` in a file named `.env` beside the story file. Supply the key locally. Run `npm exec --offline -- ai-adventure play --openai` there. The npm flag prevents package fetching. **The preview sends story context and moves to OpenAI and incurs API charges.** Each preview process allows up to 100 model requests. A move can use several. Restarting resets the limit.
+In your private working copy, put `OPENAI_API_KEY=your-key-here` in a file named `.env` beside the story file. Supply the key locally. Run `npm exec --offline -- ai-adventure play --openai` there. The npm flag prevents package fetching. **The preview sends story context and moves to OpenAI and incurs API charges.** Each preview process allows up to 100 model requests. Starting a Thinking game also uses a model request. A move can use several. Restarting resets the limit.
 
 ## Submit an adventure
 
@@ -54,7 +54,7 @@ In your private working copy, put `OPENAI_API_KEY=your-key-here` in a file named
 
 - Name each folder and story ID with a lowercase letter followed by lowercase letters, digits or hyphens, up to 40 characters. IDs are unique within an engine. Existing Thinking games use shorter IDs than their folder names. Use regular files, UTF-8 text with LF line endings and exact filename case.
 - Classic requires `adventure.json` (up to 4,000,000 bytes) and at least one nonempty `tests/name.case.json`. The toolkit replays the recorded actions. Additional `commands.json` and `movement.json` fixtures in `tests/` are data for separate checks.
-- Thinking requires `listing.json`, `module.md` and scenarios in `tests/rehearsal.md` or `tests/name.json`. Optional illustrations use `images/images.json` and up to 64 referenced WebP files. The illustration set can total 24 MiB.
+- Thinking requires `listing.json` with a public title, a prose `module.md` for the Game Master and scenarios in `tests/rehearsal.md` or `tests/name.json`. Optional illustrations use `images/images.json` and up to 64 referenced WebP files. The illustration set can total 24 MiB.
 - Both formats allow `cover.webp`, `NOTES.md` and `ART-PROMPTS.md`. Each WebP can be up to 4 MiB. Use 1–64 test files, at most 1,000,000 bytes each. Other text files are limited to 65,536 bytes. The catalog allows up to 128 games per engine and 128 MiB of data in total.
 
 ## Review a contribution
