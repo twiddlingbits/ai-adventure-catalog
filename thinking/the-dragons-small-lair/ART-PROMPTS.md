@@ -227,3 +227,27 @@ Suspend the single crowned coin in mid-bounce. Sweep light over the engraving, c
 ### Independent review
 
 All 20 illustrations were reviewed under anonymous IDs. The reviewer identified the fixed path and bones, the eye open on returning, gravel around 1 and 6 seconds, the two glowing nostril pulses, the single suspended coin and distinct fire viewpoints. All eight videos decoded through the join. Frame comparisons showed no abrupt cut. Visual inspection was sampled. The continuous appearance between samples remains unchecked.
+
+## Two eight-second scenes with sound
+
+Both approved Veo 3.1 clips begin with the high ledge illustration. The game plays each silent VP9 WebM once and holds the last frame. Each matching MP3 comes from the same take. The player starts the event and the video separately. Check their timing during [rehearsal](tests/rehearsal.md).
+
+### images/warning.webm and effects/warning.mp3
+
+The ledge on arrival still uses `ledge.webm`. This take replaces the earlier repeating glow after the first action. The direction recorded in the generation flow was
+
+> A fixed, wide shot of a hand-painted dragon in its gold-filled cave. From the first frame, the dragon lifts and turns its head smoothly toward the viewer, eyes opening fully. Its nostrils flare with a warm amber glow while its mouth stays closed. End with the exact pose and cave composition shown in the final frame, then hold still.
+
+The finished take briefly parts the jaws and shows two curls of orange light beside the snout. The author chose this version. The rumble and flare warn of the coming blast. Both eyes stay on the player at the end.
+
+### images/caught.webm and effects/caught.mp3
+
+The original capture illustration, `caught.webp` at catalog commit `cdefc28`, supplied the end frame. The generation prompt was
+
+> A fixed-camera cinematic painted fantasy illustration comes alive. The massive dark bronze dragon in the treasure cavern suddenly lunges naturally toward the viewer. Its neck and shoulders move with believable weight; its great head advances, jaws opening to reveal sharp teeth, and one clawed forepaw reaches out toward the viewer as gold coins scatter. Maintain the same dragon, cavern and warm shafts of light. End on the supplied final image, holding the menacing open-mouthed reaching pose briefly. Preserve the illustrated painterly style and stable camera. Synchronized audio: a deep dragon growl, rush of breath, scraping claws and tumbling coins. No dialogue, no music, no cuts.
+
+Kept the lunge and the shower of coins. The perspective moves from the ledge down to the gold. The paw reaches the foreground and the story tells the rest. No flame appears in this ending.
+
+### Independent review
+
+The reviewer inspected all 20 anonymous illustrations plus the cover. The head turns around three seconds into the warning. The orange curls appear around four to six seconds and fade as the jaws close. In the capture, the paw reaches through the coins at about four seconds. The final picture shows four claws, an open mouth and no visible bite. The coin spray still moves until the player freezes the last frame. The separate eye close-up retains the tiny figure. The reviewer checked the seven loop joins and all frames at thumbnail size. Continuous normal-speed viewing of every loop and fine detail between larger samples remain unchecked.

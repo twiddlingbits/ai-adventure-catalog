@@ -53,11 +53,11 @@ On the second climb, the yellow eye follows every pebble that skips down the low
 
 The dragon’s gaze passes just beneath the player. A patch of loose gravel has collected where the ledge meets the path. A single coin on the lip of the ledge trembles with each breath. The dragon’s head swings close enough for a leap. The first step back down the path sends a shower of gravel onto the dragon’s snout. Now wide awake, it burns the player to a crisp. The dragon takes a professional interest in the one pebble that survived.
 
-The player has two heartbeats (two turns) on the ledge. After the first, the dragon’s nostrils flare. It has caught a scent. One more heartbeat and it looks up, bathing the ledge and anyone still on it in fire.
+The player has two heartbeats (two turns) on the ledge. After the first, the dragon catches a scent. It turns to look straight at the player. Its nostrils flare. One more heartbeat and it bathes the ledge and anyone still on it in fire.
 
 ### In midair
 
-The leap wakes the dragon fully. For one heartbeat the world stands still. The gold is far below. The great yellow eye is wide open and, for the first time, within reach. A close look reveals the player’s own reflection rushing up to meet them.
+If the dragon is still drowsy, the leap wakes it fully. For one heartbeat the world stands still. The gold is far below. The great yellow eye is wide open and, for the first time, within reach. A close look reveals the player’s own reflection rushing up to meet them.
 
 There’s time for just one action before the player hits the gold.
 
@@ -84,5 +84,7 @@ The dragon never speaks. Tell the opening live around the recorded punchline “
 Start the music, “The King Looks Worried”, with the opening. Keep it playing throughout the adventure. Choose it again on every change of location so it carries straight through the climb, the leap and any return to the hoard.
 
 Open with one little slide of coins over the music. If two things make a noise at once, give the more interesting one the stage. The little ping deserves its moment.
+
+Two scenes have their own sound. The turn of the head on the ledge comes with a low, rising rumble (warning.webm and warning.mp3). The last lunge across the hoard comes with a growl and a shower of coins (caught.webm and caught.mp3).
 
 When the first runaway coin bounces free of the purse on the climb, the king gets a close-up. The handout and its ringing descent belong to that little disaster, not to every coin on the floor.

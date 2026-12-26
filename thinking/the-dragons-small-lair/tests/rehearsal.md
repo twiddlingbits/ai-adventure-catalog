@@ -1,12 +1,20 @@
 # The Dragon’s Small Lair · visual regression scenarios
 
-The coordinator keeps this file and the prompt history out of the reviewer’s session. Use a new independent reviewer with only randomly named copies of all final illustrations. Ask for visible details and positions in each, the motion through a complete loop and across the join, approximate times for brief gestures and anything uncertain. Mark any gaps unchecked. Wait for the observations before comparing them with these expectations.
+The coordinator keeps this file and the prompt history out of the reviewer’s session. Use a new independent reviewer with only randomly named copies of all final illustrations. Ask for visible details and positions in each, the motion through each loop and across its join, the final pose for clips that play once, approximate times for brief gestures and anything uncertain. Mark any gaps unchecked. Wait for the observations before comparing them with these expectations.
+
+## Watch the two single-pass scenes
+
+On the ledge, look around. The dragon turns from the gold to look straight at you. Its nostrils flare, the jaws part briefly, then it holds your gaze. Listen for the rumble. No blast should reach the ledge yet. Check that the dragon and the leap marker both respond at the beginning and end of the turn. After eight seconds the pose holds. Open and close the menu and enlarge the view. Neither should repeat the warning. With reduced motion, start on the final pose.
+
+Jump on the second heartbeat. Check that the eye is within reach in midair and a separate strike can still win. Undo and wait in midair. The view briefly starts above the rocks before it drops to coin level. A paw reaches out, jaws open and coins fly with a growl and a clatter. The picture stops just before the bite. No fire, exits, inventory or live targets remain. Let the narration finish the story. Undo should restore the open eye without repeating the growl.
+
+Compare both clips with Narration/SFX off and Background on, then the other way round. On a new occurrence each matching effect should play once when enabled. Leave the ledge before the warning ends and listen for the old sound to stop. Wait twice on the ledge instead and check for fire from below, never the paw.
 
 ## Find the previous adventurer in the scene
 
 Watch the silent opening loop through the join. The dragon’s folded wing rises with each breath. It occasionally paws at the coins and shifts its tail. Its eye stays shut. The helmet plume twitches. The skeleton stays put.
 
-Check a fresh opening with the illustration playing, then paused. Type a move that stays on the floor. If the loop was playing it should continue without restarting. Check the path marker, the dragon’s face and the skeleton at rest and while the paw reaches. The coins can shift, but the path and bones must stay fixed. Check the enlarged view. Leaving the floor must stop the loop. The background score and narration play separately from the silent video.
+Check a fresh opening with normal motion, then with reduced motion. Type a move that stays on the floor. If the loop was playing it should continue without restarting. Check the path marker, the dragon’s face and the skeleton at rest and while the paw reaches. The coins can shift, but the path and bones must stay fixed. Check the enlarged view. Leaving the floor must stop the loop. The background score and narration play separately from the silent video.
 
 Try both **Examine** from the skeleton’s close-up and “Look closely at my predecessor.” Expect one larger skeleton illustration with each reply. Reopen one after climbing away. The old picture must not offer a way to pick up or examine the skeleton from the path.
 
@@ -20,9 +28,9 @@ On the path, the helmet and red plume appear much smaller down on the gold. The 
 
 In the first spill from the purse, keep the crowned face of a single coin legible. The lit rim, airborne grit and a watchful eye can catch the light. There should be no second coin or repeated spill. Confirm the matching reading and coin effect play at most once for the event, even after a long pause.
 
-Check the return to the floor, the rocky bend and both ledge states with the camera locked. Watch an entire loop and its join. The raised snout and open eye must persist on returning. The skeleton and path should stay fixed. On the bend, follow falling stones from the path down to the hoard. The eye can track them, but it must stay open. Loose gravel must never look like a portable item. Check both exits through the fall.
+Check the return to the floor, the rocky bend and the first view from the ledge. Watch each loop through the join. The raised snout and open eye must persist on returning. The skeleton and path should stay fixed. On the bend, follow falling stones from the path down to the hoard. The eye can track them, but it must stay open. Loose gravel must never look like a portable item. Check both exits through the fall.
 
-Look across the ledge for the searching eye. Keep the movable coin and the skeleton out of the foreground. The jaw stays shut, with sparks at the nostrils only in the closer warning view. Waiting for a loop should never advance the clock. The leap freezes the instant of free fall. Each fire ending should show a continuing blast with a different viewpoint and no live targets. The victory scene stays motionless.
+Look across the ledge for the searching eye. Keep the movable coin and the skeleton out of the foreground. On arrival the jaws stay shut. Two actions remain. Waiting for a loop should never advance the clock. The leap freezes the instant of free fall. Each fire ending should show a continuing blast with a different viewpoint and no live targets. The victory scene stays motionless.
 
 ## Loose coins and the purse
 

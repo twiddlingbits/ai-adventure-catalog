@@ -110,9 +110,10 @@
     },
     {
       "file": "warning.webm",
+      "loop": false,
       "kind": "location",
-      "description": "Still on the high ledge after one action. One heartbeat left. The snout is much closer. Orange light flares and tiny sparks escape from both nostrils. The golden eye shifts but the jaws stay shut. No jet of fire yet.",
-      "caption": "The dragon lifts its snout toward the shelf. Its nostrils flare, bright with sparks.",
+      "description": "Still on the high ledge after one action. One heartbeat remains. Pair with warning.mp3. The dragon dips its head, turns to face the player and parts its jaws. Two orange curls flare beside its snout. Its mouth closes and both eyes fix on the player. The ledge is still safe for a leap.",
+      "caption": "The dragon turns toward you. Its nostrils flare orange and its eyes fix on yours.",
       "exitMarkers": [
         {
           "marker": "jump",
@@ -164,10 +165,11 @@
       "caption": "The dragon blasts fire up over the rocky rim. Far below, its claws rest on the gold."
     },
     {
-      "file": "caught.webp",
+      "file": "caught.webm",
+      "loop": false,
       "kind": "location",
-      "description": "Defeat after landing and being caught and eaten. At coin level a huge paw reaches forward, four talons filling the foreground. The dragon has both eyes open and jaws wide. Coins fly around it. No flame.",
-      "caption": "Gold flies up around a great claw as the dragon bares its teeth."
+      "description": "Defeat only after landing on the gold and being caught and eaten. Pair with caught.mp3. The dragon lunges, jaws open, scattering coins. The path is at left. Four huge claws reach toward the viewer. The picture stops just before the bite. No fire.",
+      "caption": "The dragon lunges, jaws wide. A huge claw scatters the coins in front of you."
     },
     {
       "file": "sword.webp",

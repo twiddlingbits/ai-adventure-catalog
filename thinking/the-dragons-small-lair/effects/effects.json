@@ -18,7 +18,7 @@
     {
       "file": "runaway-coin.mp3",
       "kind": "event",
-      "description": "A coin rings down the loose lower path when the player carries the split purse up from the hoard. Once per ascent. With runaway.webp on the first spill. The upper path is quiet."
+      "description": "A coin rings down the loose lower path when the player carries the split purse up from the hoard. Once per ascent. With runaway.webm on the first spill. The upper path is quiet."
     },
     {
       "file": "bronze-ping.mp3",
@@ -26,9 +26,19 @@
       "description": "The small, almost apologetic ping of a blade stopped by armor."
     },
     {
+      "file": "warning.mp3",
+      "kind": "event",
+      "description": "Play with warning.webm when the dragon first turns to face the player on the high ledge. A rumble swells as its nostrils flare. One heartbeat remains."
+    },
+    {
+      "file": "caught.mp3",
+      "kind": "event",
+      "description": "Play with caught.webm when the player lands on the gold and the dragon catches them. A growl builds to a lunge and coins scatter around the paw."
+    },
+    {
       "file": "fire-breath.mp3",
       "kind": "event",
-      "description": "A single forceful exhalation of fire, only when the dragon actually breathes flame."
+      "description": "A single forceful exhalation of fire, only for a fatal blast in fire.webm or ledge-fire.webm."
     },
     {
       "file": "last-coin.mp3",
