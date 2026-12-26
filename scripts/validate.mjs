@@ -23,7 +23,7 @@ function read(path, limit, budget) {
   check(info.size > 0 && info.size <= limit, "File must contain 1 to " + limit + " bytes");
   budget.bytes += info.size;
   check(budget.bytes <= 128 * 1024 * 1024, "Catalog exceeds 128 MiB");
-  if (path.endsWith(".webp")) return;
+  if (path.endsWith(".webp") || path.endsWith(".webm") || path.endsWith(".mp3")) return;
   const text = new TextDecoder("utf-8", { fatal: true }).decode(readFileSync(path));
   check(text.trim() && !/[\r\0]/.test(text), "Use nonempty UTF-8 text with LF line endings");
   if (path.endsWith(".json")) return JSON.parse(text);
@@ -32,22 +32,36 @@ function read(path, limit, budget) {
 async function validateGame(root, engine, name, seen, budget) {
   const path = join(root, engine, name);
   const classic = engine === "classic";
-  const permitted = new Set(["cover.webp", "tests", "NOTES.md", "ART-PROMPTS.md",
-    ...(classic ? ["adventure.json"] : ["listing.json", "module.md", "images"])]);
+  const permitted = new Set(["listing.json", "cover.webp", "tests", "NOTES.md", "ART-PROMPTS.md",
+    ...(classic ? ["adventure.json"] : ["module.md", "images", "voices", "effects", "narration"])]);
   const entries = directory(path);
   check(entries.includes("tests"), "Include a tests folder");
-  check(classic ? entries.includes("adventure.json") : entries.includes("listing.json") && entries.includes("module.md"),
-    "Missing adventure source");
+  check(entries.includes("listing.json"), "Include listing.json for Take a Lantern");
+  check(entries.includes(classic ? "adventure.json" : "module.md"), "Missing adventure source");
   let adventure;
   let images = [];
+  const audio = [];
   for (const file of entries) {
     check(permitted.has(file), "Unexpected file or folder " + file);
     if (file === "tests") continue;
+    if (["voices","effects","narration"].includes(file)) {
+      const manifest = file + ".json";
+      const clips = directory(join(path, file));
+      const count = { voices:0, effects:32, narration:128 }[file];
+      check(clips.includes(manifest) && clips.length <= count + 1, "Check manifest and file count in " + file);
+      for (const name of clips) {
+        check(!reserved.test(name) && (name === manifest || (count && /^[a-z0-9][a-z0-9-]{0,58}\.mp3$/.test(name))),
+          "Unexpected audio file " + name);
+        read(join(path, file, name), name === manifest ? 65536 : (file === "effects" ? 10 : 4) * 1024 * 1024, budget);
+        audio.push(file + "/" + name);
+      }
+      continue;
+    }
     if (file === "images") {
       images = directory(join(path, file));
       check(images.includes("images.json") && images.length <= 65, "Expected images.json and at most 64 pictures");
       for (const image of images) {
-        check(!reserved.test(image) && (image === "images.json" || /^[a-z0-9][a-z0-9-]{0,58}\.webp$/.test(image)),
+        check(!reserved.test(image) && (image === "images.json" || /^[a-z0-9][a-z0-9-]{0,58}\.web[pm]$/.test(image)),
           "Unexpected picture file " + image);
         read(join(path, file, image), image === "images.json" ? 65_536 : 4 * 1024 * 1024, budget);
       }
@@ -76,9 +90,11 @@ async function validateGame(root, engine, name, seen, budget) {
 
   // Only regular, bounded source files reach the toolkit. A scenario never supplies code.
   const { id, files } = prepare(path, engine);
-  check(identifier.test(id) && !reserved.test(id) && !seen.has(id), "Invalid or duplicate story ID " + id);
-  seen.add(id);
+  check(identifier.test(id) && !reserved.test(id), "Invalid story ID " + id);
+  check(!seen.has(id), "duplicate story ID " + id + " in " + seen.get(id) + " and " + name);
+  seen.set(id,name);
   for (const image of images) check(files.has("images/" + image), "Unused picture " + image);
+  for (const file of audio) check(files.has(file), "Unused audio " + file);
   for (const [file, data] of cases) {
     try { await replay(adventure, data); }
     catch (error) { throw Error(file + " " + error.message); }
@@ -102,7 +118,7 @@ export async function validate(root) {
     const folders = directory(join(root, engine));
     check(list.length <= 128 && list.length === new Set(list).size && list.length === folders.length,
       "List each " + engine + " folder exactly once");
-    const seen = new Set();
+    const seen = new Map();
     for (const name of list) {
       check(typeof name === "string" && identifier.test(name) && !reserved.test(name) && folders.includes(name),
         "Invalid or missing " + engine + " folder in catalog.json");
