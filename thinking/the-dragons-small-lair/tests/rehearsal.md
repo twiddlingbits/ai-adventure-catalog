@@ -1,12 +1,16 @@
 # The Dragon’s Small Lair · visual regression scenarios
 
-The coordinator keeps this file and the prompt history out of the reviewer’s session. Use a new independent reviewer with only randomly named copies of the final WebPs. Ask for a description of each image, including the visible positions of details and anything uncertain. Wait for the observations before comparing them with these expectations.
+The coordinator keeps this file and the prompt history out of the reviewer’s session. Use a new independent reviewer with only randomly named copies of all final illustrations. Ask for visible details and positions in each, the motion through a complete loop and across the join, approximate times for brief gestures and anything uncertain. Mark any gaps unchecked. Wait for the observations before comparing them with these expectations.
 
 ## Find the previous adventurer in the scene
 
-Listen for the plume twitching with the dragon’s snores in the opening. The plume moves in the draught. The skeleton stays put. Try both **Examine** from the skeleton’s close-up and “Look closely at my predecessor.” Expect one larger skeleton illustration with each reply. Reopen one after climbing away. The old picture must not offer a way to pick up or examine the skeleton from the path.
+Watch the silent opening loop through the join. The dragon’s folded wing rises with each breath. It occasionally paws at the coins and shifts its tail. Its eye stays shut. The helmet plume twitches. The skeleton stays put.
 
-Look at the main illustration with the item list out of sight. In `lair.webp`, find the skeleton lying on its side in front of the sleeping dragon. Look for a dented helmet on the left, a red plume trailing over the coins, an outstretched arm and ribs disappearing under the gold on the right. The eye above it is closed. A matching `skeleton.webp` icon alone cannot pass this check.
+Check a fresh opening with the illustration playing, then paused. Type a move that stays on the floor. If the loop was playing it should continue without restarting. Check the path marker, the dragon’s face and the skeleton at rest and while the paw reaches. The coins can shift, but the path and bones must stay fixed. Check the enlarged view. Leaving the floor must stop the loop. The background score and narration play separately from the silent video.
+
+Try both **Examine** from the skeleton’s close-up and “Look closely at my predecessor.” Expect one larger skeleton illustration with each reply. Reopen one after climbing away. The old picture must not offer a way to pick up or examine the skeleton from the path.
+
+Look at the main illustration with the item list out of sight. In `lair.webm`, find the skeleton lying on its side in front of the sleeping dragon. Look for a dented helmet on the left, a red plume trailing over the coins, an outstretched arm and ribs disappearing under the gold on the right. The eye above it is closed. A matching `skeleton.webp` icon alone cannot pass this check.
 
 Select the skeleton in the scene and verify the target matches its close-up. Check the path entrance and dragon separately. Take a weapon, climb to the bend, then return. In `stirring.webp` the snout lifts and one eye opens. The skeleton should be in the same spot, still half buried, and selectable. Check both views again after Undo. On the path and ledge there should be no nearby skeleton or clickable skeleton target. No portable item should be permanently painted into the pile.
 

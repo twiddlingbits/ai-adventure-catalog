@@ -2,10 +2,10 @@
   "theme": "storybook",
   "images": [
     {
-      "file": "lair.webp",
+      "file": "lair.webm",
       "kind": "location",
-      "description": "Floor before the first climb. The dragon sleeps with its snout on the gold, eye closed. A half-buried skeleton lies below the snout, its red-plumed helmet, ribs and one hand above the coins. The path zigzags up the left wall to a bright ledge.",
-      "caption": "A black dragon sleeps on the gold. A helmeted skeleton lies half buried in the foreground, its red plume across the coins. A path winds up the left wall.",
+      "description": "Floor before the first climb. A black dragon sleeps on gold, eye shut. Its wing rises and falls. A forepaw reaches, claws curl and the tail stirs. Below the snout, a half-buried skeleton’s red helmet plume flicks. Its ribs and one hand stay still. A path zigzags up the left wall to a bright ledge.",
+      "caption": "A black dragon sleeps on the gold. A helmeted skeleton lies half buried in the foreground, its red plume twitching as the dragon breathes. A path winds up the left wall.",
       "exitMarkers": [
         {
           "marker": "rocky-path",

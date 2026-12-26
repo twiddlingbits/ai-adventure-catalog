@@ -185,3 +185,17 @@ The fresh blind review covered all 19 manifest images and the cover. The reviewe
 Original generation with imagegen. The sources were `images/coin.webp` and `images/path.webp`. Exported the full frame to `images/runaway.webp` in WebP.
 
 Paint one wide landscape 16:9 narrative insert from the same illustrated fantasy puzzle, with the light and rich painterly edges of the second image. A tight low-angle close-up right at the edge of one uneven granite step of that rocky path. ONE small round gold coin from the first reference is caught bouncing vertically in mid-air a couple of inches above the stone. Show its left-facing crowned king, fine beaded edge and milled rim, perfectly legible as the focal detail. Its little oval shadow, a puff of dust, and three grains of loose gravel show it has just hit. Far below the path, a dark bronze-plated black dragon with one bright yellow eye very attentively tracking that coin like a cat watching a moth, head still resting on the hoard. Long snout points left, same dragon as reference two. Strong scale difference and depth, the stone on the lower left crisp and the distant dragon softer but readable on the right with treasure dissolving into warm gold flecks around it. Use the wonderfully serious expression of that king for comic effect. New viewpoint, not the entire cavern. No people, no lettering, no surrounding frame, no icons or caption, no trails or extra bouncing coins.
+
+## Sleeping dragon on the floor · looping illustration
+
+The source for both studies was the approved 1600 × 900 painting previously named `images/lair.webp`. Use the same cave, framing, dragon and hoard. The camera stays still. Let a reader notice the dragon breathing and stirring in its sleep without distracting them from the text. The eye stays closed. Preserve the path and the skeleton’s position.
+
+### 2026-12-25 · First study, 18 seconds
+
+Lift the rib cage, folded wing and head with each breath. Let the nostril flex, the helmet plume flick and the tail shift. The initial movements were hard to see at reading size.
+
+### 2026-12-25 · Selected study, 30 seconds
+
+Make the breaths clearer. Let the front paw reach twice, curl its claws and settle among the coins. Leave quiet space before a smaller stir and a roll of the tail. Add a few drifting specks in the shaft of light. Keep the skeleton still except for the plume. Refine the shadow and fill the exposed gold to remove claw outlines as the paw lifts.
+
+Both studies used a local articulated animation of the existing artwork. Exported the second as silent VP9 `images/lair.webm` at 30 frames per second. An independent reviewer identified the two reaches, the later stir, plume, tail, closed eye, bones and path from an anonymous copy. The reviewer sampled frames and compared brightness across the clip. Browser playback and the join were checked separately.
