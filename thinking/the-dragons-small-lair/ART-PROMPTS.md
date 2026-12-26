@@ -199,3 +199,31 @@ Lift the rib cage, folded wing and head with each breath. Let the nostril flex, 
 Make the breaths clearer. Let the front paw reach twice, curl its claws and settle among the coins. Leave quiet space before a smaller stir and a roll of the tail. Add a few drifting specks in the shaft of light. Keep the skeleton still except for the plume. Refine the shadow and fill the exposed gold to remove claw outlines as the paw lifts.
 
 Both studies used a local articulated animation of the existing artwork. Exported the second as silent VP9 `images/lair.webm` at 30 frames per second. An independent reviewer identified the two reaches, the later stir, plume, tail, closed eye, bones and path from an anonymous copy. The reviewer sampled frames and compared brightness across the clip. Browser playback and the join were checked separately.
+
+## 2026-12-25 · Follow the climb
+
+The author asked to animate the rest of the game where motion serves it. The only source plates were this adventure’s corresponding WebPs. Used procedural rendering and local FFmpeg VP9 encoding with no audio, at 1600 × 900. The camera and targets remain fixed. No image model or outside artwork was used. Keep the midair heartbeat, the moment of capture, victory and the small inventory illustrations still.
+
+### images/stirring.webm and images/ledge.webm
+
+Let the open eye shift its gaze over the hoard and catch the light. Float dust through the sunbeams and pick out individual coins. Keep the raised snout clear of the gold on the floor and the profile looking across the drop at the ledge. No blink or warning sparks. Use a twelve-second cycle for each. Rendered iris movement within the eyelid, dust trajectories and short reflections at 24 frames per second.
+
+### images/path.webm
+
+Two brief showers of angular gravel tumble from the bend and bounce on the hoard. Let the eye dart after them. Keep the distant skeleton, dragon and path in place. Rendered three-dimensional rotating stones with gravity, bounce, lighting and contact shadows on a ten-second cycle at 24 frames per second.
+
+### images/warning.webm
+
+Move closer for the last heartbeat. The dragon’s nostrils glow from inside, sparks drift out and warm light reflects off the rim. No open jaws or flame jet. Two pulses over seven seconds at 24 frames per second. These are details of the same moment. The player’s move advances time.
+
+### images/fire.webm and images/ledge-fire.webm
+
+Keep the blast continuous. Roll the edges of the jet over the coins at floor level and over the rim from above. Carry the reflected glow and rising sparks into the surroundings. Add tiny tumbling fragments only at the rim. Rejected narrow ribbons and round glowing bubbles in early studies. Used layered procedural turbulence, particles and projected lighting for the final five-second loops at 24 frames per second.
+
+### images/runaway.webm
+
+Suspend the single crowned coin in mid-bounce. Sweep light over the engraving, catch the ridged rim, airborne grit and the eye watching from below. Keep the king legible. Never repeat the actual spill. Computed highlights from the relief and the rim. A second pass eased the light at either end, softened the eye reflection and made the grit more visible. Six seconds at 30 frames per second.
+
+### Independent review
+
+All 20 illustrations were reviewed under anonymous IDs. The reviewer identified the fixed path and bones, the eye open on returning, gravel around 1 and 6 seconds, the two glowing nostril pulses, the single suspended coin and distinct fire viewpoints. All eight videos decoded through the join. Frame comparisons showed no abrupt cut. Visual inspection was sampled. The continuous appearance between samples remains unchecked.

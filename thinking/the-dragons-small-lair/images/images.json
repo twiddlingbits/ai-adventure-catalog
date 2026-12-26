@@ -31,9 +31,9 @@
       ]
     },
     {
-      "file": "stirring.webp",
+      "file": "stirring.webm",
       "kind": "location",
-      "description": "Back on the floor after descending from the path. The dragon has one golden eye open and a shadow under its lifted snout. The half-buried skeleton in the red-plumed helmet still lies at lower left. The path winds up the left wall.",
+      "description": "Back on the floor after descending from the path. A yellow eye shifts in the light. The dragon holds its snout above the coins. The red-plumed skeleton is still half buried at lower left. Dust drifts in the sunbeams beside the winding path.",
       "caption": "The dragon raises its snout and opens one yellow eye. The helmeted skeleton still lies half buried in the foreground. The path winds up the left wall.",
       "exitMarkers": [
         {
@@ -60,9 +60,9 @@
       ]
     },
     {
-      "file": "path.webp",
+      "file": "path.webm",
       "kind": "location",
-      "description": "At the bend between floor and ledge. Loose stones tumble beside the cliff. The dragon beside the path can be examined here, one golden eye open and snout resting on the gold. The small red-plumed skeleton down on the floor is distant scenery.",
+      "description": "At the bend between the hoard and ledge. Showers of small stones tumble off the path to the gold. The dragon’s open eye follows the gravel, muzzle down. The tiny red-plumed skeleton on the hoard is distant scenery.",
       "caption": "Gravel falls from the bend in the path. Far below, the dragon has opened one eye. A small red plume marks the skeleton on the gold.",
       "exitMarkers": [
         {
@@ -87,9 +87,9 @@
       ]
     },
     {
-      "file": "ledge.webp",
+      "file": "ledge.webm",
       "kind": "location",
-      "description": "On arriving at the high ledge, with two heartbeats left. Seen over the rock lip at lower left, the dragon arches its neck up from the right. Its head points left, one amber eye open, jaws closed. A foot and coiled tail lie on the gold below.",
+      "description": "On arriving at the high ledge, with two heartbeats left. Over the lip of rock at lower left, the dragon arches its neck from the right. Its gaze shifts, amber eye open and jaws shut. Coins gleam far below inside the curl of its tail.",
       "caption": "Across a short drop from the lip of the ledge, a horned head sweeps over the gold.",
       "exitMarkers": [
         {
@@ -109,9 +109,9 @@
       ]
     },
     {
-      "file": "warning.webp",
+      "file": "warning.webm",
       "kind": "location",
-      "description": "Still on the high ledge after one step there. One heartbeat left. The dragon faces the viewer over the rock lip, its snout much closer. Tiny orange sparks glow inside its nostrils. Its jaws are still shut.",
+      "description": "Still on the high ledge after one action. One heartbeat left. The snout is much closer. Orange light flares and tiny sparks escape from both nostrils. The golden eye shifts but the jaws stay shut. No jet of fire yet.",
       "caption": "The dragon lifts its snout toward the shelf. Its nostrils flare, bright with sparks.",
       "exitMarkers": [
         {
@@ -152,15 +152,15 @@
       "caption": "The dragon lies limp on the coins behind the half-buried skeleton. A dark sword hilt projects from its golden eye, the blade buried up to the guard."
     },
     {
-      "file": "fire.webp",
+      "file": "fire.webm",
       "kind": "location",
-      "description": "Defeat by fire at hoard level or after a sword strike during the leap. Seen from the coins, the dragon plants its feet apart and spreads its wings. Fire pours from its jaws across the lower left foreground.",
+      "description": "Defeat by fire at hoard level or after a failed strike during the leap. Seen from the coins, the dragon spreads its wings. A continuous jet of fire pours down to the left. Sparks rise over rolling flames.",
       "caption": "The dragon rears up and the cave fills with a torrent of flame."
     },
     {
-      "file": "ledge-fire.webp",
+      "file": "ledge-fire.webm",
       "kind": "location",
-      "description": "Defeat by fire on the rocky path or high ledge, including retreat from either or lingering on the ledge. A steep view down past a jagged rim. The dragon blasts fire up over the rock, its feet and coiled body on the gold far below.",
+      "description": "Defeat by fire on the rocky path or high ledge, including retreat or lingering on the ledge. Seen from above the rim, the dragon blasts a continuous stream of fire up over the cliff. Sparks rise and fragments tumble. Its feet and coiled tail are far below.",
       "caption": "The dragon blasts fire up over the rocky rim. Far below, its claws rest on the gold."
     },
     {
@@ -224,9 +224,9 @@
       "caption": "Three coins glint below the narrow pupil. To its right a tiny figure tumbles headfirst, arms spread."
     },
     {
-      "file": "runaway.webp",
+      "file": "runaway.webm",
       "kind": "handout",
-      "description": "Only at the first spill from the split purse on the climb, with runaway-coin.mp3. A gold coin bearing a crowned king bounces above a stone lip in a puff of grit. A golden eye tracks it from the hoard below. A tiny red plume is visible under the dragon’s snout.",
+      "description": "Only at the first spill from the split purse on the climb, with runaway-coin.mp3. A single gold coin hangs mid-bounce above stone and grit. Light sweeps over the crowned king and beaded rim. Behind it a golden eye watches from the hoard, a small red plume below the snout.",
       "caption": "The king looks more worried with every bounce."
     }
   ]

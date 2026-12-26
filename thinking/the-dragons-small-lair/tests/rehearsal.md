@@ -12,9 +12,17 @@ Try both **Examine** from the skeleton’s close-up and “Look closely at my pr
 
 Look at the main illustration with the item list out of sight. In `lair.webm`, find the skeleton lying on its side in front of the sleeping dragon. Look for a dented helmet on the left, a red plume trailing over the coins, an outstretched arm and ribs disappearing under the gold on the right. The eye above it is closed. A matching `skeleton.webp` icon alone cannot pass this check.
 
-Select the skeleton in the scene and verify the target matches its close-up. Check the path entrance and dragon separately. Take a weapon, climb to the bend, then return. In `stirring.webp` the snout lifts and one eye opens. The skeleton should be in the same spot, still half buried, and selectable. Check both views again after Undo. On the path and ledge there should be no nearby skeleton or clickable skeleton target. No portable item should be permanently painted into the pile.
+Select the skeleton in the scene and verify the target matches its close-up. Check the path entrance and dragon separately. Take a weapon, climb to the bend, then return. In `stirring.webm` the snout is raised and one eye is open. The skeleton should be in the same spot, still half buried, and selectable. Check both views again after Undo. On the path and ledge there should be no nearby skeleton or clickable skeleton target. No portable item should be permanently painted into the pile.
 
 On the path, the helmet and red plume appear much smaller down on the gold. The skeleton is scenery at that distance. At victory it is still in front of the dragon, with no active target. On the ledge the foreground has dropped out of frame. Check the cover at menu size for the sleeping pose and the red plume without spoiling the ending.
+
+## Watch each loop before and after an action
+
+In the first spill from the purse, keep the crowned face of a single coin legible. The lit rim, airborne grit and a watchful eye can catch the light. There should be no second coin or repeated spill. Confirm the matching reading and coin effect play at most once for the event, even after a long pause.
+
+Check the return to the floor, the rocky bend and both ledge states with the camera locked. Watch an entire loop and its join. The raised snout and open eye must persist on returning. The skeleton and path should stay fixed. On the bend, follow falling stones from the path down to the hoard. The eye can track them, but it must stay open. Loose gravel must never look like a portable item. Check both exits through the fall.
+
+Look across the ledge for the searching eye. Keep the movable coin and the skeleton out of the foreground. The jaw stays shut, with sparks at the nostrils only in the closer warning view. Waiting for a loop should never advance the clock. The leap freezes the instant of free fall. Each fire ending should show a continuing blast with a different viewpoint and no live targets. The victory scene stays motionless.
 
 ## Loose coins and the purse
 
