@@ -51,7 +51,7 @@ On the second climb, the yellow eye follows every pebble that skips down the low
 
 ### High Ledge
 
-The dragon’s gaze passes just beneath the player. A single coin on the lip of the ledge trembles with each breath. The dragon’s head swings close enough for a leap. The first step back down the path sends a shower of gravel onto the dragon’s snout. Now wide awake, it burns the player to a crisp. The dragon takes a professional interest in the one pebble that survived.
+The dragon’s gaze passes just beneath the player. A patch of loose gravel has collected where the ledge meets the path. A single coin on the lip of the ledge trembles with each breath. The dragon’s head swings close enough for a leap. The first step back down the path sends a shower of gravel onto the dragon’s snout. Now wide awake, it burns the player to a crisp. The dragon takes a professional interest in the one pebble that survived.
 
 The player has two heartbeats (two turns) on the ledge. After the first, the dragon’s nostrils flare. It has caught a scent. One more heartbeat and it looks up, bathing the ledge and anyone still on it in fire.
 

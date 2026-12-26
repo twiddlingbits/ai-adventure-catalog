@@ -52,4 +52,4 @@ Leap without specifying the attack. Compare the main view with the enlarged obje
 
 ## Fire
 
-Return to the hoard after the first climb. Climb to the bend again and listen for the change as loose stones fall. Start down again. Look for flames coming up over a rock edge and the hoard far below. Undo and try retreating from the high ledge. Compare both with a blow against the dragon’s scales from the floor, where the fire should sweep across the gold.
+Return to the hoard after the first climb. Climb to the bend again and listen for the change as loose stones fall. Start down again. Look for flames coming up over a rock edge and the hoard far below. Undo and try retreating from the high ledge, both immediately and after the nostrils flare. Check that the gravel falls from the entrance to the ledge and that the upper path is still solid rock. Compare both with a blow against the dragon’s scales from the floor, where the fire should sweep across the gold.
