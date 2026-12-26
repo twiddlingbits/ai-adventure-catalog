@@ -17,6 +17,14 @@
       "image": "sword.webp"
     },
     {
+      "name": "Jeweled dagger",
+      "image": "dagger.webp"
+    },
+    {
+      "name": "Skeleton",
+      "image": "skeleton.webp"
+    },
+    {
       "name": "Purse of gold",
       "image": "gold.webp"
     },

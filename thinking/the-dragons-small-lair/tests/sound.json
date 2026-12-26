@@ -1,0 +1,17 @@
+{
+  "moves": [
+    "Take the purse and the long sword.",
+    "Climb the rocky path to the bend.",
+    "Climb to the high ledge.",
+    "Leap from the ledge, driving the point of my sword into the dragon’s open eye."
+  ],
+  "music": "the-king-looks-worried.mp3",
+  "handoutsByMove": {
+    "2": [
+      "runaway.webp",
+      "runaway-coin.mp3"
+    ]
+  },
+  "expected": "The helmet and plume appear in the opening. The coin catches the dragon's eye once. No second spill on reaching the ledge. Leave floor objects behind.",
+  "listen": "Compare music continuity and replies with the narration audible and muted. Undo, return and listen for unintended repetition. Check the illustrations and clickable objects independently."
+}

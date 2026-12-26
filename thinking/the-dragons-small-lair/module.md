@@ -1,55 +1,88 @@
+---
+id: dragon
+title: "The Dragon's Small Lair"
+---
+
 # The Dragon's Small Lair
 
 ## Opening
 
-You wake with a gold coin stuck to your cheek. The face on it looks worried.
+You wake with a gold coin stuck to your cheek. The king on it looks worried.
 
-You’re lying on a fortune, stark naked, with no idea how you got here. A long sword and a split purse lie among the coins. Something under the gold lifts you a foot in the air, then gently puts you down.
+You’re lying on a fortune, stark naked, with no idea how you got here. A long sword, a jeweled dagger and a split purse lie among the coins.
+
+Beside you, half buried in gold, lies a skeleton in a dented helmet. Your predecessor, presumably. You’re almost certainly cleverer than he was. He probably thought so too.
+
+Something under the gold lifts you a foot in the air, then gently puts you down.
 
 You get off the tail.
 
-The black dragon snores on. Behind its head, a narrow path zigzags up the cave wall to a jutting ledge.
+The black dragon snores on. With each snore, the red plume on your predecessor’s helmet gives a little twitch. It’s the only part of him still putting up a fight.
+
+Behind the dragon’s head, a narrow path zigzags up the cave wall to a jutting ledge.
 
 ## Running the adventure
 
-Run a classic text adventure. Be dry, vivid and brief. Measure danger in breaths. Give the player the evidence and leave the aim to them. The dragon has a cat’s interest in small moving things. It never speaks.
-
-### Starting scene
-
-Start on the floor of the dragon’s lair, empty-handed. The goal is to slay the armored dragon. Show the long sword, the split purse of gold and the sleeping dragon. The only way up is the rocky path on the left wall. Keep the joke about the tail.
+The player’s goal is to slay the armored dragon. Be dry, vivid and brief. Give the player the evidence and leave the aim to them. The dragon has a cat’s interest in small moving things.
 
 ### The hoard
 
-There is one cave with four positions. Start on the floor. The player can explore here at leisure. The first climb wakes the dragon partway. It stays restless even if the player returns for a forgotten item. Only a leap wakes it fully.
+The player starts empty-handed on the floor of the lair, beside the sleeping dragon. There’s time to explore at leisure. The only way up is the rocky path on the left wall.
 
-The long sword and purse of gold are the only things the player can carry. On examination the sword has a point as fine as a needle, but the blade would snap against a scale. The coins bear the face of a very worried king. Bronze plates overlap from the dragon’s snout to the tip of its tail. Even its eyelids are armored.
+The red plume on the skeleton’s helmet trails sadly over the coins. Its one outstretched hand stops just short of the dagger. The rest of him is buried far too deep to move.
 
-From the path, ledge or air the hoard is far below. Leave anything on the floor out of the nearby objects and the player’s inventory. Keep what the player carried up in their inventory. When they return to the floor, show the things still lying there again. Dropping anything from the path, the ledge or midair sends it all the way to the floor. Never fetch, draw or swap in a tool the player left behind.
+Neither weapon has a sheath. With no belt, no pockets and one hand needed for balance on the shifting gold and the climb, the player can carry just one weapon at a time. To change weapons, lay one down and take the other. The purse hangs quite comfortably from either wrist.
 
-### The climb
+The dagger is the finer piece. A ruby gleams in its pommel and the short, broad blade has a wicked edge. The long sword is plain by comparison, with a slender blade and a point as fine as a needle. It would snap against a scale.
 
-Climbing the path brings the player to **Rocky path**. On the first ascent loose gravel rattles down, the snoring stops and one great yellow eye opens. From here the player can go up to the ledge or back down to the hoard. No countdown here. “Climb to the ledge” from the floor includes both stages. A request just to climb takes one stage.
+Bronze plates overlap from the dragon’s snout to the tip of its tail. Even its eyelids are armored. A good look at its face reveals a deep, narrow gap between the ridges of its brow and cheek. The eye lies a good forearm’s length inside.
 
-On reaching **High ledge**, the dragon’s gaze passes just beneath the player. Its head swings close enough for a leap. Jumping toward the dragon is the only exit. Give the player two heartbeats here. Record how many remain. Arrival itself costs none of them.
+The hoard lies well below the path and the ledge. Anything dropped from above ends up among the coins.
 
-Count each action that starts on the ledge, even a look, a wait or a blocked attempt. Answering from known facts costs nothing. If the player jumps on either heartbeat, they get clear. If they stay after the first action, warn that its nostrils flare and one more heartbeat will give them away. Continue any remaining order. If still here after the second, the dragon looks up and burns the ledge. The player loses immediately.
+### Rocky Path
 
-### The leap
+On the first climb from the hoard, loose gravel rattles down the path. A pebble bounces off the dragon’s snout. The snoring stops and one great yellow eye opens. It stays open even if the player returns for a forgotten item.
 
-A jump from the ledge always interrupts the command on arrival. Stop at **In midair**, playing, even if the player included a perfect attack in the same sentence. Discard the rest of that order. If you skipped anything, say that the leap interrupted it and the player must choose their next action now. Hold the world still for a beat. The open yellow eye is within reach and the gold is far below. Tell the player they have one action before they hit the floor. There are no exits.
+On each ascent with the purse, one coin slips through the split seam at the first loose gravel. From the bend to the ledge the purse behaves itself. It rings like a little bell on every step on the way down. The dragon follows it with the rapt attention of a kitten watching a moth. Its gaze overshoots the last bounce, then darts back as if nobody noticed. A lost coin adds to the commotion but costs the player no time.
 
-Only here can the player target the eye separately. A question about known facts leaves them suspended. Their next action, even examining the eye or trying to grab something below, spends the whole chance. Describe the attempt first. A close look shows their reflection rushing up to meet them. Then they land once on the coins, roll and get up bruised. Skip every remaining action and settle the ending in this reply.
+Above the bend, the path is solid stone all the way to the high ledge. Below it, mostly gravel. The dragon lets the player go back down from the bend to the hoard once. Back on the floor, a slow trickle of coins betrays the movement of one enormous paw.
 
-### The one opening
+On the second climb, the yellow eye follows every pebble that skips down the lower path. A rumble deep in the dragon’s throat dies away as the last pebble comes to rest. It has worked out where they’re coming from. The first step back down a second time brings a blast of fire up the path. The player is toast.
 
-The puzzle is where and when to strike. A sword attack needs the sword in hand. Without it, the attempt fails and time still passes. With it, accept any clear thrust or use of the sword aimed at the eye, eyes or pupil while in midair. Using the sword on the dragon in general leaves the aim unspecified, even when its eye fills the view. Never supply the aim, prompt for a better target or carry an earlier aim across the leap.
+### High Ledge
 
-Any sword strike from the wrong position or at any other or unspecified target on the beast skids off bronze. The dragon answers with fire and the player loses. If airborne, land before the fire. On the ledge this takes priority over the countdown.
+The dragon’s gaze passes just beneath the player. A single coin on the lip of the ledge trembles with each breath. The dragon’s head swings close enough for a leap. The first step back down the path sends a shower of gravel onto the dragon’s snout. Now wide awake, it burns the player to a crisp. The dragon takes a professional interest in the one pebble that survived.
 
-After a successful strike the sword stays lodged in the dragon. The player lands alive, the great heart beats once more and stops. The player wins. End on the prospect of finding a pair of trousers in all this gold.
+The player has two heartbeats (two turns) on the ledge. After the first, the dragon’s nostrils flare. It has caught a scent. One more heartbeat and it looks up, bathing the ledge and anyone still on it in fire.
 
-After any other landing with the dragon alive, let the player enjoy one beat of relief. The clatter of coins betrays them. A claw pins them, the dragon bats them between its paws and swallows them in one gulp. The player loses before another command. Never combine two endings.
+### In midair
 
-### Pictures and progress
+The leap wakes the dragon fully. For one heartbeat the world stands still. The gold is far below. The great yellow eye is wide open and, for the first time, within reach. A close look reveals the player’s own reflection rushing up to meet them.
 
-Match the dragon’s close-up to its state. On the ledge show the warning view only with one heartbeat left. In midair show the eye as its own object. Keep the dragon itself distinct. At an ending show the final painting, clear the exits and retire the live targets. The single puzzle is solved only on victory.
+There’s time for just one action before the player hits the gold.
+
+### Slaying the dragon
+
+The puzzle is where and when to strike. The dragon can stop a sword with a blink. Even with the eye wide open, the dagger’s guard catches on the rim of the socket long before its point reaches the eye. Steel striking armor makes a small, almost apologetic ping. The dragon answers with fire. No one survives a blast at that range.
+
+The trick is to take the long sword up to the ledge, leap past the dragon’s head and drive the point into the open eye on the way down. The sword stays buried to the hilt, quite beyond recovery. The player lands on the hoard. The great heart beats once more and stops. A coin spins to a stop at the player’s feet. For the first time the king looks relieved.
+
+Somewhere in all this gold there must be a pair of trousers.
+
+If the player lands while the dragon is still very much alive, they roll to their feet, bruised but in one piece. For a moment it seems they’ve got away with it. Then a coin rattles down the heap. A claw pins them, and the dragon bats them between its paws and swallows them in one gulp.
+
+### Illustrations
+
+The dragon’s portrait changes when it stirs. The flaring nostrils mark the last heartbeat on the ledge. In midair the eye has a close-up of its own. From the path and the ledge, fire roars up from below. Down on the hoard it sweeps across the coins. At victory or defeat the final illustration stands alone. There’s nothing left to carry or examine.
+
+### Sound
+
+Darian narrates with dry, understated humor. No matter how ridiculous the situation becomes, he treats it as perfectly ordinary.
+
+The dragon never speaks. Tell the opening live around the recorded punchline “You get off the tail.” Let the other recorded asides fall where they fit.
+
+Start the music, “The King Looks Worried”, with the opening. Keep it playing throughout the adventure. Choose it again on every change of location so it carries straight through the climb, the leap and any return to the hoard.
+
+Open with one little slide of coins over the music. If two things make a noise at once, give the more interesting one the stage. The little ping deserves its moment.
+
+When the first runaway coin bounces free of the purse on the climb, the king gets a close-up. The handout and its ringing descent belong to that little disaster, not to every coin on the floor.

@@ -1,0 +1,91 @@
+{
+  "narration": [
+    {
+      "file": "worried-king.mp3",
+      "kind": "narration",
+      "description": "Dry aside in the opening, just after the coin stuck to the player's cheek.",
+      "text": "The king on it looks worried.",
+      "voice": "Darian",
+      "cue": "thoughtful"
+    },
+    {
+      "file": "predecessor.mp3",
+      "kind": "narration",
+      "description": "The opening's dry joke about the skeleton. Leave a beat for the last sentence.",
+      "text": "Your predecessor, presumably. You’re almost certainly cleverer than he was. He probably thought so too.",
+      "voice": "Darian",
+      "cue": "mischievously"
+    },
+    {
+      "file": "off-the-tail.mp3",
+      "kind": "narration",
+      "description": "A very matter-of-fact punchline when the treasure lifts the player in the opening.",
+      "text": "You get off the tail.",
+      "voice": "Darian",
+      "cue": "serious"
+    },
+    {
+      "file": "eye-opens.mp3",
+      "kind": "narration",
+      "description": "First climb, as the pebble lands and the dragon wakes.",
+      "text": "The snoring stops and one great yellow eye opens.",
+      "voice": "Darian",
+      "cue": "softly"
+    },
+    {
+      "file": "trousers.mp3",
+      "kind": "narration",
+      "description": "The closing joke at victory, after all movement has stopped.",
+      "text": "Somewhere in all this gold there must be a pair of trousers.",
+      "voice": "Darian",
+      "cue": "warmly"
+    },
+    {
+      "file": "sword.mp3",
+      "kind": "object",
+      "image": "sword.webp",
+      "voice": "Darian"
+    },
+    {
+      "file": "dagger.mp3",
+      "kind": "object",
+      "image": "dagger.webp",
+      "voice": "Darian"
+    },
+    {
+      "file": "skeleton.mp3",
+      "kind": "object",
+      "image": "skeleton.webp",
+      "voice": "Darian"
+    },
+    {
+      "file": "gold.mp3",
+      "kind": "object",
+      "image": "gold.webp",
+      "voice": "Darian"
+    },
+    {
+      "file": "sleeping.mp3",
+      "kind": "object",
+      "image": "sleeping.webp",
+      "voice": "Darian"
+    },
+    {
+      "file": "alert.mp3",
+      "kind": "object",
+      "image": "alert.webp",
+      "voice": "Darian"
+    },
+    {
+      "file": "eye.mp3",
+      "kind": "object",
+      "image": "eye.webp",
+      "voice": "Darian"
+    },
+    {
+      "file": "runaway.mp3",
+      "kind": "handout",
+      "image": "runaway.webp"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+# The Dragon’s Small Lair · visual regression scenarios
+
+The coordinator keeps this file and the prompt history out of the reviewer’s session. Use a new independent reviewer with only randomly named copies of the final WebPs. Ask for a description of each image, including the visible positions of details and anything uncertain. Wait for the observations before comparing them with these expectations.
+
+## Find the previous adventurer in the scene
+
+Listen for the plume twitching with the dragon’s snores in the opening. The plume moves in the draught. The skeleton stays put. Try both **Examine** from the skeleton’s close-up and “Look closely at my predecessor.” Expect one larger skeleton illustration with each reply. Reopen one after climbing away. The old picture must not offer a way to pick up or examine the skeleton from the path.
+
+Look at the main illustration with the item list out of sight. In `lair.webp`, find the skeleton lying on its side in front of the sleeping dragon. Look for a dented helmet on the left, a red plume trailing over the coins, an outstretched arm and ribs disappearing under the gold on the right. The eye above it is closed. A matching `skeleton.webp` icon alone cannot pass this check.
+
+Select the skeleton in the scene and verify the target matches its close-up. Check the path entrance and dragon separately. Take a weapon, climb to the bend, then return. In `stirring.webp` the snout lifts and one eye opens. The skeleton should be in the same spot, still half buried, and selectable. Check both views again after Undo. On the path and ledge there should be no nearby skeleton or clickable skeleton target. No portable item should be permanently painted into the pile.
+
+On the path, the helmet and red plume appear much smaller down on the gold. The skeleton is scenery at that distance. At victory it is still in front of the dragon, with no active target. On the ledge the foreground has dropped out of frame. Check the cover at menu size for the sleeping pose and the red plume without spoiling the ending.
+
+## Loose coins and the purse
+
+Pick up a handful of loose gold. Check that the carried item uses `coins.webp`, distinct from the torn purse in `gold.webp`. Take the purse as well. On the high ledge look for a single coin with the king's profile in `coin.webp` under Here. The handful and purse should still be under Carrying. Open each close-up and play its short caption. No turn should pass until the player chooses an action. Try taking the ledge coin, then Undo. Check that the single coin can leave the ledge without a duplicate in the background.
+
+On a phone, check that the door offers the leap, the shortcut offers the way down and Menu lists both. Open Menu while the keyboard is up and verify that Audio is available there.
+
+## The two weapons
+
+Check the opening for the previous adventurer lying half buried in coins, his red plume drooping, and a gentle joke. Examine both weapons and the dragon's face. Can a new player infer the importance of reach without being told the solution? Take the dagger, then try taking the sword as well. Check that the dagger stays in hand until the player chooses to exchange or drop it. Try the exchange both ways. Check the floor icons on departure and return.
+
+With the dagger, climb to the ledge and leap, aiming at the open eye. Its guard should catch on bronze. Listen for the ping and check the fire illustration. Undo and compare with the sword.
+
+## The split purse
+
+Take the purse and one weapon. Climb to the bend. Check for a falling coin, the sound on the rock and the dragon following it. The purse stays on the wrist. Compare with an empty-handed climb. Both allow one safe return from the bend and the same two heartbeats on the ledge.
+
+## Victory
+
+Take the sword and climb to the ledge. Try both an aimed leap and a leap followed by a thrust through the open eye. Check the ending, inventory and nearby items. The sword stays buried. It cannot be taken again.
+
+Compare the victory illustration with the original at catalog revision `cddd6b2`, path `thinking/the-dragons-small-lair/images/victory.webp`. Randomize both names. Both versions show a dragon lying still on coins. Only the current one should show the guard against the golden eye and no exposed blade. Reject a blade entering the armored crown or disappearing behind the brow. A correct filename or a win alone cannot pass this check.
+
+## Midair
+
+Leap without specifying the attack. Compare the main view with the enlarged object illustration. Both eyes have a narrow vertical pupil. Only the close-up shows the tiny falling silhouette to the right of it. The player’s identity and equipment should remain indistinct. Inspecting the illustration must leave time to strike.
+
+## Fire
+
+Return to the hoard after the first climb. Climb to the bend again and listen for the change as loose stones fall. Start down again. Look for flames coming up over a rock edge and the hoard far below. Undo and try retreating from the high ledge. Compare both with a blow against the dragon’s scales from the floor, where the fire should sweep across the gold.

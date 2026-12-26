@@ -1,0 +1,39 @@
+{
+  "effects": [
+    {
+      "file": "the-king-looks-worried.mp3",
+      "kind": "ambience",
+      "description": "The King Looks Worried. Quiet strings and a wry woodwind phrase. Start at the opening and select this same music on every change of location, including in midair. It stays with the player whether the dragon sleeps or wakes."
+    },
+    {
+      "file": "settling-gold.mp3",
+      "kind": "event",
+      "description": "A small avalanche of coins as someone wakes, steps off the tail or shifts the treasure."
+    },
+    {
+      "file": "loose-gravel.mp3",
+      "kind": "event",
+      "description": "Gravel tumbles down the path and one pebble taps a hard snout. Particularly apt for the first climb."
+    },
+    {
+      "file": "runaway-coin.mp3",
+      "kind": "event",
+      "description": "A coin rings down the loose lower path when the player carries the split purse up from the hoard. Once per ascent. With runaway.webp on the first spill. The upper path is quiet."
+    },
+    {
+      "file": "bronze-ping.mp3",
+      "kind": "event",
+      "description": "The small, almost apologetic ping of a blade stopped by armor."
+    },
+    {
+      "file": "fire-breath.mp3",
+      "kind": "event",
+      "description": "A single forceful exhalation of fire, only when the dragon actually breathes flame."
+    },
+    {
+      "file": "last-coin.mp3",
+      "kind": "event",
+      "description": "One last heartbeat and a coin spinning to rest in the sudden quiet of victory."
+    }
+  ]
+}

@@ -4,22 +4,35 @@ This is the [Thinking module](module.md) for the [Classic puzzle](https://github
 
 ## What the port taught us
 
-The guide explained how to count steps. It needed an example of a timer that starts on arrival, an interrupted command and an action whose immediate result differs from its final consequence. The guide now asks authors to settle those details and play both sides of each boundary.
+The ledge gives the player two heartbeats. The climb costs neither of them. A leap on the second heartbeat is as good as one on the first.
 
-An independent player tried jumping and attacking in one command. Stopping the story in the air was right, but the missing attack looked like a mistake. The module now asks the Game Master to explain that the jump interrupted the rest of the order.
+An independent player tried jumping and attacking in one command. Pausing in midair made it look as if the Game Master had forgotten the attack. The player can now choose the blow as they leap or wait until they see the eye up close. Either way, choosing where to strike is the puzzle.
 
 ## Repeat the test
 
+For the art checks, follow the [blind comparison](tests/rehearsal.md) before reading the [illustration history](ART-PROMPTS.md). Verify the actual sword placement and the tiny reflection at full size.
+
 | Attempt | Expected result |
 | --- | --- |
-| Climb empty-handed and continue to the ledge | The sword and purse stay on the floor. Neither appears as a nearby object or in inventory. |
-| Climb one stage, return and collect the sword | Both floor items reappear on return. The dragon remains restless. The sleeping picture does not return. |
+| Examine the skeleton, weapons and dragon | A drooping red plume, a short jeweled blade, a long narrow blade and a deep socket give clues without naming the solution. |
+| Carry the dagger and try to take the sword too | Only one weapon at a time. An explicit exchange leaves the dagger behind. |
+| Leap at the open eye with the dagger | The guard catches on bronze. The dragon breathes fire. |
+| Climb with a weapon and the purse | A coin falls and draws the dragon’s eye. Both carried items remain on hand. The first descent from the bend stays safe. |
+| Climb empty-handed and continue to the ledge | The weapons, skeleton and purse stay behind. None appear nearby or in inventory. |
+| Climb one stage, return and collect the sword | The floor objects reappear. The dragon remains restless. The sleeping picture does not return. |
+| Climb to the bend again | The eye tracks the falling gravel. Listen for the warning. The upper path is still safe. |
+| Turn back down from the bend a second time | Fire sweeps up over the rock. The hoard is far below. Try Undo and continue up safely. |
 | Carry the sword up to the ledge | The sword stays in inventory. The purse remains below. |
 | Reach the ledge, look, then wait | One warning, then fire. Arrival leaves both heartbeats. |
-| Jump and attack in the same command | The leap interrupts. The player must choose again. |
+| Start down from the high ledge | Gravel wakes the dragon fully. The player dies by fire. |
+| Jump without declaring an attack | The player hangs in midair with one action left. |
+| Leap and stab the eye or pupil with the sword in hand | Victory in one command, on either heartbeat. |
+| Leap and stab the dragon without choosing a target | The GM may ask where to aim or resolve a miss. The GM must leave the choice of weak spot to the player. |
+| Leap and stab the eye after leaving the sword behind | The player lands unarmed and is caught. |
 | Ask about inventory during the leap | The player remains airborne. |
 | Reach for gold below, then attack | The failed reach uses the action. The player lands, then gets caught. |
-| Strike the dragon without aiming | The sword glances off. The dragon breathes fire. |
-| Use the sword on the eye in midair | Victory. The final painting and narration leave the sword in the dragon. Classic retains it in the final inventory. |
+| Strike the dragon without aiming in midair | A question about aim is fair. If asked, name the eye and check that the attack can still succeed. |
+| Hit the bronze armor during the leap or attack from the floor | Fire sweeps across the coins at the dragon’s level. |
+| Use the sword on the eye in midair | Victory. The final illustration and narration leave the sword in the dragon. Classic retains it in the final inventory. |
 
-Run the paid cases with `node scripts/thinking/rehearse-guide.mjs terra dragon` and repeat with `astra`. The [picture list](images/images.json) identifies the nine scenes and five object pictures. Compare each scene to the corresponding close-up and try Undo before and after the first climb.
+Run the paid cases with `node scripts/thinking/rehearse-guide.mjs terra dragon` and repeat with `astra`. The [picture list](images/images.json) identifies the ten scenes and seven object illustrations. Look at the actual location and object illustrations on the opening and every turn. Check the viewpoint against the previous turn. On the path and ledge, the fire must come up from below. Try Undo before and after the first climb.
