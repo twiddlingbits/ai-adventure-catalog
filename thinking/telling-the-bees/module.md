@@ -1,3 +1,8 @@
+---
+id: bees
+title: "Telling the Bees"
+---
+
 # Telling the Bees
 
 ## Opening
@@ -26,7 +31,7 @@ Begin in Tam’s kitchen with empty hands. Show the open almanac, the iron door 
 
 Tam's almanac is open on the table, sixty years of weather, honey weights and swarms in pencil. The last entry is in a shakier hand. Quote it exactly when the player examines or reads it. “When I die, knock three times with the door key and tell the bees plain that I’m gone. Tell them at the straw hive. They were born in it and will hear news nowhere else.” Do not reveal this inscription from ordinary looking or before reading. The almanac itself can be taken. The player can perform the ritual with the almanac still on the table.
 
-**Bee yard.** The open kitchen door leads north. The yard wall gives way to a flowering hawthorn hedge on the east side. Beyond the hedge and gate lies the Old orchard. An old dark straw hive stands beside a white painted wooden hive. The straw stand is cut with T.W. The painted hive was built by Tam last spring and has pale drips down the bottom board. Both begin empty. A deep, open straw catching basket with a cord handle hangs on a peg. A sprig of lemon balm trails over the foot of the wall. It smells of lemon and honey when crushed. Examination reveals that bees love the scent.
+**Bee yard.** The open kitchen door leads north. The yard wall gives way to a flowering hawthorn hedge on the east side. Beyond the hedge and gate lies the Old orchard. An old dark straw hive stands beside a white painted wooden hive. The straw stand is cut with T.W. The painted hive was built by Tam last spring and has pale drips down the bottom board. Both begin empty. A deep, open straw catching basket with a cord handle hangs on a peg. Mrs. Pell remembers Tam going out twice in the rain to see whether the new hive was keeping dry. A sprig of lemon balm trails over the foot of the wall. It smells of lemon and honey when crushed. Examination reveals that bees love the scent.
 
 The orchard gate is visibly bolted on the far side. Its bolt can be seen through the bars but is well out of reach from the yard. Until the player examines the straw hive, let stragglers peel off over the east hedge without revealing the secret path. When the player stoops to examine the straw hive, have them glance back across the grass at hive-door height. From there they see a badger gap under the hawthorn leading to the orchard. Add this route to the known exits. This route stays known. Merely looking in the yard or examining the painted hive does not disclose it. The gap works both ways when the player isn't carrying the loaded basket. A carried basket with bees will scrape the stones. Refuse the crossing without spilling or moving anything. The empty basket fits.
 
@@ -34,7 +39,7 @@ The orchard gate is visibly bolted on the far side. Its bolt can be seen through
 
 **Two ways between the yard and orchard.** List the gate even when shut, with its current condition. Once discovered, list the badger gap separately. Make the two paths easy to tell apart in either direction. Try only the route the player chose.
 
-**Get the swarm home.** A calm swarm will go into the catching basket and a roiling swarm will not. Either puff cool smoke from the carried, lit smoker over it, or crush carried lemon balm around the rim of the carried catching basket and offer it to the bees. The ordinary smoke test without a carried smoker has no effect, and a cold one produces no smoke. Crushed balm without a basket is only a nice smell. Neither method takes the swarm on its own. The balm is still available afterward and no further calming is needed once they settle. Their roar softens to a low hum. Repeated calming doesn't create another benefit.
+**Get the swarm home.** The scent of lemon lingers on the wicker long after the leaves come away. A calm swarm will go into the catching basket and a roiling swarm will not. Either puff cool smoke from the carried, lit smoker over it, or crush carried lemon balm around the rim of the carried catching basket and offer it to the bees. The ordinary smoke test without a carried smoker has no effect, and a cold one produces no smoke. Crushed balm without a basket is only a nice smell. Neither method takes the swarm on its own. The balm is still available afterward and no further calming is needed once they settle. Their roar softens to a low hum. Repeated calming doesn't create another benefit.
 
 Only the open catching basket can hold the swarm for travel. Gather the calm cluster into it while actually holding the basket, whether the player says take, catch or put the bees in the basket. If they reach up while the cluster is still stirred, it roars and bristles. Without the basket, bare hands cannot carry it. There is one swarm, kept as a single cluster. The basket is lidless and holds only that swarm. Examining it shows its actual contents. Dropping the basket sets the swarm down inside it. Taking it again lifts both together. The bees are never a loose possession or left mysteriously behind. An attempt to take the swarm again from its own basket does not extract or duplicate it. Pick up the basket if it is down.
 
@@ -45,3 +50,9 @@ Bring the loaded basket through the gate, unbolted from this side. At the yard e
 **Tell them.** At the occupied straw hive after three valid knocks, the player can tell them plainly that Tam Wray has died. After the ritual a simple “Talk to them” or “Tell the bees” conveys this news in context. Asking what to say, a greeting, a quote without an instruction to speak, and a different message do not deliver it. If the straw hive is empty, there is nobody there to tell. If occupied but short of valid knocks, the hum goes on over the player. Saying the words in another place or to the painted hive can never win.
 
 When the bees actually hear the news, the player wins. If no exact words were supplied, report in indirect speech that the player told the swarm of Tam Wray’s death. Give the telling a moment of stillness. Their steady hum returns and the whole swarm stays. Make clear the custom has been fulfilled. Let Mrs. Pell recall a kindness or a mishap from this visit if it suits the moment. Leave the player’s words and any addition to Tam’s almanac to the player.
+
+### Sound
+
+Mrs. Pell gives the news straight. She starts with “Old Tam Wray died in the night.” A cooling stove ticks in the pause. A quiet tune follows her from the kitchen to the yard and orchard. Carry the same tune across each change of place.
+
+The almanac page crackles when its last entry comes into view. Only down at hive height does a straggler pause on the T.W., then zip past the player’s ear and under the hedge. Let the matching sound accompany each of those glimpses. The key sounds once for each real rap in this move. The third good rap shakes a pinch of dust from the straw. Even the music falls silent. Let the returning hum have the last word.

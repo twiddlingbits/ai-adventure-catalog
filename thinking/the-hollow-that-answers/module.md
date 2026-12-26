@@ -1,8 +1,13 @@
+---
+id: hollow
+title: "The Hollow That Answers"
+---
+
 # The Hollow That Answers
 
 ## Opening
 
-Twenty units of oil. One very dark mountain. Bring the sunstone back to the survey hut. The silver cricket earns a bonus.
+Twenty units of oil. One very dark mountain. Bring the sunstone back to the survey hut and sign the register. The silver cricket earns a bonus.
 
 Daylight slips through the survey hut's roof in more places than the surveyor intended. A brass lamp with a built-in flint striker hangs from a peg. The brass lamp is unlit. 20/20 fuel. A drum by the stove reads LAMP OIL. HELP YOURSELF. A field notebook in a loose cloth cover lies open beside the peg. Chalk on the door reads BRING BACK THE SUNSTONE. A smaller hand adds: BONUS FOR THE SILVER CRICKET. IF YOU DARE. A shaft drops away beside the stove. Iron bars block the way down. The far end is lost in darkness. An expedition register lies open by the door. Just east of the hut, a tunnel cuts into the mountain. Daylight reaches only a few steps inside.
 
@@ -12,7 +17,7 @@ Run this as a natural RPG simulation with fixed cave physics and puzzles. The na
 
 ### Starting scene
 
-Start empty-handed in the survey hut. Show the unlit brass lamp (20/20 fuel), field notebook, oil drum, barred shaft and expedition register. The only exit is east into the tunnel. The goal is to bring the sunstone back to the hut. Keep the chalk message and the surveyor’s joke.
+Start empty-handed in the survey hut. Show the unlit brass lamp (20/20 fuel), field notebook, oil drum, barred shaft and expedition register. The only exit is east into the tunnel. The task includes returning the sunstone and signing the register. Keep the chalk message and the surveyor’s joke.
 
 ### The survey
 
@@ -22,7 +27,7 @@ Show the optional cricket goal in the panel from the first visit to the Fossil p
 
 - **Survey hut.** The tunnel runs east from the hut to Drip ledge in one move. If darkness blocks the first crossing, make clear the player is still at the hut. A barred shaft beside the stove descends to the vault. Its ladder works only once the vault release is pulled. The starting lamp, notebook, oil drum and register are here. The drum and register stay here. Noticing an item leaves it in place.
 - **Drip ledge.** A narrow ledge skirts a well of black water. A drip lands far below and comes back a little louder. The ceiling shows long claw marks. The same tunnel leads west to the hut. A low passage continues east to the Stonewing roost. Loose pebbles crunch underfoot and a small oil flask sits in a cleft. You can find the flask by touch. Its label, visible in light, reads SIX UNITS. USE ALL AT ONCE.
-- **Stonewing roost.** Tiny claw holes pit the ceiling. A booming drip comes back louder from the south. The ledge lies west, the vault east and the Fossil pool south. A cool draft marks the pool tunnel. A scuff aimed into it sounds louder from the far end. The painted cricket points south and warns that a round trip to the pool burns at least two units with the lamp lit. The flock begins here.
+- **Stonewing roost.** Tiny claw holes pit the ceiling. A booming drip comes back louder from the south. The ledge lies west, the vault east and the Fossil pool south. A cool draft marks the pool tunnel. A scuff aimed into it sounds louder from the far end. The painted cricket is a wall marking, not a loose object. It points south and warns that a round trip to the pool burns at least two units with the lamp lit. The flock begins here.
 - **Fossil pool.** A hundred stone fish swim in a clear pool's floor. The tiniest sound returns magnified. The only way out is north to the roost. A silver cricket on the limestone shelf contains a tiny bell. In darkness the player can feel the little metal cricket without seeing its detail.
 - **Sunstone vault.** A slab hums underfoot, even in darkness. In light its rim reads ANSWER THE HOLLOW. The sunstone is visible but held by iron claws until the slab is answered. West returns to the roost. At the foot of the shaft, an iron release lever connects by chain to the bars. Pulling it raises both sets of bars and exposes the ladder up to the hut. No need to open the slab first. The shaft stays open. Seeing the barred shaft in the hut does not uncover a traversable route.
 
@@ -56,4 +61,8 @@ Refuse repeating a solved slab, pulling a released lever, wrapping a wrapped cri
 
 At the vault slab, accept exactly two short beats followed by one long beat in a single performance, by tapping, singing or shouting. Ask the player for the rhythm if they haven't given it. A wrong rhythm gives a hollow thud and a faint reply from the ledge. It spends a step and leaves the claws shut. Persuasion, a claim, or attempting to take the stone early does not open them. On the correct performance the slab answers in tune, the iron claws fold away, and the sunstone shines free. The flock settles back in the roost. The player must then actually take the sunstone. It lights the vault while loose there and lights the way when carried.
 
-**Return and ending.** Arriving at the hut with the stone reveals that signing the register will finish the expedition. Until then you can resupply and head back out. Either pull the lever and climb to the hut, or return west through the roost and ledge under the normal encounter rules. There is time to get more oil, make another trip, or bring the cricket home. Only explicitly signing the register, turning in the sunstone, or declaring the expedition finished while at the hut with the sunstone in hand counts as signing and wins. Signing without the sunstone is refused. The point total is 10, or 15 if the cricket is also in hand at signing. Announce the actual total once. Show what the retrieved stone does to the daylight in the hut. Pay off a detail of this expedition if one stands out. At 15, acknowledge the cricket in its actual condition. A wrapped bell is silent. End play there.
+**Return and ending.** Arriving at the hut with the stone reveals that signing the register will finish the expedition. Until then you can resupply and head back out. Either pull the lever and climb to the hut, or return west through the roost and ledge under the normal encounter rules. There is time to get more oil, make another trip, or bring the cricket home. Only explicitly signing the register, turning in the sunstone, or declaring the expedition finished while at the hut with the sunstone in hand counts as signing and wins. Signing without the sunstone is refused. The point total is 10, or 15 if the cricket is also in hand at signing. Announce the actual total once. A patch of rainbow light creeps across the signature. Pay off a detail of this expedition if one stands out. At 15, acknowledge the cricket in its actual condition. A wrapped bell is silent. End play there.
+
+### Sound
+
+The music never breaks. Choose hollow.mp3 at the opening and again on every arrival, even in darkness. A rustle and brass click accompany the backlit page. The drip booms when it masks a footfall. The scratch of a pen ends the expedition.

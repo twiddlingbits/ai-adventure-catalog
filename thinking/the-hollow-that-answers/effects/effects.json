@@ -1,0 +1,44 @@
+{
+  "effects": [
+    {
+      "file": "hollow.mp3",
+      "kind": "ambience",
+      "description": "Continuous score. Use hollow.mp3 on every turn while exploring, including the roost, vault, dark rooms, moves with no other sound, and returns. Stop only at the end."
+    },
+    {
+      "file": "pinholes.mp3",
+      "kind": "event",
+      "description": "Paper crackles and the brass handle ticks. Pair with backlit-page.webp only when the lamp actually reveals the marks."
+    },
+    {
+      "file": "drip.mp3",
+      "kind": "event",
+      "description": "A drop booms in the dark, masking the player’s footfall when waiting for cover in the occupied roost or pool."
+    },
+    {
+      "file": "wings.mp3",
+      "kind": "event",
+      "description": "Sudden flight of stonewings overhead when the flock dives or changes rooms."
+    },
+    {
+      "file": "chains.mp3",
+      "kind": "event",
+      "description": "Iron chain and a bolt when the release lever lifts the bars."
+    },
+    {
+      "file": "cricket.mp3",
+      "kind": "event",
+      "description": "The silver cricket jingles while lifted or carried bare. Never when wrapped."
+    },
+    {
+      "file": "claws.mp3",
+      "kind": "event",
+      "description": "Deep rumble and the spring of iron claws releasing the sunstone on a correct answer."
+    },
+    {
+      "file": "signature.mp3",
+      "kind": "event",
+      "description": "Pen and the register closing. Only for signing at the end of a successful expedition."
+    }
+  ]
+}

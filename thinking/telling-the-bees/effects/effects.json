@@ -1,0 +1,49 @@
+{
+  "effects": [
+    {
+      "file": "orchard.mp3",
+      "kind": "ambience",
+      "description": "Quiet fingerpicked orchard music. Start with the opening. Select the same file in each new place until the third good knock. Then use null for silence, including the ending."
+    },
+    {
+      "file": "cinder.mp3",
+      "kind": "event",
+      "description": "Stove ticking and an ember popping in the opening kitchen."
+    },
+    {
+      "file": "page.mp3",
+      "kind": "event",
+      "description": "Crisp turn of the almanac page. Pair with the last-entry.webp handout when the last entry is read."
+    },
+    {
+      "file": "hedge.mp3",
+      "kind": "event",
+      "description": "A single bee zips past the ear. Pair with low-view.webp when stooping by the straw hive reveals the route."
+    },
+    {
+      "file": "gate.mp3",
+      "kind": "event",
+      "description": "An iron bolt scrapes and a gate squeaks as the player opens it from inside the orchard."
+    },
+    {
+      "file": "knock-1.mp3",
+      "kind": "event",
+      "description": "One key strike on the hive in this move. Count strikes this move, not the running total."
+    },
+    {
+      "file": "knock-2.mp3",
+      "kind": "event",
+      "description": "Two key strikes on the hive in this move, even if there was a knock earlier."
+    },
+    {
+      "file": "knock-3.mp3",
+      "kind": "event",
+      "description": "Three distinct raps when the player uses the key three times in this move."
+    },
+    {
+      "file": "colony.mp3",
+      "kind": "event",
+      "description": "The hum returns after the news. Save it for the moment of victory."
+    }
+  ]
+}

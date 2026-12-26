@@ -1,0 +1,62 @@
+{
+  "narration": [
+    {
+      "file": "news.mp3",
+      "kind": "narration",
+      "description": "Begin Mrs. Pell’s account of that morning.",
+      "text": "Old Tam Wray died in the night.",
+      "cue": "thoughtful"
+    },
+    {
+      "file": "manners.mp3",
+      "kind": "narration",
+      "description": "Mrs. Pell on the custom at the beginning.",
+      "text": "Around here, when a beekeeper dies, someone must tell the bees or they’ll leave.",
+      "cue": "warmly"
+    },
+    {
+      "file": "nobody.mp3",
+      "kind": "narration",
+      "description": "Her dry observation in the opening.",
+      "text": "Nobody told Tam’s.",
+      "cue": "serious"
+    },
+    {
+      "file": "waiting.mp3",
+      "kind": "narration",
+      "description": "After the third valid knock.",
+      "text": "The hum from the straw hive has stopped. Even the bees at the door seem to be waiting.",
+      "cue": "softly"
+    },
+    {
+      "file": "last-entry.mp3",
+      "kind": "handout",
+      "image": "last-entry.webp"
+    },
+    {
+      "file": "low-view.mp3",
+      "kind": "handout",
+      "image": "low-view.webp"
+    },
+    {
+      "file": "key.mp3",
+      "kind": "object",
+      "image": "key.webp"
+    },
+    {
+      "file": "basket.mp3",
+      "kind": "object",
+      "image": "basket.webp"
+    },
+    {
+      "file": "smoker.mp3",
+      "kind": "object",
+      "image": "smoker.webp"
+    },
+    {
+      "file": "balm.mp3",
+      "kind": "object",
+      "image": "balm.webp"
+    }
+  ]
+}

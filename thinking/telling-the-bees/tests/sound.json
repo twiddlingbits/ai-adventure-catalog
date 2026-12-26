@@ -1,0 +1,27 @@
+{
+  "moves": [
+    "Read the last entry in the almanac.",
+    "Take the iron key and go south.",
+    "Examine the straw hive.",
+    "Take the basket and the lemon balm. Crawl through the gap under the hedge.",
+    "Crush lemon balm around the basket rim to calm the swarm. Gather them in the basket.",
+    "Unbolt the gate and carry the basket back through the gate.",
+    "Tip the swarm into the straw hive.",
+    "Knock once with the key on the straw hive.",
+    "Give two more knocks with the key.",
+    "Tell them Tam died last night."
+  ],
+  "music": "orchard.mp3",
+  "handoutsByMove": {
+    "1": [
+      "last-entry.webp",
+      "page.mp3"
+    ],
+    "3": [
+      "low-view.webp",
+      "hedge.mp3"
+    ]
+  },
+  "expected": "The entry stays hidden until read. Play exactly one knock and then two. The third knock ends the tapping. Do not reveal the gap from the kitchen.",
+  "listen": "Compare music continuity and replies with the narration audible and muted. Undo, return and listen for unintended repetition. Check the illustrations and clickable objects independently."
+}

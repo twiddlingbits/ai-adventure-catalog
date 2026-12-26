@@ -1,0 +1,55 @@
+{
+  "narration": [
+    {
+      "file": "oil.mp3",
+      "kind": "narration",
+      "description": "Open the expedition with this estimate.",
+      "text": "Twenty units of oil. One very dark mountain.",
+      "cue": "serious"
+    },
+    {
+      "file": "bonus.mp3",
+      "kind": "narration",
+      "description": "The expedition’s two goals in the opening.",
+      "text": "Bring the sunstone back to the survey hut and sign the register. The silver cricket earns a bonus.",
+      "cue": "mischievously"
+    },
+    {
+      "file": "roof.mp3",
+      "kind": "narration",
+      "description": "The leaky roof of the survey hut.",
+      "text": "Daylight slips through the survey hut’s roof in more places than the surveyor intended.",
+      "cue": "warmly"
+    },
+    {
+      "file": "backlit-page.mp3",
+      "kind": "handout",
+      "image": "backlit-page.webp"
+    },
+    {
+      "file": "lamp.mp3",
+      "kind": "object",
+      "image": "lamp.webp"
+    },
+    {
+      "file": "notebook.mp3",
+      "kind": "object",
+      "image": "notebook.webp"
+    },
+    {
+      "file": "cricket.mp3",
+      "kind": "object",
+      "image": "cricket.webp"
+    },
+    {
+      "file": "register.mp3",
+      "kind": "object",
+      "image": "register.webp"
+    },
+    {
+      "file": "stone.mp3",
+      "kind": "object",
+      "image": "stone.webp"
+    }
+  ]
+}

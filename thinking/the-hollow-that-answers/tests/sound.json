@@ -1,0 +1,22 @@
+{
+  "moves": [
+    "Examine the notebook in daylight.",
+    "Take the brass lamp and notebook. Light the lamp and hold it behind the notebook page.",
+    "Go east to the ledge, then east to the roost.",
+    "Wait quietly for the drip to cover me.",
+    "Go east to the vault.",
+    "Tap the slab twice briefly, then hold one long note.",
+    "Take the sunstone and pull the lever.",
+    "Climb the ladder to the hut.",
+    "Sign the register."
+  ],
+  "music": "hollow.mp3",
+  "handoutsByMove": {
+    "2": [
+      "backlit-page.webp",
+      "pinholes.mp3"
+    ]
+  },
+  "expected": "The opening mentions signing. Daylight cannot reveal the pattern. Keep music through the roost and vault. The signature closes the game.",
+  "listen": "Compare music continuity and replies with the narration audible and muted. Undo, return and listen for unintended repetition. Check the illustrations and clickable objects independently."
+}
