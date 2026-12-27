@@ -1,6 +1,6 @@
 # The Dragon’s Small Lair · illustration history
 
-These are the image generation prompts for the ten locations and states and seven object portraits. The [file list](images/images.json) maps the results to play. The opening illustration supplies the Thinking cover. The artist used the first picture to keep the dragon and its lair recognizable across the series.
+These are the prompts and revisions for the location views, object portraits and coin handout. The [file list](images/images.json) maps the results to play. The opening illustration supplies the Thinking cover. The artist used the first picture to keep the dragon and its lair recognizable across the series.
 
 ## Lair
 
@@ -313,3 +313,75 @@ The player sees a low paw sweep, a skipping coin and a head lifting in profile. 
 ### High ledge review
 
 The independent reviewer saw the helmeted skeleton disappear in the sweep of the paw. At about 1.7 seconds, a small red detail under the paw briefly resembles a second plume. The approved take is unchanged apart from encoding and short fades at the audio boundaries. A close comparison of the two shots confirms that the arrival ends in left profile. The blink, turn and orange flares belong to the separate warning.
+
+## The leap and the last coin
+
+The local edits use the art from 5e5f53a. Google Veo 3.1 supplied the new moving shots apart from the opening and victory. The game uses silent VP9 video with the existing separate sound cues. The portraits and relief used the image editor with the corresponding original icon. The red plume in lair.webm has a stronger delayed flick and recoil on each of the five breaths. The original blades share a 512-pixel tile size, with the ruby dagger drawn smaller so the long sword’s reach is visible.
+
+The first climb, high ledge arrival, warning and capture clips and their paired sound are unchanged.
+
+### runaway.webm
+
+> A seamless looping close-up, fixed camera. First the single round gold coin drops fast, actually hits the rock on its lower edge, rebounds in a high arc to the right, clips the next stone step and bounces left. Three distinct springy impacts and little puffs of grit. Keep the embossed worried king readable, a single solid metal coin wobbling on its rim, not floating. Rack focus briefly to the dragon behind it. Its amber eye and head follow each bounce with the intense curiosity of a kitten. On the last bounce the head follows too far, hesitates, then snaps back with embarrassed dignity as the coin returns to the exact starting pose mid-bounce. Preserve the rich painterly style, fixed cavern, same dragon on the gold. No new creatures, no flames, no camera travel, no text. Metal tinks and quiet air only. No music or speech.
+
+First and last frames from the existing handout. The generated coin rebounded uphill. The final cut holds the king long enough to read him, follows the coin off the rock and keeps the dragon’s brief double take. A short dissolve resets the handout. Only the illustration loops, the sound and spill happen once.
+
+### stirring.webm
+
+> Locked wide camera, still painterly fantasy background. The great black bronze dragon is awake with the amber eye staying wide open. For one beat nothing. Then the enormous forepaw below its chin slowly creeps towards the camera by half a claw length and its talons curl into the loose coins, dislodging a distinct little glittering avalanche of gold down the slope toward us. Metal disks rolling and settling under the claw. Its snout lifts just a little as it watches, suspicious. Stop completely with the claw poised, eye still open. The skeleton in the lower left including its helmet is inanimate and stays fixed throughout. Keep the winding path and entire composition locked, same perspective, same scale. No added items, no attack or fire. A scrape and tinkling metal, no speech or music.
+
+Start on the previous return view. The paw rakes the gold, then retreats. The skeleton stays in view.
+
+### path.webm
+
+> Single shot. Fixed camera looking down from the bend of the rocky path at a watchful black bronze dragon resting on treasure. The dragon's bright golden eye is already open and remains open. Three distinct loose stones tumble one by one off the LOWER LEFT rocky edge of the path, skipping down toward the treasure with a little dust. The huge creature follows their descent with a precise downward sweep of the eye and snout like a cat tracking prey. A pause. Suddenly it raises its gaze and tilts its head a little to look UP LEFT, toward the source of the gravel on the path. Now it understands. Hold that suspicious look for the last second. Its belly remains on the gold. The tiny red plumed skeleton stays fixed on the floor. No camera motion, no zoom, no flames or attack, no new creatures or writing. Preserve composition, horns and detailed painterly lighting. Gravel clatter followed by one low rumble fading into silence. No speech or music.
+
+Start on the old second ascent. Stop with the dragon looking up the path. Keep both exits available.
+
+### air.webm
+
+> Single breathtaking aerial camera plunge. The camera moves alone like a tiny drone diving close along the enormous stationary bronze dragon's brow. Strong clockwise camera ROLL as we bank and dive so the stone columns spin past diagonally and the golden cavern floor rushes below. Then counterroll, leveling out as we skim alongside its face, zeroing in on that luminous gold eye. Freeze on the exact supplied final frame. The eye is already wide open and stays open all the way through. ONLY the camera moves. Absolutely empty foreground, no hands, no arms, no people, no coins flying through shot, no blinking, no fire, no jump cuts, lettering or changes to the anatomy. Keep the same painterly golden light. Soft wind and then stillness. No music or speech.
+
+An earlier draft added hands and loose coins. Start from the ledge profile and finish with the original midair artwork. Add a short bank during the dive, level out and trim before the blink. Hold the 1600 × 900 eye from revision 5e5f53a. Keep the tiny falling reflection for eye.webp.
+
+### fire.webm
+
+> A sudden fatal blast of fire from a gigantic dragon across the hoard. One continuous shot. Camera fixed at floor level. Immediately the horned dragon rears up in a short sharp intake of breath, shoulders rising, wings opening, head coming up into position. Its throat lights orange, it opens its jaws wide and a fierce concentrated jet of fire bursts out toward the camera across the gold coins. End on the blazing supplied frame. Preserve bronze armor and fantasy illustration, smooth dramatic physical movement, no camera motion, no people or new objects. Only a sharp breath and roar of fire. No music, speech or titles.
+
+Start at floor level with the dragon awake and end on the original hoard inferno. Trim the wait before the intake.
+
+### ledge-fire.webm
+
+> Locked camera on the scorched edge of a high rock ledge. One continuous shot. The same long narrow reptilian dragon snout, armored face, curved long ivory horns and yellow eyes throughout. For two full seconds an intense stream of flame shoots up from its mouth, directly toward us. Then fire stops. One small charcoal-black roundish pebble bounces once on the near lit stone rim at bottom left, rolling to rest clearly visible against the amber light. The dragon closes its mouth, lowers its long snout toward the survivor until the nose almost touches the pebble and silently studies that one stone. Hold. Keep the dragon entirely reptilian, exactly the same dragon face and horns as the first frame. No other animals, no human, no teeth after the fire, no gold coins above the floor, no camera motion, no text. Same rich storybook painterly style. Sound of the flame and a single dry tick of stone. No voices or music.
+
+An earlier draft gave the dragon a cat’s muzzle. Start on the original high blast. Slow the shot and stop after the surviving stone lands, before an extra horn appears. The dragon looks down at the stone.
+
+### alert.webp
+
+> Make a precise edit of this square transparent game icon. Keep the same gorgeous painterly black dragon portrait, angle facing down left, silhouette, horn count, bronze-edged scales and amber slit pupil. Make the open eye deeply recessed behind a thick overlapping armored brow above and a high bronze cheek ridge below, with a deep narrow, strongly shadowed cleft between them. Let the brilliant golden eye shine clearly from far INSIDE that dark narrow slot so the sense of depth reads at tiny size. Preserve legibility of the amber eye, jaw closed. Just the isolated head and neck with a small transparent margin, no background, no lettering, no outlines or added elements.
+
+Keep the recess in shadow, with a bright slit pupil.
+
+### skeleton.webp
+
+> Edit this transparent fantasy inventory illustration, preserving the character and gold palette. One motionless skeleton half buried on its side, rib cage buried deep in gold coins on the right, skull wearing the same bronze helmet with especially clear large inward dent on the side and a limp crimson plume trailing sadly left across the gold. Give the skeleton a single spindly forearm extended from in front of its ribs diagonally down toward lower left, the bony fingers outstretched plaintively past the edge of the coins as though reaching for something just out of frame. Dry comic failed adventurer. Keep skull and helmet large. No weapons, no other props, no background, no text. Isolated game item, small transparent margins, square canvas.
+
+The arm now reaches past the gold. The dagger remains a separate object.
+
+### gold.webp
+
+> Edit this transparent fantasy inventory icon, same artwork and square composition. Preserve its rich brown leather, ragged split down the front right with broken stitches, bright gold coins spilling from it and tied neck. Make the split slightly wider and clearly open. Turn the string at right into an unmistakable single long CLOSED oval braided leather wrist loop, arching out to the right like a round handle, large enough to pass a hand through. Keep the small tassel at left. Icon with crisp detail, no background, no lettering, no hand or people. Leave a small transparent margin on all sides.
+
+The separate wrist loop and the broken seam both read at icon size.
+
+### victory.webm
+
+> Only change the facial expression on this single solid gold embossed royal coin game icon. The same crowned bearded king in left profile has finally relaxed. Give him a clear warm, small, genuinely relieved upward smile, raised cheek and a blissfully closed eyelid. It is still entirely sculpted from the same bright polished yellow gold, same beaded border, raised rim, same crown, same orientation, no color added to the face. A round coin facing the camera exactly head-on in orthographic view, centrally framed against transparency, diameter 95% of the square canvas. No shadow behind, no lettering, no other elements.
+
+Use the smiling king as the face of a rendered spinning coin over the existing motionless victory plate. Adjust the height and contact shadow so the coin wobbles down onto the gold. End on the relieved king.
+
+### Independent visual check
+
+The reviewer inspected 22 anonymous images and clips, including unchanged locations and the cover. The climb starts with a closed eye and the second climb begins with an open one. The new leap holds on the eye. Only the close-up shows the falling figure. In victory the blade remains buried and the hilt stays still. The reviewer flagged a backward bounce and a floating coin. A second pass confirmed the escape no longer reverses and the winning coin now spins closer to the gold. The handout dissolve briefly overlaps two poses and the last coin rocks up before it settles.
+
+The fast part of the bank has motion blur. In the previously approved ledge shot, a red shape near the moving paw can look like another helmet. The claw in the capture and the fingers in the skeleton portrait are difficult to count. Individual frames and sampled gestures were checked visually, with the sounds tested separately.

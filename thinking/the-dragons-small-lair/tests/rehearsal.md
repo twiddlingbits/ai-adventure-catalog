@@ -8,11 +8,11 @@ On the ledge, look around. The dragon turns from the gold to look straight at yo
 
 Jump on the second heartbeat. Check that the eye is within reach in midair and a separate strike can still win. Undo and wait in midair. Start down among the coins with the dragon awake. A paw reaches out, jaws open and coins fly with a growl and a clatter. The picture stops just before the bite. No fire, exits, inventory or live targets remain. Let the narration finish the story. Undo should restore the open eye without repeating the growl.
 
-Compare all four single-pass clips with Narration/SFX off and Background on, then the other way round. On a new occurrence each matching effect should play once when enabled. Leave the ledge before the warning ends and listen for the old sound to stop. Wait twice on the ledge instead and check for fire from below, never the paw.
+Compare all ten single-pass location clips with Narration/SFX off and Background on, then the other way round. On a new occurrence each matching effect should play once when enabled. Leave the ledge before the warning ends and listen for the old sound to stop. Wait twice on the ledge instead and check for fire from below, never the paw.
 
 ## Find the previous adventurer in the scene
 
-Watch the silent opening loop through the join. The dragon’s folded wing rises with each breath. It occasionally paws at the coins and shifts its tail. Its eye stays shut. The helmet plume twitches. The skeleton stays put.
+Watch the silent opening loop through the join. The dragon’s folded wing rises with each breath. It occasionally paws at the coins and shifts its tail. Its eye stays shut. Five times the red plume flicks up with the breath, then flops back onto the coins. The skeleton stays put.
 
 Check a fresh opening with normal motion, then with reduced motion. Type a move that stays on the floor. If the loop was playing it should continue without restarting. Check the path marker, the dragon’s face and the skeleton at rest and while the paw reaches. The coins can shift, but the path and bones must stay fixed. Check the enlarged view. Leaving the floor must stop the loop. The background score and narration play separately from the silent video.
 
@@ -26,23 +26,23 @@ On the path, the helmet and red plume appear much smaller down on the gold. The 
 
 ## Check changes of viewpoint and one-time events
 
-In the first spill from the purse, keep the crowned face of a single coin legible. The lit rim, airborne grit and a watchful eye can catch the light. There should be no second coin or repeated spill. Confirm the matching reading and coin effect play at most once for the event, even after a long pause.
+In the first spill from the purse, keep the crowned face of a single coin legible. The coin rebounds, the head dips after it, then the dragon looks back. Check the handout loop at its join. There should be no second coin or repeated spill. Confirm the matching reading and coin effect play at most once for the event, even after a long pause.
 
 Start at the bend, already halfway up. Check first-path.webm and first-path.mp3 together. Below the path the dragon starts asleep, a large stone strikes and a single yellow eye opens. The helmet stays on the floor. Watch past the end. The eye must stay open and the snoring must stop. Check both exits and the dragon target.
 
-Return to the floor. The raised snout and open eye must persist. On the next climb, check path.webm and loose-gravel.mp3 through the loop. Gravel falls while the eye tracks it. The path and skeleton stay fixed. Loose gravel is scenery. Check both exits again.
+Return to the floor. The raised snout and open eye must persist. The paw should rake through the gold, sending coins sliding. On the next climb, check path.webm and loose-gravel.mp3. Gravel falls and the dragon lifts its head to look up the path. Both shots play once. The path and skeleton stay fixed. Loose gravel is scenery. Check both exits again.
 
-Arrive looking down over the ledge. In ledge.webm the open eye starts far below. A paw bats a coin across the hoard. Listen for the claw, scattering coins and breath in ledge.mp3. The head follows the coin and holds in profile. The dragon must not face the player, flare its nostrils or attack here. The coin below is separate from the one on the ledge. There is no purse handout for the dragon’s own coin. Keep the movable coin and skeleton out of the foreground. Check the dragon target during the rise and the jump marker on the rock. Two actions remain however long you watch. After the first action the warning begins from that profile. The leap freezes the instant of free fall. Each fire ending should show a continuing blast with a different viewpoint and no live targets. The victory scene stays motionless.
+Arrive looking down over the ledge. In ledge.webm the open eye starts far below. A paw bats a coin across the hoard. Listen for the claw, scattering coins and breath in ledge.mp3. The head follows the coin and holds in profile. The dragon must not face the player, flare its nostrils or attack here. The coin below is separate from the one on the ledge. There is no purse handout for the dragon’s own coin. Keep the movable coin and skeleton out of the foreground. Check the dragon target during the rise and the jump marker on the rock. Two actions remain however long you watch. After the first action the warning begins from that profile. The leap banks into the frozen eye. Each fire ending plays once with its own viewpoint and no live targets. Only the king’s coin moves in victory.
 
 ## Loose coins and the purse
 
-Pick up a handful of loose gold. Check that the carried item uses `coins.webp`, distinct from the torn purse in `gold.webp`. Take the purse as well. On the high ledge look for a single coin with the king's profile in `coin.webp` under Here. The handful and purse should still be under Carrying. Open each close-up and play its short caption. No turn should pass until the player chooses an action. Try taking the ledge coin, then Undo. Check that the single coin can leave the ledge without a duplicate in the background.
+Pick up a handful of loose gold. Check that the carried item uses `coins.webp`, distinct from the torn purse in `gold.webp`. Take the purse as well. On the high ledge look for a single coin with the king's profile in `coin.webp` under Here. The handful and purse should still be under Carrying. Check the purse’s braided wrist loop, torn stitches and spill. Open each close-up and play its short caption. No turn should pass until the player chooses an action. Try taking the ledge coin, then Undo. Check that the single coin can leave the ledge without a duplicate in the background.
 
 On a phone, check that the door offers the leap, the shortcut offers the way down and Menu lists both. Open Menu while the keyboard is up and verify that Audio is available there.
 
 ## The two weapons
 
-Check the opening for the previous adventurer lying half buried in coins, his red plume drooping, and a gentle joke. Examine both weapons and the dragon's face. Can a new player infer the importance of reach without being told the solution? Take the dagger, then try taking the sword as well. Check that the dagger stays in hand until the player chooses to exchange or drop it. Try the exchange both ways. Check the floor icons on departure and return.
+Check the opening for the previous adventurer lying half buried in coins, his red plume drooping, and a gentle joke. Compare the smaller ruby dagger against the thin long sword. The skeleton should reach past the gold in its close-up. Examine the shadow between the armored brow and cheek. Can a new player infer the importance of reach without being told the solution? Take the dagger, then try taking the sword as well. Check that the dagger stays in hand until the player chooses to exchange or drop it. Try the exchange both ways. Check the floor icons on departure and return.
 
 With the dagger, climb to the ledge and leap, aiming at the open eye. Its guard should catch on bronze. Listen for the ping and check the fire illustration. Undo and compare with the sword.
 
@@ -52,14 +52,14 @@ Take the purse and one weapon. Climb to the bend. Check for a falling coin, the 
 
 ## Victory
 
-Take the sword and climb to the ledge. Try both an aimed leap and a leap followed by a thrust through the open eye. Check the ending, inventory and nearby items. The sword stays buried. It cannot be taken again.
+Take the sword and climb to the ledge. Try both an aimed leap and a leap followed by a thrust through the open eye. Check the ending, inventory and nearby items. One final coin spins into the foreground and comes to rest on the smiling king. The dragon and sword stay still. It cannot be taken again.
 
 Compare the victory illustration with the original at catalog revision `cddd6b2`, path `thinking/the-dragons-small-lair/images/victory.webp`. Randomize both names. Both versions show a dragon lying still on coins. Only the current one should show the guard against the golden eye and no exposed blade. Reject a blade entering the armored crown or disappearing behind the brow. A correct filename or a win alone cannot pass this check.
 
 ## Midair
 
-Leap without specifying the attack. Compare the main view with the enlarged object illustration. Both eyes have a narrow vertical pupil. Only the close-up shows the tiny falling silhouette to the right of it. The player’s identity and equipment should remain indistinct. Inspecting the illustration must leave time to strike.
+Leap without specifying the attack, before and after the warning. The lair banks past and the view rushes toward the open eye. Compare the frozen last frame to air.webp from 5e5f53a. Check the eye target, reduced motion, inventory and Undo without spending the one midair action. Compare the main view with the enlarged object illustration. Both eyes have a narrow vertical pupil. Only the close-up shows the tiny falling silhouette to the right of it. The player’s identity and equipment should remain indistinct. Inspecting the illustration must leave time to strike.
 
 ## Fire
 
-Return to the hoard after the first climb. Climb to the bend again and listen for the change as loose stones fall. Start down again. Look for flames coming up over a rock edge and the hoard far below. Undo and try retreating from the high ledge, both immediately and after the nostrils flare. Check that the gravel falls from the entrance to the ledge and that the upper path is still solid rock. Compare both with a blow against the dragon’s scales from the floor, where the fire should sweep across the gold.
+Return to the hoard after the first climb. Climb to the bend again and listen for the change as loose stones fall. Start down again. Look for flames coming up over a rock edge and the hoard far below. One pebble survives for the dragon to inspect after the flames. Undo and try retreating from the high ledge, both immediately and after the nostrils flare. Check that the gravel falls from the entrance to the ledge and that the upper path is still solid rock. Compare both with a blow against the dragon’s scales from the floor, where the dragon draws breath before fire sweeps across the gold.

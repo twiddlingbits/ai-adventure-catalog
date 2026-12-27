@@ -33,8 +33,8 @@
     {
       "file": "stirring.webm",
       "kind": "location",
-      "description": "Back on the floor after descending from the path. A yellow eye shifts in the light. The dragon holds its snout above the coins. The red-plumed skeleton is still half buried at lower left. Dust drifts in the sunbeams beside the winding path.",
-      "caption": "The dragon holds its snout above the coins, one yellow eye still open. The helmeted skeleton still lies half buried in the foreground. The path winds up the left wall.",
+      "description": "Back on the floor after descending from the bend. The open-eyed dragon creeps a paw forward through loose gold. Coins slide down, the claws curl. Its snout stays up. The skeleton stays below it and the path winds up the left wall.",
+      "caption": "One eye watches. A claw creeps forward and a trickle of coins gives it away.",
       "exitMarkers": [
         {
           "marker": "rocky-path",
@@ -57,7 +57,8 @@
           "width": 23,
           "height": 20
         }
-      ]
+      ],
+      "loop": false
     },
     {
       "file": "first-path.webm",
@@ -90,8 +91,8 @@
     {
       "file": "path.webm",
       "kind": "location",
-      "description": "On a return to the bend, the dragon is already awake. Its open eye follows the shower of gravel from the path down to the gold. Its muzzle stays down. The red-plumed skeleton is far below.",
-      "caption": "Gravel falls from the bend in the path. Far below, the dragon has opened one eye. A small red plume marks the skeleton on the gold.",
+      "description": "On the second climb to the bend. The eye is already open. Loose stones bounce down the path and the dragon raises its head to look up toward their source. The little red plume is far below.",
+      "caption": "Stones rattle down. The dragon looks back up the path.",
       "exitMarkers": [
         {
           "marker": "up-to-ledge",
@@ -112,7 +113,8 @@
           "width": 55,
           "height": 45
         }
-      ]
+      ],
+      "loop": false
     },
     {
       "file": "ledge.webm",
@@ -161,10 +163,10 @@
       ]
     },
     {
-      "file": "air.webp",
+      "file": "air.webm",
       "kind": "location",
-      "description": "Suspended in midair. Exactly one action remains before landing. A wide-open golden eye fills the view, its pupil a vertical black slit. Three coin-like glints shine along the lower rim. The zigzag path blurs at far left.",
-      "caption": "A huge yellow eye fills your view. Far below it the gold glitters.",
+      "description": "In midair after leaping. Exactly one action remains. The cavern rolls past and time stops on a huge open gold eye, black slit pupil and three gold glints. The path blurs at far left.",
+      "caption": "The cavern spins past. Time stops with one wide-open golden eye within reach.",
       "objectTargets": [
         {
           "image": "eye.webp",
@@ -173,25 +175,29 @@
           "width": 42,
           "height": 53
         }
-      ]
+      ],
+      "loop": false
     },
     {
-      "file": "victory.webp",
+      "file": "victory.webm",
       "kind": "location",
-      "description": "Victory only. The dragon lies still on the gold, jaws slack and forepaw curled upward. The sword hilt projects up and left from its yellow eye, gold guard against the eye. No blade is visible. The skeleton with the red plume lies half buried in front of its snout.",
-      "caption": "The dragon lies limp on the coins behind the half-buried skeleton. A dark sword hilt projects from its golden eye, the blade buried up to the guard."
+      "description": "Victory only. The dragon lies still, jaws slack and forepaw curled upward. The sword guard rests against the eye. No blade is visible. Behind the skeleton the hoard glitters. A spinning coin settles with the king smiling.",
+      "caption": "The dragon lies limp, the sword buried to the hilt in its eye. A coin spins to a stop. The king looks relieved.",
+      "loop": false
     },
     {
       "file": "fire.webm",
       "kind": "location",
-      "description": "Defeat by fire at hoard level or after a failed strike during the leap. Seen from the coins, the dragon spreads its wings. A continuous jet of fire pours down to the left. Sparks rise over rolling flames.",
-      "caption": "The dragon rears up and the cave fills with a torrent of flame."
+      "description": "Fatal blast from the hoard or after a failed strike during the leap. Seen from the gold, the dragon draws breath, rears and spreads its wings. A jet of fire sweeps across the coins.",
+      "caption": "The dragon draws breath, rears up and floods the hoard with fire.",
+      "loop": false
     },
     {
       "file": "ledge-fire.webm",
       "kind": "location",
-      "description": "Defeat by fire on the rocky path or high ledge, including retreat or lingering on the ledge. Seen from above the rim, the dragon blasts a continuous stream of fire up over the cliff. Sparks rise and fragments tumble. Its feet and coiled tail are far below.",
-      "caption": "The dragon blasts fire up over the rocky rim. Far below, its claws rest on the gold."
+      "description": "Fatal blast on the rocky path or high ledge. Fire pours up from below. As the smoke clears the dragon takes an interest in one surviving pebble on the rim.",
+      "caption": "Fire sweeps up over the rim. The dragon inspects a solitary surviving pebble.",
+      "loop": false
     },
     {
       "file": "caught.webm",
@@ -210,19 +216,19 @@
       "file": "dagger.webp",
       "kind": "object",
       "description": "The short dagger, on the hoard or carried in place of the sword. Its silver blade widens in the middle. A gold guard curls around the dark red grip, with a faceted red stone in the pommel.",
-      "caption": "A short dagger with an ornate grip."
+      "caption": "A short, broad dagger with a ruby in its ornate gold pommel."
     },
     {
       "file": "skeleton.webp",
       "kind": "object",
       "description": "The previous adventurer on the floor of the lair. A skeleton lies on its side half buried in coins, one arm stretched out in front. A long red plume droops from a dented bronze helmet onto the gold.",
-      "caption": "A helmeted skeleton lies half buried in gold coins."
+      "caption": "Fingers reach out across the gold. A red plume droops from a badly dented helmet."
     },
     {
       "file": "gold.webp",
       "kind": "object",
-      "description": "The portable purse of gold. The hoard itself is scenery. Knotted drawstrings hang from a worn reddish-brown leather pouch. Stamped coins spill from a ragged tear low on the right.",
-      "caption": "Gold coins spill from the torn seam of a leather purse."
+      "description": "The portable purse. A leather wrist loop hangs to the right. Gold coins spill through broken stitches in a broad split. The hoard itself is scenery.",
+      "caption": "A braided wrist loop hangs from a leather purse. Coins spill through the split seam."
     },
     {
       "file": "coin.webp",
@@ -245,8 +251,8 @@
     {
       "file": "alert.webp",
       "kind": "object",
-      "description": "The dragon to examine from the rocky path, the high ledge or the floor after the first climb. Its head faces left, mouth closed. A bright golden eye with a black slit pupil is open below two swept-back horns.",
-      "caption": "The dragon lifts its horned head and looks down."
+      "description": "The awake dragon to examine from the bend, ledge or floor after the first climb. A narrow shadow separates the bronze brow and raised cheek. A gold eye gleams deep in the gap.",
+      "caption": "A golden eye glints deep between the ridges of brow and cheek."
     },
     {
       "file": "eye.webp",
@@ -257,8 +263,8 @@
     {
       "file": "runaway.webm",
       "kind": "handout",
-      "description": "Only at the first spill from the split purse on the climb, with runaway-coin.mp3. A single gold coin hangs mid-bounce above stone and grit. Light sweeps over the crowned king and beaded rim. Behind it a golden eye watches from the hoard, a small red plume below the snout.",
-      "caption": "The king looks more worried with every bounce."
+      "description": "First spill from the split purse on the climb only. Pair with runaway-coin.mp3. A single gold coin tumbles and bounces on stone. The crowned king spins past as the dragon dips its head after the coin and looks back.",
+      "caption": "The king goes bouncing down the stones. The dragon follows every bounce."
     }
   ]
 }

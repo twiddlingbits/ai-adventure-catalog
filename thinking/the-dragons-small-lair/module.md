@@ -57,7 +57,7 @@ The player has two heartbeats (two turns) on the ledge. After the first, the dra
 
 ### In midair
 
-If the dragon is still drowsy, the leap wakes it fully. For one heartbeat the world stands still. The gold is far below. The great yellow eye is wide open and, for the first time, within reach. A close look reveals the player’s own reflection rushing up to meet them.
+If the dragon is still drowsy, the leap wakes it fully. The cavern spins past as the player falls. For one heartbeat the world stands still. The gold is far below. The great yellow eye is wide open and, for the first time, within reach. A close look reveals the player’s own reflection rushing up to meet them.
 
 There’s time for just one action before the player hits the gold.
 
@@ -73,7 +73,7 @@ If the player lands while the dragon is still very much alive, they roll to thei
 
 ### Illustrations
 
-The dragon’s portrait changes when it stirs. The flaring nostrils mark the last heartbeat on the ledge. In midair the eye has a close-up of its own. From the path and the ledge, fire roars up from below. Down on the hoard it sweeps across the coins. At victory or defeat the final illustration stands alone. There’s nothing left to carry or examine.
+The dragon’s portrait changes when it stirs. The flaring nostrils mark the last heartbeat on the ledge. The leap ends frozen on the open eye. In midair the eye has a close-up of its own. From the path and the ledge, fire roars up from below. Down on the hoard it sweeps across the coins. At victory or defeat the final illustration stands alone. There’s nothing left to carry or examine.
 
 ### Sound
 
@@ -84,6 +84,8 @@ The dragon never speaks. Tell the opening live around the recorded punchline “
 Start the music, “The King Looks Worried”, with the opening. Keep it playing throughout the adventure. Choose it again on every change of location so it carries straight through the climb, the leap and any return to the hoard.
 
 Open with one little slide of coins over the music. If two things make a noise at once, give the more interesting one the stage. The little ping deserves its moment.
+
+Pair the victory with last-coin.mp3 and a fatal blast with fire-breath.mp3. Give a failed strike’s ping priority over the flames.
 
 The first climb to the bend ends the snoring (first-path.webm and first-path.mp3). On the next climb the dragon is already watching (path.webm and loose-gravel.mp3). A coin escaping the purse takes precedence over either sound.
 
