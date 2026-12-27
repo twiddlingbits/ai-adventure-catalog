@@ -11,9 +11,19 @@
       "description": "A small avalanche of coins as someone wakes, steps off the tail or shifts the treasure."
     },
     {
+      "file": "first-path.mp3",
+      "kind": "event",
+      "description": "On first-path.webm, a last snore, then the clatter of the stone that wakes the dragon. If the purse spills, use runaway-coin.mp3 instead."
+    },
+    {
+      "file": "ledge.mp3",
+      "kind": "event",
+      "description": "On arrival at the high ledge with ledge.webm, the great head rises from the gold. The scent and warning come later."
+    },
+    {
       "file": "loose-gravel.mp3",
       "kind": "event",
-      "description": "Gravel tumbles down the path and one pebble taps a hard snout. Particularly apt for the first climb."
+      "description": "On the return climb to the bend, gravel rattles down while the open eye follows it. Use with path.webm unless a coin spills."
     },
     {
       "file": "runaway-coin.mp3",

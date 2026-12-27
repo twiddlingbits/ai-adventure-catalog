@@ -34,7 +34,7 @@
       "file": "stirring.webm",
       "kind": "location",
       "description": "Back on the floor after descending from the path. A yellow eye shifts in the light. The dragon holds its snout above the coins. The red-plumed skeleton is still half buried at lower left. Dust drifts in the sunbeams beside the winding path.",
-      "caption": "The dragon raises its snout and opens one yellow eye. The helmeted skeleton still lies half buried in the foreground. The path winds up the left wall.",
+      "caption": "The dragon holds its snout above the coins, one yellow eye still open. The helmeted skeleton still lies half buried in the foreground. The path winds up the left wall.",
       "exitMarkers": [
         {
           "marker": "rocky-path",
@@ -60,9 +60,37 @@
       ]
     },
     {
+      "file": "first-path.webm",
+      "loop": false,
+      "kind": "location",
+      "description": "First visit to the bend on the rocky path. From halfway up, the sleeping dragon lies below. A large stone skips off the ridge above its snout. One yellow eye opens and stays open. The plumed skeleton is far below on the gold.",
+      "caption": "A stone strikes the dragon above the snout. One great yellow eye opens.",
+      "exitMarkers": [
+        {
+          "marker": "up-to-ledge",
+          "x": 24,
+          "y": 12
+        },
+        {
+          "marker": "down-to-hoard",
+          "x": 32,
+          "y": 87
+        }
+      ],
+      "objectTargets": [
+        {
+          "image": "alert.webp",
+          "x": 38,
+          "y": 30,
+          "width": 55,
+          "height": 45
+        }
+      ]
+    },
+    {
       "file": "path.webm",
       "kind": "location",
-      "description": "At the bend between the hoard and ledge. Showers of small stones tumble off the path to the gold. The dragon’s open eye follows the gravel, muzzle down. The tiny red-plumed skeleton on the hoard is distant scenery.",
+      "description": "On a return to the bend, the dragon is already awake. Its open eye follows the shower of gravel from the path down to the gold. Its muzzle stays down. The red-plumed skeleton is far below.",
       "caption": "Gravel falls from the bend in the path. Far below, the dragon has opened one eye. A small red plume marks the skeleton on the gold.",
       "exitMarkers": [
         {
@@ -89,24 +117,25 @@
     {
       "file": "ledge.webm",
       "kind": "location",
-      "description": "On arriving at the high ledge, with two heartbeats left. Over the lip of rock at lower left, the dragon arches its neck from the right. Its gaze shifts, amber eye open and jaws shut. Coins gleam far below inside the curl of its tail.",
-      "caption": "Across a short drop from the lip of the ledge, a horned head sweeps over the gold.",
+      "description": "Arrival on the high ledge, with two heartbeats left. Looking down over the rock lip, the dragon’s eye is already open. Its head rises from the gold and swings close, jaws briefly parting before it settles in profile. Its gaze passes just below the player.",
+      "caption": "Far below, the dragon lifts its head from the gold. It swings up almost level with you.",
       "exitMarkers": [
         {
           "marker": "jump",
-          "x": 24,
-          "y": 61
+          "x": 14,
+          "y": 78
         }
       ],
       "objectTargets": [
         {
           "image": "alert.webp",
-          "x": 29,
-          "y": 7,
-          "width": 54,
-          "height": 47
+          "x": 21,
+          "y": 12,
+          "width": 60,
+          "height": 72
         }
-      ]
+      ],
+      "loop": false
     },
     {
       "file": "warning.webm",
@@ -168,7 +197,7 @@
       "file": "caught.webm",
       "loop": false,
       "kind": "location",
-      "description": "Defeat only after landing on the gold and being caught and eaten. Pair with caught.mp3. The dragon lunges, jaws open, scattering coins. The path is at left. Four huge claws reach toward the viewer. The picture stops just before the bite. No fire.",
+      "description": "Defeat after landing alive on the hoard. Down among the coins, the awake dragon surges forward, opens its jaws and reaches out. Coins scatter over the plumed helmet as its claws fill the foreground. The shot stops just before the bite. No fire.",
       "caption": "The dragon lunges, jaws wide. A huge claw scatters the coins in front of you."
     },
     {

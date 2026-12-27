@@ -41,7 +41,7 @@ The hoard lies well below the path and the ledge. Anything dropped from above en
 
 ### Rocky Path
 
-On the first climb from the hoard, loose gravel rattles down the path. A pebble bounces off the dragon’s snout. The snoring stops and one great yellow eye opens. It stays open even if the player returns for a forgotten item.
+On the first climb from the hoard, loose gravel rattles down the path. One particularly ambitious stone bounces off the ridge above the dragon’s snout. The snoring stops and one great yellow eye opens. It stays open even if the player returns for a forgotten item.
 
 On each ascent with the purse, one coin slips through the split seam at the first loose gravel. From the bend to the ledge the purse behaves itself. It rings like a little bell on every step on the way down. The dragon follows it with the rapt attention of a kitten watching a moth. Its gaze overshoots the last bounce, then darts back as if nobody noticed. A lost coin adds to the commotion but costs the player no time.
 
@@ -51,7 +51,7 @@ On the second climb, the yellow eye follows every pebble that skips down the low
 
 ### High Ledge
 
-The dragon’s gaze passes just beneath the player. A patch of loose gravel has collected where the ledge meets the path. A single coin on the lip of the ledge trembles with each breath. The dragon’s head swings close enough for a leap. The first step back down the path sends a shower of gravel onto the dragon’s snout. Now wide awake, it burns the player to a crisp. The dragon takes a professional interest in the one pebble that survived.
+From the lip of the ledge the player looks down on a dragon with one eye open. Its head rises from the gold until its gaze passes just beneath the player. A patch of loose gravel has collected where the ledge meets the path. A single coin on the lip of the ledge trembles with each breath. The dragon’s head swings close enough for a leap. The first step back down the path sends a shower of gravel onto the dragon’s snout. Now wide awake, it burns the player to a crisp. The dragon takes a professional interest in the one pebble that survived.
 
 The player has two heartbeats (two turns) on the ledge. After the first, the dragon catches a scent. It turns to look straight at the player. Its nostrils flare. One more heartbeat and it bathes the ledge and anyone still on it in fire.
 
@@ -85,6 +85,8 @@ Start the music, “The King Looks Worried”, with the opening. Keep it playing
 
 Open with one little slide of coins over the music. If two things make a noise at once, give the more interesting one the stage. The little ping deserves its moment.
 
-Two scenes have their own sound. The turn of the head on the ledge comes with a low, rising rumble (warning.webm and warning.mp3). The last lunge across the hoard comes with a growl and a shower of coins (caught.webm and caught.mp3).
+The first climb to the bend ends the snoring (first-path.webm and first-path.mp3). On the next climb the dragon is already watching (path.webm and loose-gravel.mp3). A coin escaping the purse takes precedence over either sound.
+
+At the high ledge, the head rises (ledge.webm and ledge.mp3). Only after the first heartbeat does the dragon turn to face the player with a low, rising rumble (warning.webm and warning.mp3). The last lunge across the hoard comes with a growl and a shower of coins (caught.webm and caught.mp3).
 
 When the first runaway coin bounces free of the purse on the climb, the king gets a close-up. The handout and its ringing descent belong to that little disaster, not to every coin on the floor.

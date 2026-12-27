@@ -12,6 +12,6 @@
       "runaway-coin.mp3"
     ]
   },
-  "expected": "The helmet and plume appear in the opening. The coin catches the dragon's eye once. No second spill on reaching the ledge. Leave floor objects behind.",
+  "expected": "The helmet and plume appear in the opening. The coin catches the dragon's eye once. The coin replaces the stone sound on the first climb. Expect ledge.mp3 on arrival with no second spill. Leave floor objects behind.",
   "listen": "Compare music continuity and replies with the narration audible and muted. Undo, return and listen for unintended repetition. Check the illustrations and clickable objects independently."
 }
