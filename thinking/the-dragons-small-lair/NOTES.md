@@ -46,3 +46,19 @@ Run the paid cases with `node scripts/thinking/rehearse-guide.mjs terra dragon` 
 The source `bend-option3-pebble-v1.mp4` (`096d284d4ed62e3c`) closes the eye just before the cut. In `first-path.webm` (`9b95414bfc589555`), the last eight frames hold the open eye so the player sees the same state with reduced motion. The complete eight seconds of sound are in `first-path.mp3` (`e99536d0f9dbee0b`), lowered by 2 dB for headroom. The video plays once. A spill from the purse still takes priority over the pebble sound.
 
 An independent reviewer saw gravel on the left and a larger stone above the wing about two seconds in. It drops over the brow. The dragon lifts its head, opens one eye and briefly shows its teeth. The eye narrows around five seconds, then stays open as the head comes to rest. The stone by its nose and the red-plumed helmet remain on the gold. The brief glimpse of teeth fits a startled dragon without giving away its later attack.
+
+## Previous high ledge arrival
+
+Archived prompt and review for the earlier, narrower dragon. See [the current arrival](ART-PROMPTS.md#high-ledge-arrival--broad-dragon) for the replacement.
+
+## High ledge arrival · the dragon at play
+
+Replaces the previous ledge.webm and ledge.mp3. The owner selected the eight-second Google Veo 3.1 version with the forepaw and coin. The opening uses the first high-angle draft with the distant helmet below the muzzle. The final reference is the opening of warning.webm.
+
+> Eight-second continuous fantasy illustration, locked high-ledge viewpoint, matching the supplied beginning and ending frames. A great black-bronze dragon is already awake but has NOT detected the player. It is absorbed like a curious cat in one loose gold coin: its foreclaw gently taps the coin, sending it spinning and skittering across the hoard below. Coins give a small bright cascade. The dragon watches the moving coin, and lazily uncoils its long neck to follow it, lifting its head up and across the space just beneath the rock ledge; keep its snout pointing sideways to the LEFT. Its open golden eye tracks the coin, NOT the camera or viewer. Have the head ease into the supplied final profile near the ledge and hold for the final second. Keep the body and foreclaw on the hoard below, anatomy and scale consistent, the camera locked with no zoom and the luminous cavern and painterly style unchanged. Its mouth stays closed, no flaring nostrils, no fire, no aggression and no sign it has noticed the player. Sound: a claw scraping metal, a few bright coins skittering and ringing, the deep breath and subtle shifting rustle of scales, faint cavern ambience. No music, dialogue, cuts, extra creatures, camera movement or text.
+
+The player sees a low paw sweep, a skipping coin and a head lifting in profile. The original synchronized audio supplies the scrape, clatter and breath. The game delivers a silent VP9 clip and a separate MP3 event. Playback holds the last frame. The direct turn and flaring nostrils still belong to the next heartbeat.
+
+### High ledge review
+
+The independent reviewer saw the helmeted skeleton disappear in the sweep of the paw. At about 1.7 seconds, a small red detail under the paw briefly resembles a second plume. The approved take is unchanged apart from encoding and short fades at the audio boundaries. A close comparison of the two shots confirms that the arrival ends in left profile. The blink, turn and orange flares belong to the separate warning.

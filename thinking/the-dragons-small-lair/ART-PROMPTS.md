@@ -276,17 +276,7 @@ An independent reviewer opened the eleven anonymous stills and inspected all 2,5
 
 The ledge coin remains a separate object so it can be picked up. Its movement is described in the prose. The floor caption now keeps the eye open on a return visit. The narration cue refers to the large stone.
 
-## High ledge arrival · the dragon at play
-
-Replaces the previous ledge.webm and ledge.mp3. The owner selected the eight-second Google Veo 3.1 version with the forepaw and coin. The opening uses the first high-angle draft with the distant helmet below the muzzle. The final reference is the opening of warning.webm.
-
-> Eight-second continuous fantasy illustration, locked high-ledge viewpoint, matching the supplied beginning and ending frames. A great black-bronze dragon is already awake but has NOT detected the player. It is absorbed like a curious cat in one loose gold coin: its foreclaw gently taps the coin, sending it spinning and skittering across the hoard below. Coins give a small bright cascade. The dragon watches the moving coin, and lazily uncoils its long neck to follow it, lifting its head up and across the space just beneath the rock ledge; keep its snout pointing sideways to the LEFT. Its open golden eye tracks the coin, NOT the camera or viewer. Have the head ease into the supplied final profile near the ledge and hold for the final second. Keep the body and foreclaw on the hoard below, anatomy and scale consistent, the camera locked with no zoom and the luminous cavern and painterly style unchanged. Its mouth stays closed, no flaring nostrils, no fire, no aggression and no sign it has noticed the player. Sound: a claw scraping metal, a few bright coins skittering and ringing, the deep breath and subtle shifting rustle of scales, faint cavern ambience. No music, dialogue, cuts, extra creatures, camera movement or text.
-
-The player sees a low paw sweep, a skipping coin and a head lifting in profile. The original synchronized audio supplies the scrape, clatter and breath. The game delivers a silent VP9 clip and a separate MP3 event. Playback holds the last frame. The direct turn and flaring nostrils still belong to the next heartbeat.
-
-### High ledge review
-
-The independent reviewer saw the helmeted skeleton disappear in the sweep of the paw. At about 1.7 seconds, a small red detail under the paw briefly resembles a second plume. The approved take is unchanged apart from encoding and short fades at the audio boundaries. A close comparison of the two shots confirms that the arrival ends in left profile. The blink, turn and orange flares belong to the separate warning.
+[Earlier high ledge prompt and review](NOTES.md#previous-high-ledge-arrival)
 
 ## The leap and the last coin
 
@@ -411,3 +401,13 @@ The independent reviewer inspected all twelve stills including the cover and dec
 Veo 3.1, 8s, 720p. Overhead to floor. Full cut slow, fast ending rushed. Approved 10: first 4.5s at 2.5x, then normal. Blind review saw a brief jaw lift, hilt at eye, no portrait coin. See [rehearsal](tests/rehearsal.md#victory).
 
 > A single continuous illustrated fantasy camera movement, after the story action has already ended. The camera starts high in the cavern in the supplied first frame, looking down at the SAME motionless defeated dragon on the gold, with one sword hilt already fixed in its eye. The CAMERA descends directly toward the gold immediately in front of the dragon head. The head grows larger only because the viewpoint moves nearer. A gentle falling tilt and brief landing jolt, then the view steadies at ground level facing the SAME still dragon and matches the supplied final frame. Throughout the clip the dragon remains dead and motionless, the ONE existing hilt stays in its eye, and the background retains the same basalt path, warm sunbeams and small gold coins. The camera is the viewpoint, so no human figure or body is visible. Do not add any weapon, skeleton, helmet, giant coin, fire, gore, text or scene cut. Sound: a short rush of air, a soft landing on coins and a small settling clatter. No music, no speech.
+
+## High ledge arrival · broad dragon
+
+The author chose the wider head and heavier body. Match the dragon on the hoard. Begin high above the coins and end with the dragon still looking to the left. Use the revised first and last frames. The turn toward the player belongs to the next scene.
+
+Google Veo, 8 seconds, 1280 × 720, with sound. Source SHA-256 `3cb420db16f0888683a2574e83d549eeb8437543f57d503a5b3d966e1b347590`.
+
+> One continuous eight-second painterly fantasy scene from the fixed high ledge viewpoint, matching the supplied beginning and ending frames. This is the same large black-bronze dragon from the hoard: stocky powerful body, deep chest, thick muscular neck, broad heavy skull and a short wide blunt snout, with two pale horns. It is awake but has not noticed the player. Its forepaw slowly bats a small ordinary gold coin across the hoard, then its amber eye follows the coin and its broad head rises naturally toward the ledge, keeping the snout pointed sideways left. Settle into the supplied ending profile and hold briefly. Keep the dragon thick and sturdy in every frame, no long narrow muzzle, no serpentine skinny body. The body and single forepaw remain on the hoard. One red-plumed skeleton stays motionless in the same place; do not create another skeleton or red shape. Closed mouth, no fire, no direct look at the viewer, no player, no sword, no text, no cuts and no camera movement. Synchronized sound: quiet scraping talons, a few small coins ringing, deep breath and scales shifting. No dialogue and no music.
+
+The approved take shows teeth briefly around four seconds. It stays in profile. The claws, coins and breath play once in ledge.mp3. The WebM plays the complete shot, then repeats a quiet tail movement from the closing frames. The first export became blocky at eight seconds. The independent reviewer confirmed that encoding the ending separately and joining the streams preserved the scales and light at both joins. The warning cuts to a closer, narrower profile before the dragon turns.

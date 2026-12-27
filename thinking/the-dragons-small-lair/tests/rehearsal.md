@@ -11,7 +11,7 @@ Watch the introduction and at least two joins on desktop and phone. Try a reply 
 | lair.webm | 0 | Sleeping, breathing and twitching plume | No introduction |
 | runaway.webm | 0 | The coin handout | The sound and loss of one coin |
 | first-path.webm | 8 | Open eye, quiet movement in the wing and dust | Pebble and awakening |
-| ledge.webm | 8 | The head breathes and dips in profile | Batting the coin and rising |
+| ledge.webm | 8 | The tail shifts slightly below the head in profile | Batting the coin and rising |
 | warning.webm | 8 | Unbroken stare, faint heat and breath | The turn and bright flare |
 | stirring.webm | 5.958 | Wary breathing above the gold | The reach and sliding coins |
 | fire.webm | 4.417 | Rolling flames | Rearing up and drawing breath |
@@ -50,7 +50,7 @@ Climb to the bend without the purse. Check first-path.webm and first-path.mp3 to
 
 Return to the floor. The raised snout and open eye must persist. The paw should rake through the gold, sending coins sliding. On the next climb, check path.webm and loose-gravel.mp3. Gravel falls and the dragon lifts its head to look up the path. The claw reaches once before the dragon breathes and watches. The second climb ends on a held pose. The path and skeleton stay fixed. The stones falling in the animation are scenery. The loose gravel within reach at the bend keeps its own item illustration. Check both exits again.
 
-Arrive looking down over the ledge. In ledge.webm the open eye starts far below. A paw bats a coin across the hoard. Listen for the claw, scattering coins and breath in ledge.mp3. The head follows the coin and holds in profile. The dragon must not face the player, flare its nostrils or attack here. The coin below is separate from the one on the ledge. There is no purse handout for the dragon’s own coin. Keep the movable coin and skeleton out of the foreground. Check the dragon target during the rise and the jump marker on the rock. Two actions remain however long you watch. After the first action the warning begins from that profile. The leap banks into the frozen eye. The hoard fire keeps burning, while the high blast ends on one stone. Neither ending has live targets. The victory descent plays once and holds on the dragon.
+Arrive looking down over the ledge. In ledge.webm the open eye starts far below. A paw sweeps coins beside the helmeted skeleton. The broad head rises and the dragon briefly shows its teeth. The tail curls around its paw. Listen for the claw, scattering coins and breath in ledge.mp3. The sound plays once, even if the player lingers. At eight seconds check that the horns, scales, light and coins stay sharp. The head should remain in profile while the tail moves slightly. Watch two returns without another reach or a new turn. The head follows the coin and holds in profile. The dragon must not face the player, flare its nostrils or attack here. The coin below is separate from the one on the ledge. There is no purse handout for the dragon’s own coin. Keep the movable coin and skeleton out of the foreground. Check the dragon target during the rise and the jump marker on the rock. Two actions remain however long you watch. After the first action the warning begins from that profile. The leap banks into the frozen eye. The hoard fire keeps burning, while the high blast ends on one stone. Neither ending has live targets. The victory descent plays once and holds on the dragon.
 
 ## Loose coins and the purse
 
