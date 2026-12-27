@@ -256,33 +256,7 @@ The reviewer inspected all 20 anonymous illustrations plus the cover. The head t
 
 These three shots play once. Each begins at the new viewpoint. The dragon carries its pose across the cut. Separate MP3 effects come from the same Veo takes. The shots play silently if their sounds are off.
 
-### images/first-path.webm and effects/first-path.mp3
-
-Image generation edit using the original bend as the target and the sleeping dragon at floor level as reference. The starting frame looks down on the shut eye from the path.
-
-> Use case: precise-object-edit. Frame 1 is the edit target. Frame 2 is only a reference for the sleeping dragon's closed eyelid and its dark bronze-black scales. Return a single 16:9 landscape full bleed frame exactly matching the first image's painted composition from the bend halfway up the left wall. Change only the dragon's visible eyelid to be completely shut in relaxed sleep. Replace the yellow slit with a convincing dark scaly closed lid and a fine dark curved seam like in the second reference. No yellow eye or glow. Chin stays resting on the coins, mouth closed. We are already standing halfway up on the stone path, with loose gravel on its near rim, looking down at the sleeping dragon and tiny red-plumed helmet half-buried below. Keep the foreground bend, ascending path and the rest of the first image, perspective, dragon pose, gold, proportions, tiny skeleton, lighting and brushwork as precisely unchanged as possible. No person, view of the player, new items, text, border, interface or markers.
-
-Google Veo 3.1, eight seconds with sound. Start from the edited bend. End on the original open-eye bend.
-
-> One continuous eight-second hand-painted fantasy illustration come to life. Camera is bolted to the stone at the bend HALFWAY UP the left wall looking down over the dragon. Absolute tripod lock for the entire shot. Keep the exact composition of these matching keyframes, all landscape details and light shafts fixed. Fine dust gently drifts. The enormous dark bronze dragon is asleep, its cheek heavy on the gold, eyelid fully closed. One slow snore swells in its ribcage and the red plume on the little helmet flutters. At 2 seconds a few loose grains of gravel rattle away from the near path rim at the lower left. A single small pale gray pebble skips off that edge, arcs to the RIGHT through the air onto the bridge of the snout just above the nostril. A dry little TICK on hard scales at 3.5 seconds. The snoring cuts off instantly. The stone bounces off and falls among the coins. The armored eyelid snaps open to reveal one vivid golden yellow eye with a narrow black pupil. The pupil follows the stone down then flicks sideways, suspicious. The visible eye remains OPEN. Let the surprise be all in the eye. Chin, nose and neck stay flat on the coins from beginning to end, mouth shut the entire time. Finish very still, exactly on the second keyframe. Natural cave acoustics, one low soft snore, light scuffs of gravel, the tap on scales and a tiny metallic tick as the stone lands on gold. Quiet afterwards. No music, speech, camera movement, footsteps, text, fire, body parts of a player, people, large flying rocks or new creatures.
-
-Selected a six-second cut. Cut the extra floating plume and the returning snore. Held the open eye and warmed its highlights. The owner preferred the large stone. It strikes the ridge above the snout. On a repeat ascent, use the original gravel loop with the eye already open.
-
-### images/ledge.webm and effects/ledge.mp3
-
-Image generation using the opening of the warning, the path and the floor as references.
-
-> Use case: compositing. Produce ONE detailed 16:9 landscape frame in the exact same luminous hand-painted fantasy illustration style. The FIRST image is the plate to edit. Rewind the pose of this exact dragon to just BEFORE it raises its head. The viewer is already standing absolutely still ATOP the very high ledge, looking STEEPLY DOWN over the stone lip into the deep chasm. Keep the first image's exact high camera position, basalt wall, light shafts upper left, foreground rock lip lower left, curled tail bottom right, one planted taloned forefoot and folded wing on right. The big change is in the empty air above the gold: LOWER the dragon's entire long neck and head until the cheek, lower jaw and long snout rest heavily FLAT ON THE FAR GOLD FLOOR way below the viewer, LEFT of the claw and INSIDE the curve of the tail. Make its head much smaller in perspective, at paw level in the lower center of the picture, angled diagonally to the lower left with its horns pointing upper right. Show the top of its head and horns, one luminous yellow eye already open and looking sideways, mouth closed. The neck runs back along the coins in a relaxed curve into the shoulders. No raised head, no upright neck, no eye contact. Top half of frame is mostly DISTANT rock wall and air with sunlight, conveying an unmistakable drop. The SECOND image is reference only for the dragon's resting position, curled body, open eye and relative placement of the tiny red plumed helmet on a half-buried skeleton on the coins, a short distance in front of its snout. Show that same tiny helmet and ribs below, foreshortened, if visible from the ledge. The THIRD image is only a reference for the animal and palette. Omit the zigzag path as we have reached the top. Keep the first image's screen geography locked. Detailed painted scales, honey light reflecting off individual gold coins, rich shaded basalt, high contrast, no additional dragons, no people, no action, no new objects or text or borders. One cohesive widescreen image.
-
-Revision using the previous draft and the first frame of the warning. The view over the lip excludes the skeleton, which would otherwise disappear when the head rises.
-
-> Use case: precise-object-edit. Image 1 is the image to edit and represents an existing high ledge viewing the dragon down on the floor below. Remove just the tiny helmet, skull and skeleton below the dragon's snout, replace their small area with ordinary scattered gold coins like the surrounding glints on the ground. From this high angle those items would be hidden below the foreground rock. Image 2 shows the unoccupied ground and lighting, use as a reference ONLY for those missing coins. Preserve the first image EXACTLY otherwise. Same dragon, small, looking left with a golden eye open, with its chin pressed down flat on the bed of coins at the bottom of the deep cave, neck resting horizontally along the ground. Do not raise or move the head. Keep identical high angle from above the same stone lip, identical perspective, sun shafts, rocks, tail, scales, body, talons, colors, and luminous painted texture. One wide 16:9 fantasy image. No other changes.
-
-Google Veo 3.1, eight seconds with sound. Start with the revised high-angle frame. End at the opening frame of warning.webm.
-
-> One continuous cinematic shot, eight seconds. The camera is locked in place high above on the protruding stone ledge the whole time. The stone lip at bottom left and the basalt pillars on the left are fixed points. No camera movement or zoom at all. Preserve the painterly fantasy style. Start on the supplied wide high-angle view and establish this height for a full second. Far down on the bed of gold, the dragon's jaw is still resting flat on the coins, one watchful golden eye already open looking left. Then the forefoot tightens, its talons scraping against the coins. A few coins slide below the talons. The tail flexes slightly. It braces its shoulder, and the long powerful neck uncoils, lifting the head up from the gold in one muscular, sweeping arc. The horns slice through the shaft of dusty light, coming startlingly close BELOW the edge of our rock. The planted foot, curled tail, coins and body remain far below. The head grows large only because it physically rises high and close to the ledge. Keep the same natural anatomical proportions. The snout points LEFT, mouth closed, one amber eye open, looking sideways and searching the space just below us the entire time. It has not spotted us yet. Ease into the supplied final profile by seven seconds and hold. Subtle wind and heavy scale rustle, talons scraping gold, the brief low whoosh of air as the head passes under the lip, then stillness. No speech or music. No coins near the head. No gaze into camera, snarl, flames, sparks, smoke, glow from nostrils or attack. No visible player, extra creatures, titles, cuts or camera movement.
-
-Selected the full shot with the sound reduced by 3 dB. The dragon raises its head and briefly shows a few teeth. It settles in profile with its mouth closed. The turn to face the player still belongs to the warning.
+The bend and ledge studies recorded here were replaced by the choices below. See the complete original prompts and rationale in this file at catalog revision fb3cc07.
 
 ### images/caught.webm and effects/caught.mp3
 
@@ -346,6 +320,8 @@ An earlier draft added hands and loose coins. Start from the ledge profile and f
 
 ### fire.webm
 
+Rejected first take. Smoke appeared to run backwards halfway through.
+
 > A sudden fatal blast of fire from a gigantic dragon across the hoard. One continuous shot. Camera fixed at floor level. Immediately the horned dragon rears up in a short sharp intake of breath, shoulders rising, wings opening, head coming up into position. Its throat lights orange, it opens its jaws wide and a fierce concentrated jet of fire bursts out toward the camera across the gold coins. End on the blazing supplied frame. Preserve bronze armor and fantasy illustration, smooth dramatic physical movement, no camera motion, no people or new objects. Only a sharp breath and roar of fire. No music, speech or titles.
 
 Start at floor level with the dragon awake and end on the original hoard inferno. Trim the wait before the intake.
@@ -389,3 +365,35 @@ The fast part of the bank has motion blur. In the previously approved ledge shot
 ### 2026-12-27 · images/first-path.webm and effects/first-path.mp3
 
 The approved Veo 3.1 pebble take replaces the bend at `9cc8042`. Hold the eye open for the last eight frames. See the [prompt, references and review](NOTES.md#the-pebble-at-the-bend).
+
+## One introduction and a repeating ending
+
+The source introductions, sound cues and names come from fb3cc07. Decoded the final pose of each shot as both reference frames (start only for the final fire take) for a silent-in-game Google Veo 3.1 extension. Kept all opening frames, joined at 24 frames per second and encoded a new keyframe at each loop point. The player repeats only the ending. No new audio or GM turns.
+
+### first-path.webm
+
+> A living painting of a resting reptile. Its long mouth is sealed tight, its entire heavy muzzle firmly planted in gold for the whole six seconds, teeth and tongue completely hidden. Its yellow eye stays open and only the pupil drifts slightly. All movement is in the wing: one slow breath lifts the shoulder and the folded wing rises two inches then relaxes down again. A little illuminated dust in the shafts of light. Red helmet, bones and coins motionless. Cinemagraph. Absolutely locked camera, original composition and style, exact looping start and end, no facial action, attacks, yawning, new objects, pebbles, text or music.
+
+### ledge.webm
+
+> Seamless 6 second fantasy illustration loop using the same exact start and end image. Absolutely fixed camera and background. The dragon has just raised its head. It hovers BELOW us with the same quiet side profile always pointing LEFT. It has not noticed us. The beautiful bronze neck slowly expands and contracts in one languid breath with a small floating lift and dip of the snout. One golden eye scans the distant hoard below and returns to its starting gaze. Lips sealed. No looking toward camera, no turn, no grasp or coin action. A few tiny specks of dust in the sunlight. Keep the same painterly bronze and black dragon, proportions, lighting and composition. Subtle natural motion only, ease seamlessly back into the first frame. No camera motion, cuts, new story events, new objects, extra creatures, people or titles. Quiet cave ambience only, no music or voices.
+
+### warning.webm
+
+> Nearly still cinemagraph. Hold this exact ominous alert pose for six seconds with closed mouth, closed lips, perfectly steady face and two bright eyes silently fixed on the viewer. Only movement is a small ripple in the neck scales as it quietly breathes and little illuminated dust motes drifting in the light from upper left. Absolutely fixed camera. Nothing comes out of its nose. No smoke, fire, glowing nostrils, head turn or snarl. Wide open eyes. Same painterly setting, no new elements, no cuts, no music. Return subtly to same starting pose.
+
+### stirring.webm
+
+> Seamless 6 second fantasy illustration loop using the same exact start and end image. Absolutely fixed camera and background. At floor level an alert dragon holds its paw poised just above the gold. A little ripple of tension in two curved talons and one wary sideways glance of its bright OPEN eye. A single restrained, muscular breath raises the shoulder then relaxes. Snout stays off the gold, mouth stays still. No reaching, no attack, no movement of coins. Bones and helmet in front are utterly motionless. Keep the same painterly bronze and black dragon, proportions, lighting and composition. Subtle natural motion only, ease seamlessly back into the first frame. No camera motion, cuts, new story events, new objects, extra creatures, people or titles. Quiet cave ambience only, no music or voices.
+
+### fire.webm
+
+> Seamless 4 second fantasy illustration loop using the same exact start and end image. Absolutely fixed camera and background. CONTINUOUS TORRENT of animated fire from the dragon's mouth toward the lower left. Keep the exact strength and angle of the jet uninterrupted from first frame to last, flowing outward. The orange flames roll continuously through the foreground with billowing clouds of lit smoke and a few drifting red sparks. The jaw stays open. Dragon holds its powerfully braced pose still. No new intake of breath, no flapping, no pulsing or fading flames. Keep the same painterly bronze and black dragon, proportions, lighting and composition. Subtle natural motion only, ease seamlessly back into the first frame. No camera motion, cuts, new story events, new objects, extra creatures, people or titles. Quiet cave ambience only, no music or voices.
+
+Selected take, six seconds with the original last frame as its starting image.
+
+> One continuous shot of a dragon breathing fire. The dragon is braced, its jaws rigidly open, face and wings steady. A high-pressure brilliant stream of yellow white flame continuously shoots out of its mouth to the lower left, rushing toward the camera. Uninterrupted billowing orange-red waves of turbulent flame roll outward to the bottom left and right past the camera with flying sparks. Strong steady intensity and same area of fire for the entire shot to the last frame, locked camera, painterly fantasy lighting. Never stop or reverse the jet, no new elements, no cuts, no camera motion, no voices or music.
+
+The first second of fire after the original 82 frames plays once. Blend the final second into that same first second with both streams moving forward. Return to frame 106 at 4.417 seconds. The jet remains lit while the smoke rolls past.
+
+The first bend draft repeated a yawn. The first warning draft repeated a large flare. The selected versions keep the gaze steady. Added a small warm pulse at the nostrils. The hoard fire continues to roll. The blast above the ledge resolves to the surviving pebble and stays there. The leap holds on the open eye.

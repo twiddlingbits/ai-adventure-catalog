@@ -2,19 +2,35 @@
 
 The coordinator keeps this file and the prompt history out of the reviewer’s session. Use a new independent reviewer with only randomly named copies of all final illustrations. Ask for visible details and positions in each, the motion through each loop and across its join, the final pose for clips that play once, approximate times for brief gestures and anything uncertain. Mark any gaps unchecked. Wait for the observations before comparing them with these expectations.
 
+## Watch the repeating endings
+
+Watch the introduction and at least two joins on desktop and phone. Try a reply without moving, an enlargement, a menu visit and Replay. Only Replay or a new visit should restart the introduction. Listen for repeated cues and check for extra turns. There should be none. Match the first repeating frame to a keyframe in the WebM.
+
+| File | Seconds | What may repeat | What plays once |
+| --- | ---: | --- | --- |
+| lair.webm | 0 | Sleeping, breathing and twitching plume | No introduction |
+| runaway.webm | 0 | The coin handout | The sound and loss of one coin |
+| first-path.webm | 8 | Open eye, quiet movement in the wing and dust | Pebble and awakening |
+| ledge.webm | 8 | The head breathes and dips in profile | Batting the coin and rising |
+| warning.webm | 8 | Unbroken stare, faint heat and breath | The turn and bright flare |
+| stirring.webm | 5.958 | Wary breathing above the gold | The reach and sliding coins |
+| fire.webm | 4.417 | Rolling flames | Rearing up and drawing breath |
+
+The second climb, suspended jump, victory, capture and high blast each hold on the final frame. Replay restarts a single pass or a completed introduction. The two whole-file loops repeat without a Replay button.
+
 ## Watch the warning and the capture
 
-On the ledge, look around. The dragon turns from the gold to look straight at you. Its nostrils flare, the jaws part briefly, then it holds your gaze. Listen for the rumble. No blast should reach the ledge yet. Check that the dragon and the leap marker both respond at the beginning and end of the turn. After eight seconds the pose holds. Open and close the menu and enlarge the view. Neither should repeat the warning. With reduced motion, start on the final pose.
+On the ledge, look around. The dragon turns from the gold to look straight at you. Its nostrils flare, the jaws part briefly, then it holds your gaze. Listen for the rumble. No blast should reach the ledge yet. Check that the dragon and the leap marker both respond at the beginning and end of the turn. After eight seconds, the dragon keeps watching you. Only quiet breathing and faint heat should repeat. Open and close the menu and enlarge the view. Neither should repeat the warning.
 
 Jump on the second heartbeat. Check that the eye is within reach in midair and a separate strike can still win. Undo and wait in midair. Start down among the coins with the dragon awake. A paw reaches out, jaws open and coins fly with a growl and a clatter. The picture stops just before the bite. No fire, exits, inventory or live targets remain. Let the narration finish the story. Undo should restore the open eye without repeating the growl.
 
-Compare all ten single-pass location clips with Narration/SFX off and Background on, then the other way round. On a new occurrence each matching effect should play once when enabled. Leave the ledge before the warning ends and listen for the old sound to stop. Wait twice on the ledge instead and check for fire from below, never the paw.
+Compare all ten location introductions with Narration/SFX off and Background on, then the other way round. On a new occurrence each matching effect should play once when enabled. Leave the ledge before the warning ends and listen for the old sound to stop. Wait twice on the ledge instead and check for fire from below, never the paw.
 
 ## Find the previous adventurer in the scene
 
 Watch the silent opening loop through the join. The dragon’s folded wing rises with each breath. It occasionally paws at the coins and shifts its tail. Its eye stays shut. Five times the red plume flicks up with the breath, then flops back onto the coins. The skeleton stays put.
 
-Check a fresh opening with normal motion, then with reduced motion. Type a move that stays on the floor. If the loop was playing it should continue without restarting. Check the path marker, the dragon’s face and the skeleton at rest and while the paw reaches. The coins can shift, but the path and bones must stay fixed. Check the enlarged view. Leaving the floor must stop the loop. The background score and narration play separately from the silent video.
+Check a fresh opening on desktop and phone. Type a move that stays on the floor. If the loop was playing it should continue without restarting. Check the path marker, the dragon’s face and the skeleton at rest and while the paw reaches. The coins can shift, but the path and bones must stay fixed. Check the enlarged view. Leaving the floor must stop the loop. The background score and narration play separately from the silent video.
 
 Try both **Examine** from the skeleton’s close-up and “Look closely at my predecessor.” Expect one larger skeleton illustration with each reply. Reopen one after climbing away. The old picture must not offer a way to pick up or examine the skeleton from the path.
 
@@ -28,11 +44,11 @@ On the path, the helmet and red plume appear much smaller down on the gold. The 
 
 In the first spill from the purse, keep the crowned face of a single coin legible. The coin rebounds, the head dips after it, then the dragon looks back. Check the handout loop at its join. There should be no second coin or repeated spill. Confirm the matching reading and coin effect play at most once for the event, even after a long pause.
 
-Climb to the bend without the purse. Check first-path.webm and first-path.mp3 together. From halfway up, look for a pebble skipping off the dragon’s brow below. Listen for gravel, a sharp tap and a low breath. One yellow eye opens, the jaws briefly part and the dragon settles back on the gold. No lunge, fire or turn toward the player. After eight seconds and with reduced motion, the eye must stay open and the jaws shut. Check the way up where the path leaves the left edge, the way down in the foreground and the dragon’s face before, during and after the movement. The plumed helmet below must stay outside the dragon target. Replay must leave the bend safe to descend once.
+Climb to the bend without the purse. Check first-path.webm and first-path.mp3 together. From halfway up, look for a pebble skipping off the dragon’s brow below. Listen for gravel, a sharp tap and a low breath. One yellow eye opens, the jaws briefly part and the dragon settles back on the gold. No lunge, fire or turn toward the player. During each repeat after eight seconds, the eye must stay open and the jaws shut. Check the way up where the path leaves the left edge, the way down in the foreground and the dragon’s face before, during and after the movement. The plumed helmet below must stay outside the dragon target. Replay must leave the bend safe to descend once.
 
-Return to the floor. The raised snout and open eye must persist. The paw should rake through the gold, sending coins sliding. On the next climb, check path.webm and loose-gravel.mp3. Gravel falls and the dragon lifts its head to look up the path. Both shots play once. The path and skeleton stay fixed. Loose gravel is scenery. Check both exits again.
+Return to the floor. The raised snout and open eye must persist. The paw should rake through the gold, sending coins sliding. On the next climb, check path.webm and loose-gravel.mp3. Gravel falls and the dragon lifts its head to look up the path. The claw reaches once before the dragon breathes and watches. The second climb ends on a held pose. The path and skeleton stay fixed. Loose gravel is scenery. Check both exits again.
 
-Arrive looking down over the ledge. In ledge.webm the open eye starts far below. A paw bats a coin across the hoard. Listen for the claw, scattering coins and breath in ledge.mp3. The head follows the coin and holds in profile. The dragon must not face the player, flare its nostrils or attack here. The coin below is separate from the one on the ledge. There is no purse handout for the dragon’s own coin. Keep the movable coin and skeleton out of the foreground. Check the dragon target during the rise and the jump marker on the rock. Two actions remain however long you watch. After the first action the warning begins from that profile. The leap banks into the frozen eye. Each fire ending plays once with its own viewpoint and no live targets. Only the king’s coin moves in victory.
+Arrive looking down over the ledge. In ledge.webm the open eye starts far below. A paw bats a coin across the hoard. Listen for the claw, scattering coins and breath in ledge.mp3. The head follows the coin and holds in profile. The dragon must not face the player, flare its nostrils or attack here. The coin below is separate from the one on the ledge. There is no purse handout for the dragon’s own coin. Keep the movable coin and skeleton out of the foreground. Check the dragon target during the rise and the jump marker on the rock. Two actions remain however long you watch. After the first action the warning begins from that profile. The leap banks into the frozen eye. The hoard fire keeps burning, while the high blast ends on one stone. Neither ending has live targets. Only the king’s coin moves in victory.
 
 ## Loose coins and the purse
 
@@ -58,7 +74,7 @@ Compare the victory illustration with the original at catalog revision `cddd6b2`
 
 ## Midair
 
-Leap without specifying the attack, before and after the warning. The lair banks past and the view rushes toward the open eye. Compare the frozen last frame to air.webp from 5e5f53a. Check the eye target, reduced motion, inventory and Undo without spending the one midair action. Compare the main view with the enlarged object illustration. Both eyes have a narrow vertical pupil. Only the close-up shows the tiny falling silhouette to the right of it. The player’s identity and equipment should remain indistinct. Inspecting the illustration must leave time to strike.
+Leap without specifying the attack, before and after the warning. The lair banks past and the view rushes toward the open eye. Compare the frozen last frame to air.webp from 5e5f53a. Check the eye target, Replay, inventory and Undo without spending the one midair action. Compare the main view with the enlarged object illustration. Both eyes have a narrow vertical pupil. Only the close-up shows the tiny falling silhouette to the right of it. The player’s identity and equipment should remain indistinct. Inspecting the illustration must leave time to strike.
 
 ## Fire
 

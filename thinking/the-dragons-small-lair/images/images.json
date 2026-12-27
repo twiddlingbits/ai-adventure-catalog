@@ -28,7 +28,8 @@
           "width": 23,
           "height": 20
         }
-      ]
+      ],
+      "loopStart": 0
     },
     {
       "file": "stirring.webm",
@@ -58,11 +59,10 @@
           "height": 20
         }
       ],
-      "loop": false
+      "loopStart": 5.958
     },
     {
       "file": "first-path.webm",
-      "loop": false,
       "kind": "location",
       "description": "First visit to the bend on the rocky path. Gravel skips down the left side. A pebble bounces off the sleeping dragon’s brow below. Its head lifts, jaws part and a paw stirs. It settles on the gold with one yellow eye open. The plumed skeleton lies below the snout.",
       "caption": "A pebble bounces off the dragon’s brow. One yellow eye opens. The dragon settles back on the gold, watchful.",
@@ -86,7 +86,8 @@
           "width": 51,
           "height": 46
         }
-      ]
+      ],
+      "loopStart": 8
     },
     {
       "file": "path.webm",
@@ -113,8 +114,7 @@
           "width": 55,
           "height": 45
         }
-      ],
-      "loop": false
+      ]
     },
     {
       "file": "ledge.webm",
@@ -137,11 +137,10 @@
           "height": 72
         }
       ],
-      "loop": false
+      "loopStart": 8
     },
     {
       "file": "warning.webm",
-      "loop": false,
       "kind": "location",
       "description": "Still on the high ledge after one action. One heartbeat remains. Pair with warning.mp3. The dragon dips its head, turns to face the player and parts its jaws. Two orange curls flare beside its snout. Its mouth closes and both eyes fix on the player. The ledge is still safe for a leap.",
       "caption": "The dragon turns toward you. Its nostrils flare orange and its eyes fix on yours.",
@@ -160,7 +159,8 @@
           "width": 58,
           "height": 59
         }
-      ]
+      ],
+      "loopStart": 8
     },
     {
       "file": "air.webm",
@@ -175,33 +175,29 @@
           "width": 42,
           "height": 53
         }
-      ],
-      "loop": false
+      ]
     },
     {
       "file": "victory.webm",
       "kind": "location",
       "description": "Victory only. The dragon lies still, jaws slack and forepaw curled upward. The sword guard rests against the eye. No blade is visible. Behind the skeleton the hoard glitters. A spinning coin settles with the king smiling.",
-      "caption": "The dragon lies limp, the sword buried to the hilt in its eye. A coin spins to a stop. The king looks relieved.",
-      "loop": false
+      "caption": "The dragon lies limp, the sword buried to the hilt in its eye. A coin spins to a stop. The king looks relieved."
     },
     {
       "file": "fire.webm",
       "kind": "location",
       "description": "Fatal blast from the hoard or after a failed strike during the leap. Seen from the gold, the dragon draws breath, rears and spreads its wings. A jet of fire sweeps across the coins.",
       "caption": "The dragon draws breath, rears up and floods the hoard with fire.",
-      "loop": false
+      "loopStart": 4.417
     },
     {
       "file": "ledge-fire.webm",
       "kind": "location",
       "description": "Fatal blast on the rocky path or high ledge. Fire pours up from below. As the smoke clears the dragon takes an interest in one surviving pebble on the rim.",
-      "caption": "Fire sweeps up over the rim. The dragon inspects a solitary surviving pebble.",
-      "loop": false
+      "caption": "Fire sweeps up over the rim. The dragon inspects a solitary surviving pebble."
     },
     {
       "file": "caught.webm",
-      "loop": false,
       "kind": "location",
       "description": "Defeat after landing alive on the hoard. Down among the coins, the awake dragon surges forward, opens its jaws and reaches out. Coins scatter over the plumed helmet as its claws fill the foreground. The shot stops just before the bite. No fire.",
       "caption": "The dragon lunges, jaws wide. A huge claw scatters the coins in front of you."
@@ -264,7 +260,8 @@
       "file": "runaway.webm",
       "kind": "handout",
       "description": "First spill from the split purse on the climb only. Pair with runaway-coin.mp3. A single gold coin tumbles and bounces on stone. The crowned king spins past as the dragon dips its head after the coin and looks back.",
-      "caption": "The king goes bouncing down the stones. The dragon follows every bounce."
+      "caption": "The king goes bouncing down the stones. The dragon follows every bounce.",
+      "loopStart": 0
     }
   ]
 }
