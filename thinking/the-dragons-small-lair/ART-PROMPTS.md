@@ -397,3 +397,9 @@ Selected take, six seconds with the original last frame as its starting image.
 The first second of fire after the original 82 frames plays once. Blend the final second into that same first second with both streams moving forward. Return to frame 106 at 4.417 seconds. The jet remains lit while the smoke rolls past.
 
 The first bend draft repeated a yawn. The first warning draft repeated a large flare. The selected versions keep the gaze steady. Added a small warm pulse at the nostrils. The hoard fire continues to roll. The blast above the ledge resolves to the surviving pebble and stays there. The leap holds on the open eye.
+
+## The gravel and the last heartbeat
+
+**gravel.webp** uses the approved transparent image of loose stones. The original generation prompt was unavailable at integration. The supplied PNG (SHA-256 `95ed0c815f4ede5f3fe7132f0eb9a93b5ad78896a8fe5ba5ebb825a35380ddc2`) was reduced proportionally to 768 × 512 with its transparency intact. It represents the loose stones at the bend and the edge of the path.
+
+**victory.webp** restores the unobstructed source from revision `5e5f53a`. The featured coin was a separate overlay and the only movement in the shot. The underlying illustration retains the ordinary coins, the plumed skeleton, the dragon and the sword in its eye. No new image or video was generated. The restored view has no replay control. The sound keeps the last heartbeat from the original recording and ends before the spin. The joke about the trousers remains.

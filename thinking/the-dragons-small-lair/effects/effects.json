@@ -51,9 +51,9 @@
       "description": "A single forceful exhalation of fire, only for a fatal blast in fire.webm or ledge-fire.webm."
     },
     {
-      "file": "last-coin.mp3",
+      "file": "last-heartbeat.mp3",
       "kind": "event",
-      "description": "One last heartbeat and a coin spinning to rest in the sudden quiet of victory."
+      "description": "One last heartbeat in the sudden quiet of victory."
     }
   ]
 }

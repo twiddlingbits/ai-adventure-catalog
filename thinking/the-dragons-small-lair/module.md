@@ -65,7 +65,7 @@ There’s time for just one action before the player hits the gold.
 
 The puzzle is where and when to strike. The dragon can stop a sword with a blink. Even with the eye wide open, the dagger’s guard catches on the rim of the socket long before its point reaches the eye. Steel striking armor makes a small, almost apologetic ping. The dragon answers with fire. No one survives a blast at that range.
 
-The trick is to take the long sword up to the ledge, leap past the dragon’s head and drive the point into the open eye on the way down. The sword stays buried to the hilt, quite beyond recovery. The player lands on the hoard. The great heart beats once more and stops. A coin spins to a stop at the player’s feet. For the first time the king looks relieved.
+The trick is to take the long sword up to the ledge, leap past the dragon’s head and drive the point into the open eye on the way down. The sword stays buried to the hilt, quite beyond recovery. The player lands on the hoard. The great heart beats once more and stops.
 
 Somewhere in all this gold there must be a pair of trousers.
 
@@ -85,7 +85,7 @@ Start the music, “The King Looks Worried”, with the opening. Keep it playing
 
 Open with one little slide of coins over the music. If two things make a noise at once, give the more interesting one the stage. The little ping deserves its moment.
 
-Pair the victory with last-coin.mp3 and a fatal blast with fire-breath.mp3. Give a failed strike’s ping priority over the flames.
+Pair the victory with last-heartbeat.mp3 and a fatal blast with fire-breath.mp3. Give a failed strike’s ping priority over the flames.
 
 The first climb to the bend ends the snoring (first-path.webm and first-path.mp3). On the next climb the dragon is already watching (path.webm and loose-gravel.mp3). A coin escaping the purse takes precedence over either sound.
 

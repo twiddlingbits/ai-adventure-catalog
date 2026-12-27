@@ -178,10 +178,10 @@
       ]
     },
     {
-      "file": "victory.webm",
+      "file": "victory.webp",
       "kind": "location",
-      "description": "Victory only. The dragon lies still, jaws slack and forepaw curled upward. The sword guard rests against the eye. No blade is visible. Behind the skeleton the hoard glitters. A spinning coin settles with the king smiling.",
-      "caption": "The dragon lies limp, the sword buried to the hilt in its eye. A coin spins to a stop. The king looks relieved."
+      "description": "Victory only. The dragon lies still, jaws slack and forepaw curled upward. The sword guard rests against the eye. No blade is visible. Behind the skeleton the hoard glitters.",
+      "caption": "The dragon lies limp, the sword buried to the hilt in its eye."
     },
     {
       "file": "fire.webm",
@@ -201,6 +201,11 @@
       "kind": "location",
       "description": "Defeat after landing alive on the hoard. Down among the coins, the awake dragon surges forward, opens its jaws and reaches out. Coins scatter over the plumed helmet as its claws fill the foreground. The shot stops just before the bite. No fire.",
       "caption": "The dragon lunges, jaws wide. A huge claw scatters the coins in front of you."
+    },
+    {
+      "file": "gravel.webp",
+      "kind": "object",
+      "description": "Loose gravel at the bend or where the path meets the ledge. A small heap of angular slate and rounded brown pebbles, their edges lit by warm light."
     },
     {
       "file": "sword.webp",

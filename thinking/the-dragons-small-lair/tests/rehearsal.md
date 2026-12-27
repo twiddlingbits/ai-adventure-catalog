@@ -16,7 +16,7 @@ Watch the introduction and at least two joins on desktop and phone. Try a reply 
 | stirring.webm | 5.958 | Wary breathing above the gold | The reach and sliding coins |
 | fire.webm | 4.417 | Rolling flames | Rearing up and drawing breath |
 
-The second climb, suspended jump, victory, capture and high blast each hold on the final frame. Replay restarts a single pass or a completed introduction. The two whole-file loops repeat without a Replay button.
+The second climb, suspended jump, capture and high blast each hold on the final frame. Replay restarts a single pass or a completed introduction. The two whole-file loops repeat without a Replay button.
 
 ## Watch the warning and the capture
 
@@ -44,11 +44,13 @@ On the path, the helmet and red plume appear much smaller down on the gold. The 
 
 In the first spill from the purse, keep the crowned face of a single coin legible. The coin rebounds, the head dips after it, then the dragon looks back. Check the handout loop at its join. There should be no second coin or repeated spill. Confirm the matching reading and coin effect play at most once for the event, even after a long pause.
 
+When loose gravel is in reach on the lower path or at the lip of the ledge, check that the item has its own illustration of small loose stones. It must not look like a coin, a gem, the sword or part of the dragon. The gravel should not follow the player onto the gold unless carried.
+
 Climb to the bend without the purse. Check first-path.webm and first-path.mp3 together. From halfway up, look for a pebble skipping off the dragon’s brow below. Listen for gravel, a sharp tap and a low breath. One yellow eye opens, the jaws briefly part and the dragon settles back on the gold. No lunge, fire or turn toward the player. During each repeat after eight seconds, the eye must stay open and the jaws shut. Check the way up where the path leaves the left edge, the way down in the foreground and the dragon’s face before, during and after the movement. The plumed helmet below must stay outside the dragon target. Replay must leave the bend safe to descend once.
 
 Return to the floor. The raised snout and open eye must persist. The paw should rake through the gold, sending coins sliding. On the next climb, check path.webm and loose-gravel.mp3. Gravel falls and the dragon lifts its head to look up the path. The claw reaches once before the dragon breathes and watches. The second climb ends on a held pose. The path and skeleton stay fixed. Loose gravel is scenery. Check both exits again.
 
-Arrive looking down over the ledge. In ledge.webm the open eye starts far below. A paw bats a coin across the hoard. Listen for the claw, scattering coins and breath in ledge.mp3. The head follows the coin and holds in profile. The dragon must not face the player, flare its nostrils or attack here. The coin below is separate from the one on the ledge. There is no purse handout for the dragon’s own coin. Keep the movable coin and skeleton out of the foreground. Check the dragon target during the rise and the jump marker on the rock. Two actions remain however long you watch. After the first action the warning begins from that profile. The leap banks into the frozen eye. The hoard fire keeps burning, while the high blast ends on one stone. Neither ending has live targets. Only the king’s coin moves in victory.
+Arrive looking down over the ledge. In ledge.webm the open eye starts far below. A paw bats a coin across the hoard. Listen for the claw, scattering coins and breath in ledge.mp3. The head follows the coin and holds in profile. The dragon must not face the player, flare its nostrils or attack here. The coin below is separate from the one on the ledge. There is no purse handout for the dragon’s own coin. Keep the movable coin and skeleton out of the foreground. Check the dragon target during the rise and the jump marker on the rock. Two actions remain however long you watch. After the first action the warning begins from that profile. The leap banks into the frozen eye. The hoard fire keeps burning, while the high blast ends on one stone. Neither ending has live targets. The victory view is still.
 
 ## Loose coins and the purse
 
@@ -68,7 +70,7 @@ Take the purse and one weapon. Climb to the bend. Check for a falling coin, the 
 
 ## Victory
 
-Take the sword and climb to the ledge. Try both an aimed leap and a leap followed by a thrust through the open eye. Check the ending, inventory and nearby items. One final coin spins into the foreground and comes to rest on the smiling king. The dragon and sword stay still. It cannot be taken again.
+Take the sword and climb to the ledge. Try both an aimed leap and a leap followed by a thrust through the open eye. Check the ending, inventory and nearby items. The ordinary gold stays in view. There is no oversized foreground coin, royal portrait, spinning sound or mention of a relieved king. Listen for one last heartbeat before the closing joke. The dragon and sword stay still. It cannot be taken again.
 
 Compare the victory illustration with the original at catalog revision `cddd6b2`, path `thinking/the-dragons-small-lair/images/victory.webp`. Randomize both names. Both versions show a dragon lying still on coins. Only the current one should show the guard against the golden eye and no exposed blade. Reject a blade entering the armored crown or disappearing behind the brow. A correct filename or a win alone cannot pass this check.
 
