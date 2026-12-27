@@ -117,8 +117,8 @@
     {
       "file": "ledge.webm",
       "kind": "location",
-      "description": "Arrival on the high ledge, with two heartbeats left. Looking down over the rock lip, the dragon’s eye is already open. Its head rises from the gold and swings close, jaws briefly parting before it settles in profile. Its gaze passes just below the player.",
-      "caption": "Far below, the dragon lifts its head from the gold. It swings up almost level with you.",
+      "description": "Arrival on the high ledge, with two heartbeats left. From above the rocky lip, an open eye watches the hoard. A forepaw sweeps a coin across the gold. The dragon raises its head, following the coin, and settles in profile just below the player. It has not noticed the player yet.",
+      "caption": "Below you, the dragon bats a coin across the gold. Its head follows the coin up toward the ledge.",
       "exitMarkers": [
         {
           "marker": "jump",
