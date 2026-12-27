@@ -11,7 +11,7 @@ This repository holds adventure source files, artwork and playtests for [Take a 
 | The Dragon’s Small Lair | | [Module](thinking/the-dragons-small-lair/) |
 | Telling the Bees | | [Module](thinking/telling-the-bees/) |
 
-The [engine repository](https://github.com/twiddlingbits/ai-adventure) maintains the toolkit and Markdown author guides. The [website](https://github.com/twiddlingbits/take-a-lantern) builds a reviewed revision of this catalog using a published toolkit version. Merging a story here does not deploy it.
+The [engine repository](https://github.com/twiddlingbits/ai-adventure) maintains the toolkit and Markdown author guides. A merge here updates the source catalog.
 
 ## Check and play locally
 
@@ -73,11 +73,13 @@ npm run validate -- ../candidate
 
 Review the exact commit, including the diff, story permissions, cover, public opening, saved-game compatibility and playtest evidence. Never install dependencies or run scripts from the candidate. The [pull request workflow](.github/workflows/catalog.yml) uses a read-only token, installs from the base lockfile and checks the proposed merge data. Protect workflow changes with human review.
 
-Merging changes the source catalog and runs all validation checks again. The website pins a reviewed catalog revision and promotes it separately. Retain the previous pin for rollback. Serve player-visible assets only. Keep rules, modules and answer keys out of the browser bundle.
+## Catalog development and updates
 
-## Validator upgrades
-
-Game-only changes keep the existing npm pin. Maintainers can update the validator after a matching npm and GitHub release, separately from any public story submission. Commit the exact version and lockfile together. Check all games and coordinate the website dependency update before submitting a story that uses a new feature. See [AGENTS.md](AGENTS.md) for repository boundaries.
+- Keep each adventure's story, listing, media, prompt history and scenarios together. Test-only games belong with the toolkit examples. Keep reusable logic out of story submissions.
+- Commit and merge tested changes locally. Push only when the owner asks. Remind the owner at handoff when unpushed work accumulates. Verify the intended remote commit after a push.
+- Keep `main` passing with the published package in the lockfile. A story-only change normally keeps that dependency. If a group of stories needs unreleased features, merge the work locally on one integration branch. Keep the validator and the game data in separate commits. Record the archive digest, source revisions, results and save compatibility. Test with the candidate package in a disposable checkout. Never commit that install.
+- Once the required version is available, update the exact dependency and lockfile. Check validator changes separately from the stories. For a breaking format change, land the reviewed migrations and matching validator together after a clean install passes all checks. Preserve the prior revision for rollback.
+- For a published submission, supply the reviewed commit and any save compatibility notes. Neither merging nor pushing changes a hosted game.
 
 ## Credits and license
 
