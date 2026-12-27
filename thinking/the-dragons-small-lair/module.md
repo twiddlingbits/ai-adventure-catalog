@@ -41,7 +41,7 @@ The hoard lies well below the path and the ledge. Anything dropped from above en
 
 ### Rocky Path
 
-On the first climb from the hoard, loose gravel rattles down the path. One particularly ambitious stone bounces off the ridge above the dragon’s snout. The snoring stops and one great yellow eye opens. It stays open even if the player returns for a forgotten item.
+On the first climb from the hoard, loose gravel rattles down the path. One particularly ambitious pebble bounces off the ridge above the dragon’s snout. The snoring stops and one great yellow eye opens. It stays open even if the player returns for a forgotten item.
 
 On each ascent with the purse, one coin slips through the split seam at the first loose gravel. From the bend to the ledge the purse behaves itself. It rings like a little bell on every step on the way down. The dragon follows it with the rapt attention of a kitten watching a moth. Its gaze overshoots the last bounce, then darts back as if nobody noticed. A lost coin adds to the commotion but costs the player no time.
 

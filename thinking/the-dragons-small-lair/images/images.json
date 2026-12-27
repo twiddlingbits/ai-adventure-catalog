@@ -64,27 +64,27 @@
       "file": "first-path.webm",
       "loop": false,
       "kind": "location",
-      "description": "First visit to the bend on the rocky path. From halfway up, the sleeping dragon lies below. A large stone skips off the ridge above its snout. One yellow eye opens and stays open. The plumed skeleton is far below on the gold.",
-      "caption": "A stone strikes the dragon above the snout. One great yellow eye opens.",
+      "description": "First visit to the bend on the rocky path. Gravel skips down the left side. A pebble bounces off the sleeping dragon’s brow below. Its head lifts, jaws part and a paw stirs. It settles on the gold with one yellow eye open. The plumed skeleton lies below the snout.",
+      "caption": "A pebble bounces off the dragon’s brow. One yellow eye opens. The dragon settles back on the gold, watchful.",
       "exitMarkers": [
         {
           "marker": "up-to-ledge",
-          "x": 24,
-          "y": 12
+          "x": 4,
+          "y": 55
         },
         {
           "marker": "down-to-hoard",
-          "x": 32,
-          "y": 87
+          "x": 27,
+          "y": 92
         }
       ],
       "objectTargets": [
         {
           "image": "alert.webp",
-          "x": 38,
-          "y": 30,
-          "width": 55,
-          "height": 45
+          "x": 31,
+          "y": 23,
+          "width": 51,
+          "height": 46
         }
       ]
     },

@@ -385,3 +385,7 @@ Use the smiling king as the face of a rendered spinning coin over the existing m
 The reviewer inspected 22 anonymous images and clips, including unchanged locations and the cover. The climb starts with a closed eye and the second climb begins with an open one. The new leap holds on the eye. Only the close-up shows the falling figure. In victory the blade remains buried and the hilt stays still. The reviewer flagged a backward bounce and a floating coin. A second pass confirmed the escape no longer reverses and the winning coin now spins closer to the gold. The handout dissolve briefly overlaps two poses and the last coin rocks up before it settles.
 
 The fast part of the bank has motion blur. In the previously approved ledge shot, a red shape near the moving paw can look like another helmet. The claw in the capture and the fingers in the skeleton portrait are difficult to count. Individual frames and sampled gestures were checked visually, with the sounds tested separately.
+
+### 2026-12-27 · images/first-path.webm and effects/first-path.mp3
+
+The approved Veo 3.1 pebble take replaces the bend at `9cc8042`. Hold the eye open for the last eight frames. See the [prompt, references and review](NOTES.md#the-pebble-at-the-bend).
