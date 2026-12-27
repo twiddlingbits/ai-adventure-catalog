@@ -51,9 +51,9 @@
       "description": "A single forceful exhalation of fire, only for a fatal blast in fire.webm or ledge-fire.webm."
     },
     {
-      "file": "last-heartbeat.mp3",
+      "file": "victory.mp3",
       "kind": "event",
-      "description": "One last heartbeat in the sudden quiet of victory."
+      "description": "Victory only, with victory.webm. A rush of air on the way down, a soft landing and a brief clatter of settling gold."
     }
   ]
 }

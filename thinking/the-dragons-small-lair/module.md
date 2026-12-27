@@ -85,7 +85,7 @@ Start the music, “The King Looks Worried”, with the opening. Keep it playing
 
 Open with one little slide of coins over the music. If two things make a noise at once, give the more interesting one the stage. The little ping deserves its moment.
 
-Pair the victory with last-heartbeat.mp3 and a fatal blast with fire-breath.mp3. Give a failed strike’s ping priority over the flames.
+At victory the fall ends in a rush of air and the clatter of gold (victory.webm and victory.mp3). A fatal blast comes with fire-breath.mp3. Give a failed strike’s ping priority over the flames.
 
 The first climb to the bend ends the snoring (first-path.webm and first-path.mp3). On the next climb the dragon is already watching (path.webm and loose-gravel.mp3). A coin escaping the purse takes precedence over either sound.
 

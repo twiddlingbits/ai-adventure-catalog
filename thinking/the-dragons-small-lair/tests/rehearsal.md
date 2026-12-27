@@ -38,7 +38,7 @@ Look at the main illustration with the item list out of sight. In `lair.webm`, f
 
 Select the skeleton in the scene and verify the target matches its close-up. Check the path entrance and dragon separately. Take a weapon, climb to the bend, then return. In `stirring.webm` the snout is raised and one eye is open. The skeleton should be in the same spot, still half buried, and selectable. Check both views again after Undo. On the path and ledge there should be no nearby skeleton or clickable skeleton target. No portable item should be permanently painted into the pile.
 
-On the path, the helmet and red plume appear much smaller down on the gold. The skeleton is scenery at that distance. At victory it is still in front of the dragon, with no active target. On the ledge the foreground has dropped out of frame. Check the cover at menu size for the sleeping pose and the red plume without spoiling the ending.
+On the path, the helmet and red plume appear much smaller down on the gold. The skeleton is scenery at that distance. The landing at victory faces the dragon from the coins, away from the skeleton. The skeleton has no active target there. On the ledge the foreground has dropped out of frame. Check the cover at menu size for the sleeping pose and the red plume without spoiling the ending.
 
 ## Check changes of viewpoint and one-time events
 
@@ -50,7 +50,7 @@ Climb to the bend without the purse. Check first-path.webm and first-path.mp3 to
 
 Return to the floor. The raised snout and open eye must persist. The paw should rake through the gold, sending coins sliding. On the next climb, check path.webm and loose-gravel.mp3. Gravel falls and the dragon lifts its head to look up the path. The claw reaches once before the dragon breathes and watches. The second climb ends on a held pose. The path and skeleton stay fixed. The stones falling in the animation are scenery. The loose gravel within reach at the bend keeps its own item illustration. Check both exits again.
 
-Arrive looking down over the ledge. In ledge.webm the open eye starts far below. A paw bats a coin across the hoard. Listen for the claw, scattering coins and breath in ledge.mp3. The head follows the coin and holds in profile. The dragon must not face the player, flare its nostrils or attack here. The coin below is separate from the one on the ledge. There is no purse handout for the dragon’s own coin. Keep the movable coin and skeleton out of the foreground. Check the dragon target during the rise and the jump marker on the rock. Two actions remain however long you watch. After the first action the warning begins from that profile. The leap banks into the frozen eye. The hoard fire keeps burning, while the high blast ends on one stone. Neither ending has live targets. The victory view is still.
+Arrive looking down over the ledge. In ledge.webm the open eye starts far below. A paw bats a coin across the hoard. Listen for the claw, scattering coins and breath in ledge.mp3. The head follows the coin and holds in profile. The dragon must not face the player, flare its nostrils or attack here. The coin below is separate from the one on the ledge. There is no purse handout for the dragon’s own coin. Keep the movable coin and skeleton out of the foreground. Check the dragon target during the rise and the jump marker on the rock. Two actions remain however long you watch. After the first action the warning begins from that profile. The leap banks into the frozen eye. The hoard fire keeps burning, while the high blast ends on one stone. Neither ending has live targets. The victory descent plays once and holds on the dragon.
 
 ## Loose coins and the purse
 
@@ -70,13 +70,13 @@ Take the purse and one weapon. Climb to the bend. Check for a falling coin, the 
 
 ## Victory
 
-Take the sword and climb to the ledge. Try both an aimed leap and a leap followed by a thrust through the open eye. Check the ending, inventory and nearby items. The ordinary gold stays in view. There is no oversized foreground coin, royal portrait, spinning sound or mention of a relieved king. Listen for one last heartbeat before the closing joke. The dragon and sword stay still. It cannot be taken again.
+Cut 10 starts with the overhead view of the sword already in the eye and ends on the gold facing the dragon. The approved original has SHA-256 `698872521777883c150e2ed38bcfdb25d4da7be89a172a8ee8a968126db136c8`. The first 4.5 seconds of picture and sound run at 2.5× speed. The rest runs at its original speed. Review the transition around 1.8 seconds. The snout rises and the jaw opens briefly as the coins scatter, then the dragon settles by 3.2 seconds. It must not rise again. The skeleton from the old still is outside this composition.
 
-Compare the victory illustration with the original at catalog revision `cddd6b2`, path `thinking/the-dragons-small-lair/images/victory.webp`. Randomize both names. Both versions show a dragon lying still on coins. Only the current one should show the guard against the golden eye and no exposed blade. Reject a blade entering the armored crown or disappearing behind the brow. A correct filename or a win alone cannot pass this check.
+Take the sword and climb to the ledge. Try both an aimed leap and a leap followed by a thrust through the open eye. Wait for the warning and try again on the second heartbeat. Each successful strike should select victory.webm and victory.mp3. The ending has no objects, exit markers or carried items. The sword cannot be taken again.
 
-## Midair
+The descent starts above the hoard after the strike. Look for a single hilt at the eye throughout the fall, a quick landing among the coins and a steady final view at floor level. Check that the guard rests against the eye, away from the armored crown, with no exposed blade. The dragon settles and stays down. Check for an unexpected second sword, player figure, giant portrait coin, fire or a cut back to the ledge. The skeleton is out of this shot. The ordinary gold and the path stay in view.
 
-Leap without specifying the attack, before and after the warning. The lair banks past and the view rushes toward the open eye. Compare the frozen last frame to air.webp from 5e5f53a. Check the eye target, Replay, inventory and Undo without spending the one midair action. Compare the main view with the enlarged object illustration. Both eyes have a narrow vertical pupil. Only the close-up shows the tiny falling silhouette to the right of it. The player’s identity and equipment should remain indistinct. Inspecting the illustration must leave time to strike.
+Listen for rushing air, the landing and coins settling, without a second effect or a spinning coin. The final heartbeat is in the story. Keep the trousers joke. Check that the clip holds on the final frame. Replay the video without changing the turn. Undo should remove access to the ending and restore the previous scene without repeating the landing sound. A fresh victory should play the landing again. Try with Narration/SFX off as well.
 
 ## Fire
 
