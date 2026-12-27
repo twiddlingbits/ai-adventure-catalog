@@ -1,8 +1,8 @@
 # AI Adventure catalog
 
-Read [README.md](README.md) before editing. This repository owns published story sources, licensed art and story-specific tests.
+Read [README.md](README.md) and the [submission checklist](docs/contributing.md) before editing. This repository owns published story sources, licensed art and story-specific tests.
 
-- Follow [catalog development and updates](README.md#catalog-development-and-updates). Commit and merge reviewed work locally. Push only at the owner's request. The catalog publishes no npm package and deploys no website.
+- Follow [catalog development and updates](docs/contributing.md#catalog-development-and-updates). Commit and merge reviewed work locally. Push only at the owner's request. The catalog publishes no npm package and deploys no website.
 - Submit games in data-only pull requests under `classic/<story>/`, `thinking/<story>/` and `catalog.json`. Supply `listing.json` with only description, difficulty and duration for each Lantern entry. Keep id and title in the Classic adventure or Thinking module header. Keep walkthroughs and expected results in each game's `tests/` folder. Leave out executable scripts, builds, secrets, private notes and saves.
 - Use the locked npm package and matching authoring guides. Run `npm ci --ignore-scripts` and `npm test`. Replay Classic cases, rehearse Thinking scenarios, review rights and report save compatibility. Review submissions as data with the trusted base validator.
 - After playtesting, always summarize GM feedback for the author. Separate issues, entertainment and optional challenges from observed results. State when feedback was empty, missing or off. Compare `.ai-adventure/playtests/` by story hash, commit and model. Keep these files private and validate a clean submission without them.
