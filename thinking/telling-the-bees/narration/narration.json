@@ -57,6 +57,72 @@
       "file": "balm.mp3",
       "kind": "object",
       "image": "balm.webp"
+    },
+    {
+      "file": "mrs-pell.mp3",
+      "kind": "narration",
+      "description": "Opening attribution if included in the account.",
+      "text": "As told by Mrs. Pell, Tam’s next-door neighbour",
+      "cue": "warmly"
+    },
+    {
+      "file": "empty-hive.mp3",
+      "kind": "narration",
+      "description": "Opening, after nobody told the bees.",
+      "text": "By morning his hive stood empty. Bring them home and break the news.",
+      "cue": "thoughtful"
+    },
+    {
+      "file": "kitchen.mp3",
+      "kind": "narration",
+      "description": "Opening, first description of the kitchen and the beekeeper’s things.",
+      "text": "Tam's kitchen, tidy as he left it. The stove ticks as it cools, a few embers still alive behind the grate. The door to the bee yard stands open to the south. Tam’s almanac lies open on the table. An iron door key hangs on a nail by the door. A bee smoker sits on the hob. The smoker’s tin spout is cold.",
+      "cue": "softly"
+    },
+    {
+      "file": "almanac.mp3",
+      "kind": "object",
+      "image": "almanac.webp"
+    },
+    {
+      "file": "smoker-lit.mp3",
+      "kind": "object",
+      "image": "smoker-lit.webp"
+    },
+    {
+      "file": "stove.mp3",
+      "kind": "object",
+      "image": "stove.webp"
+    },
+    {
+      "file": "straw-hive.mp3",
+      "kind": "object",
+      "image": "straw-hive.webp"
+    },
+    {
+      "file": "white-hive.mp3",
+      "kind": "object",
+      "image": "white-hive.webp"
+    },
+    {
+      "file": "basket-full.mp3",
+      "kind": "object",
+      "image": "basket-full.webp"
+    },
+    {
+      "file": "gate.mp3",
+      "kind": "object",
+      "image": "gate.webp"
+    },
+    {
+      "file": "gate-open.mp3",
+      "kind": "object",
+      "image": "gate-open.webp"
+    },
+    {
+      "file": "swarm.mp3",
+      "kind": "object",
+      "image": "swarm.webp"
     }
   ]
 }

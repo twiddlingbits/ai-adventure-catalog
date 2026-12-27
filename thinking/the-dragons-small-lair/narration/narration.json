@@ -86,6 +86,58 @@
       "file": "runaway.mp3",
       "kind": "handout",
       "image": "runaway.webm"
+    },
+    {
+      "file": "on-your-cheek.mp3",
+      "kind": "narration",
+      "description": "First two sentences of the opening, through the king’s reaction. Use in place of the shorter king aside.",
+      "text": "You wake with a gold coin stuck to your cheek. The king on it looks worried.",
+      "cue": "thoughtful"
+    },
+    {
+      "file": "lying-on-gold.mp3",
+      "kind": "narration",
+      "description": "Opening, the fortune and the three things within reach.",
+      "text": "You’re lying on a fortune, stark naked, with no idea how you got here. A long sword, a jeweled dagger and a split purse lie among the coins.",
+      "cue": "warmly"
+    },
+    {
+      "file": "dented-helmet.mp3",
+      "kind": "narration",
+      "description": "Opening, just before the joke about your predecessor.",
+      "text": "Beside you, half buried in gold, lies a skeleton in a dented helmet.",
+      "cue": "serious"
+    },
+    {
+      "file": "gold-lifts.mp3",
+      "kind": "narration",
+      "description": "Opening, immediately before getting off the tail.",
+      "text": "Something under the gold lifts you a foot in the air, then gently puts you down.",
+      "cue": "curious"
+    },
+    {
+      "file": "plume.mp3",
+      "kind": "narration",
+      "description": "Opening, the snoring dragon and the twitching plume.",
+      "text": "The black dragon snores on. With each snore, the red plume on your predecessor’s helmet gives a little twitch. It’s the only part of him still putting up a fight.",
+      "cue": "mischievously"
+    },
+    {
+      "file": "path-above.mp3",
+      "kind": "narration",
+      "description": "Opening, the way up to the ledge.",
+      "text": "Behind the dragon’s head, a narrow path zigzags up the cave wall to a jutting ledge.",
+      "cue": "thoughtful"
+    },
+    {
+      "file": "coin.mp3",
+      "kind": "object",
+      "image": "coin.webp"
+    },
+    {
+      "file": "coins.mp3",
+      "kind": "object",
+      "image": "coins.webp"
     }
   ]
 }
