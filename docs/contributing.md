@@ -1,6 +1,17 @@
 # Submit and review an adventure
 
-[Set up a trusted checkout](../README.md#check-and-play-locally) before starting. The website publishes a reviewed snapshot. A merge updates the catalog source.
+## Set up a trusted checkout
+
+Use Node.js 24 or newer. In a trusted checkout of `main`, install the locked [AI Adventure package](https://www.npmjs.com/package/ai-adventure) and check the catalog.
+
+```sh
+npm ci --ignore-scripts
+npm test
+```
+
+For games that require an unreleased toolkit, use the [candidate package procedure](#catalog-development-and-updates) in a disposable checkout.
+
+The checks validate both formats and replay every Classic case. Rehearse Thinking scenarios separately. In a separate working copy, open the game folder and follow the toolkit’s [local play guide](https://github.com/twiddlingbits/ai-adventure/blob/main/authoring/PLAY.md). For a catalog game without a generated `AGENTS.md`, use the [Game Master instructions](https://github.com/twiddlingbits/ai-adventure/blob/main/toolkit/AUTHOR.md#instructions-for-the-coding-assistant-acting-as-gm). Prefix toolkit commands with `npm exec --offline --` to use the installed version. Keep credentials and saves out of the validation checkout.
 
 ## Submit an adventure
 
