@@ -408,7 +408,7 @@
     {
       "file": "dark.webp",
       "kind": "location",
-      "description": "Any unlit underground place without a local light, even a familiar one. No visible clues. Use null markers and no pictures of unseen objects.",
+      "description": "Any unlit underground place without a local light, even a familiar one. No visible clues. Use null markers and hide unseen scenery. Keep images for known carried items, including the unlit lamp.",
       "caption": "Almost complete darkness. The barest trace of rock at the edges gives no sense of direction."
     },
     {

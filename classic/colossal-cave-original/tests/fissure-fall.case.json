@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "turns": [
+    {"text":"NO","steps":[{"verb":"decline"}]},
+    {"steps":[{"verb":"move","targetId":"east"}]},
+    {"steps":[{"verb":"take","targetId":"lamp"}]},
+    {"steps":[{"verb":"light","targetId":"lamp"}]},
+    {"text":"XYZZY","steps":[{"verb":"xyzzy","parameters":{"word":"XYZZY"}}],"expect":{"state":{"location":"r11"}}},
+    {"steps":[{"verb":"move","targetId":"pit"}]},
+    {"steps":[{"verb":"move","targetId":"down2"}]},
+    {"steps":[{"verb":"move","targetId":"west"}]},
+    {"steps":[{"verb":"move","targetId":"forward"}],"expect":{"state":{"lost":true,"location":"r21"}}},
+    {"control":"undo","expect":{"state":{"location":"r17"}}},
+    {"steps":[{"verb":"move","targetId":"east"}],"expect":{"state":{"location":"r15"}}}
+  ]
+}

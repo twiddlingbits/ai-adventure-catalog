@@ -11,6 +11,7 @@
     ]
   },
   "silence": {
+    "check": "The cricket rattles as it is lifted. Reach the roost carrying it on move four. Noisy waiting gives no cover. Finish at the roost with the cricket.",
     "moves": [
       "Take the lamp, light it, go east and continue east to the roost.",
       "Wait for the drip, then cross south to the pool.",
