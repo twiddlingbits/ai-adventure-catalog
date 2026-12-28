@@ -1,8 +1,10 @@
-# AI Adventure catalog
+# AI Adventure Catalog of Games
 
-This repository contains the source files for the adventures on [Take a Lantern](https://www.takealantern.com/). Each game has its own folder with the story, listing, tests and any media.
+[Play the adventures on Take a Lantern](https://www.takealantern.com/) or explore how their authors built them with [AI Adventure](https://github.com/twiddlingbits/ai-adventure). Each game folder contains its story, listing, tests and any media.
 
-The [AI Adventure repository](https://github.com/twiddlingbits/ai-adventure) provides the game engines, players and authoring tools. The separate Take a Lantern website packages a reviewed version of this catalog with the [published toolkit](https://www.npmjs.com/package/ai-adventure). A change here goes live with a website release.
+Try *The Hollow That Answers* in both engines. In Classic, the AI turns your words into calls to the engine, which applies the author's JSON rules. In Thinking, the AI plays the Game Master using a plain-English adventure module, much like a traditional tabletop RPG module.
+
+Take a Lantern covers the cost of the AI Game Master during play. The website combines a reviewed version of this catalog with the [published toolkit](https://www.npmjs.com/package/ai-adventure). Changes here go live with a website release.
 
 **Spoilers ahead.** [Play first](https://www.takealantern.com/) if you’d rather discover the solutions yourself. The source includes the Game Master’s private directions and answers.
 

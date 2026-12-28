@@ -1,5 +1,7 @@
 # AI Adventure catalog
 
+Before writing public descriptions, README introductions, articles, directory submissions or outreach, read [Describing AI Adventure](https://github.com/twiddlingbits/ai-adventure/blob/main/docs/project-description.md). Adapt the wording to the audience and distinguish creative help during authoring from the AI’s role during play.
+
 Read [README.md](README.md) and the [submission checklist](docs/contributing.md) before editing. This repository owns published story sources, licensed art and story-specific tests.
 
 - Follow [catalog development and updates](docs/contributing.md#catalog-development-and-updates). Commit and merge reviewed work locally. Push only at the owner's request. The catalog publishes no npm package and deploys no website.
