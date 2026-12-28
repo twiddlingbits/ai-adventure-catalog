@@ -1,5 +1,7 @@
 # AI Adventure catalog
 
+**Shared information across repositories.** Keep one authoritative source in the repository that owns the subject. Link to it, derive content from it or copy it at build time. When it changes, check dependent documentation and generated files, then coordinate any required releases. Maintainers can find the full rule under “Shared information across repositories” in Take a Lantern’s coordination guide (`docs/repositories.md`).
+
 Before writing public descriptions, README introductions, articles, directory submissions or outreach, read [Describing AI Adventure](https://github.com/twiddlingbits/ai-adventure/blob/main/docs/project-description.md). Adapt the wording to the audience and distinguish creative help during authoring from the AI’s role during play.
 
 Read [README.md](README.md) and the [submission checklist](docs/contributing.md) before editing. This repository owns published story sources, licensed art and story-specific tests.
