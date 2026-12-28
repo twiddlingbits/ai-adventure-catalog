@@ -2,7 +2,7 @@
 
 [Play the adventures on Take a Lantern](https://www.takealantern.com/) or explore how their authors built them with [AI Adventure](https://github.com/twiddlingbits/ai-adventure). Each game folder contains its story, listing, tests and any media.
 
-Try *The Hollow That Answers* in both engines. In Classic, the AI turns your words into calls to the engine, which applies the author's JSON rules. In Thinking, the AI plays the Game Master using a plain-English adventure module, much like a traditional tabletop RPG module.
+Try *The Hollow That Answers* in both engines. In Classic, the AI acts as a sophisticated natural-language parser. It turns your words into calls to the engine, which applies the author's JSON rules. In Thinking, the AI plays the Game Master using a plain-English adventure module, much like a traditional tabletop RPG module.
 
 Take a Lantern covers the cost of the AI Game Master during play. The website combines a reviewed version of this catalog with the [published toolkit](https://www.npmjs.com/package/ai-adventure). Changes here go live with a website release.
 
