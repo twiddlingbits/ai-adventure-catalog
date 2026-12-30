@@ -4,7 +4,8 @@ Authors follow the [submission checklist](contributing.md). We review their game
 
 ## Review a contribution
 
-- [ ] Review the game, credits, permissions and playtest notes. Try the game ourselves, including a failed attempt and recovery.
+- [ ] Check that the author confirmed the [submission permissions](contributing.md#permissions). Preserve credits and license notices wherever we copy the game, including in Classic Adventure Kit. Make the game's terms clear if the destination repository uses a different license.
+- [ ] Review the playtest notes and try the game ourselves, including a failed attempt and recovery.
 - [ ] For Classic, inspect the submitted source before running it. Integrate approved code and walkthroughs in Classic Adventure Kit and register the game on the website. Verify the folder name matches the approved ID. Never run code from a submission in the catalog workflow.
 - [ ] Add the full folder name to the matching list in [`catalog.json`](../catalog.json). Run the [catalog checks](#check-the-proposed-merge) before merging. Keep useful regression cases with the game.
 - [ ] Test the listing, cover, opening, media and saves in a website preview. Publish approved games in a separate release and verify them on the live site.
