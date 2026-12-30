@@ -108,7 +108,7 @@ export default defineGame({
       if (g.state.covered && !noisy()) return g.go(a)
       if (g.state.alerted) return g.lose('The stonewings strike. Your last sound is a scattering of pebbles, falling for a very long time.')
       g.state.alerted=true
-      return g.fail("A screech splits the air. You scramble back into the roost as hooked claws rake the stone where you stood.\n\nA drop strikes the rock. For a heartbeat, the thunder of its echo drowns out every sound.\n\nThe stonewings are circling now. Another careless step will kill you.")
+      return g.fail("A screech splits the air. You scramble back into the roost as hooked claws rake the stone where you stood.\n\nA drop of water falls from the ceiling and strikes the rock. For a heartbeat, its echo swallows the scrape of your boots.\n\nThe stonewings circle overhead, listening for your boots. If they hear you cross again, they'll kill you.")
     }, {args:'noun', turns:1})
     g.on('after', a => {
       if (a.verb==='take' && a.noun==='cricket' && noisy() && g.here('stonewings')) {
