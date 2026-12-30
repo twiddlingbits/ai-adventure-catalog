@@ -6,7 +6,7 @@ Open **one pull request** in the [Take a Lantern Catalog](https://github.com/twi
 
 - [ ] Play the game yourself. Try to finish it, make a mistake and see if you can recover.
 - [ ] Ask an AI assistant to play without reading the source or a walkthrough. Fix any problems and try again.
-- [ ] Create one folder at the top level of the catalog. Include [`listing.json`](#example-listingjson) and `cover.webp`. Use a wide 16∶9 cover and aim for 200 KB or less.
+- [ ] Create one folder at the top level of the catalog. Include [`listing.json`](#example-listingjson) and `cover.webp`.
 - [ ] In the pull request, summarize both playtests, credit the creators and confirm you can share the game and its media. Leave out keys, private logs and saves.
 
 ## Game files
@@ -16,6 +16,8 @@ Open **one pull request** in the [Take a Lantern Catalog](https://github.com/twi
 **Classic** — Use the game ID followed by `-classic`, like [`the-hollow-that-answers-classic/`](../the-hollow-that-answers-classic/). Put just the listing and cover in the folder. Attach a ZIP of your game source to the pull request or link to it in the description.
 
 ## Example `listing.json`
+
+Save your cover as `cover.webp` in the same folder as `listing.json`. Take a Lantern finds it by filename, so you can leave it out of the JSON. Use a wide 16∶9 image and aim for 200 KB or less.
 
 Describe the game without giving away the solution. Set `difficulty` to `Easy`, `Moderate`, `Hard` or `Expert`. Use `duration` for the estimated playing time.
 
