@@ -1,34 +1,39 @@
 # Submit and review an adventure
 
-## Set up a trusted checkout
+## Submit an adventure
 
-Use Node.js 24 or newer. In a trusted checkout of `main`, install the locked [AI Adventure Kit package](https://www.npmjs.com/package/ai-adventure-kit) and check the catalog.
+Use this checklist for a new game or an update. You prepare the game and open a pull request. We handle [review and publication](#review-a-contribution).
+
+### Your checklist
+
+- [ ] **Playtest it yourself.** Try to finish the adventure, make mistakes and see whether you can recover.
+- [ ] **Ask an AI assistant to play independently.** Give it the player’s view and let it try its own solutions without a walkthrough. Fix problems and replay the affected parts.
+- [ ] **Prepare the files for your type of game.** Follow the [AI or Classic instructions](#what-to-include) below. For updates, keep the existing game ID.
+- [ ] **Add the listing.** Include `listing.json` with only `description`, `difficulty` and `duration`. A `cover.webp` is optional. List the full folder name once under `thinking` or `classic` in [`catalog.json`](../catalog.json).
+- [ ] **Check your submission.** [Run the catalog checks](#run-the-catalog-checks). Include only the game folder and `catalog.json`. Leave out credentials, saves, private transcripts, generated builds, scripts and dependency changes.
+- [ ] **Open a pull request against `main`.** Describe the game and summarize both playtests, including any known issues. Credit the creators and confirm permission to distribute the text, art, video and audio. For updates, flag changes that might affect saved games or require a newer kit.
+
+### What to include
+
+**AI adventures (Thinking).** Create a top-level folder such as [`telling-the-bees-thinking/`](../telling-the-bees-thinking/). Copy in `module.md`, test scenarios with expected results in `tests/` and the media your game uses. Keep the ID from the module. Leave draft files such as `AGENTS.md`, `.env` and `.ai-adventure/` in your private workspace.
+
+**Classic adventures.** First submit the game and its walkthroughs to [Classic Adventure Kit](https://github.com/twiddlingbits/classic-adventure-kit) for review. We register approved games on the website and give you the game ID. Create `<id>-classic/` at the top level of the catalog and add [`kit.json`](../the-hollow-that-answers-classic/kit.json) with just that ID, without the folder suffix. Link the kit review in your catalog pull request. The game and walkthroughs stay in the kit.
+
+### Run the catalog checks
+
+In a clean copy of the catalog with your changes, run these commands from the repository root using Node.js 24 or newer.
 
 ```sh
 npm ci --ignore-scripts
 npm test
 ```
 
-For games that require an unreleased toolkit, use the [candidate package procedure](#catalog-development-and-updates) in a disposable checkout.
-
-The checks validate Thinking modules, Classic references, listings and covers. Replay Classic walkthroughs in [Classic Adventure Kit](https://github.com/twiddlingbits/classic-adventure-kit/blob/main/docs/testing.md). Rehearse Thinking scenarios separately. In a separate working copy, open the game folder and follow the toolkit’s [local play guide](https://github.com/twiddlingbits/ai-adventure-kit/blob/main/authoring/PLAY.md). For a catalog game without a generated `AGENTS.md`, use the [Game Master instructions](https://github.com/twiddlingbits/ai-adventure-kit/blob/main/toolkit/AUTHOR.md#instructions-for-the-coding-assistant-acting-as-gm). Prefix toolkit commands with `npm exec --offline --` to use the installed version. Keep credentials and saves out of the validation checkout.
-
-## Submit an adventure
-
-For Classic, develop the game and its walkthroughs in [Classic Adventure Kit](https://github.com/twiddlingbits/classic-adventure-kit/blob/main/docs/authoring.md). Once the host has reviewed and registered the game, put its public ID in `classic/<id>/kit.json` alongside the listing and optional cover. For example, see [The Hollow That Answers](../classic/the-hollow-that-answers/kit.json). Add the ID to the Classic list in [catalog.json](../catalog.json) and follow steps 4 and 5 below. The catalog cannot authorize code or select a repository, file path or version.
-
-For Thinking, follow all five steps.
-
-1. Use a disposable working copy with the matching toolkit installed. From its root run `npm exec --offline -- aak create river-crossing --thinking`. Keep this draft outside `classic/` and `thinking/`. Enter `river-crossing`, read its `AGENTS.md` and use `npm exec --offline -- aak guide --thinking` to locate the authoring guide.
-2. Play through the draft. Include synthetic moves and expected results in its `tests/` folder. Add a regression case when fixing a bug. Avoid real conversations, personal details and paid service receipts.
-3. In a clean branch, copy the source files and tests into one folder under [thinking/](../thinking/). Add its folder name once to the corresponding list in [catalog.json](../catalog.json). Keep existing story IDs stable. Explain the effect of rule or module changes on existing saves.
-4. Run `npm test`. Commit only the catalog list and the game data. Keep `.env`, `.ai-adventure/`, `AGENTS.md`, nested Git files, generated builds, scripts and dependency changes out of submissions. Use a separate working copy for local previews so private files stay out of the clean validation tree.
-5. Open a pull request against `main`. Describe the game, changes, checks and playthroughs. Include credits, sources and permission to redistribute all submitted text, artwork, video and audio. Flag spoilers and any limitations. Never submit a key.
+These checks validate `catalog.json` and game folders ending in `-thinking` or `-classic`. The pull request check also catches changes outside those folders and the catalog list.
 
 ### Accepted files
 
-- Name each folder and story ID with a lowercase letter followed by lowercase letters, digits or hyphens, up to 40 characters. IDs are unique within an engine. Existing Thinking games use shorter IDs than their folder names. Use regular files, UTF-8 text with LF line endings and exact filename case.
-- Classic allows only `kit.json`, `listing.json` and optional `cover.webp`. The only field in `kit.json` is `id`, which must match the folder name. The host verifies it against reviewed games at build time.
+- Use a lowercase letter followed by lowercase letters, digits or hyphens for the folder base and story ID, up to 40 characters each. Append `-thinking` or `-classic` to the folder base. IDs are unique within an engine. Existing Thinking games use shorter IDs than their folder names. Use regular files, UTF-8 text with LF line endings and exact filename case.
+- Classic allows only `kit.json`, `listing.json` and optional `cover.webp`. The only field in `kit.json` is `id`, which must match the folder name before `-classic`. The host verifies it against reviewed games at build time.
 - Both engines require `listing.json` for Take a Lantern. Supply exactly `description`, `difficulty` and `duration`. Use Easy, Moderate, Hard or Expert and a single-line duration up to 40 characters. The title and ID come from the game. Standalone play needs no listing.
 - Thinking requires a `module.md` with public `id` and `title` in YAML front matter followed by private prose and scenarios in `tests/rehearsal.md` or `tests/name.json`. Optional illustrations use `images/images.json` and up to 64 referenced WebP images or silent VP9 WebM clips. Allow up to 4 MiB per file and 24 MiB for the set. Keep covers in WebP.
 - Thinking can include `voices/voices.json`, `narration/narration.json` with up to 128 referenced MP3 readings and `effects/effects.json` with up to 32 referenced music or sound clips. Keep provider keys, local bindings and auditions out of submissions.
@@ -37,6 +42,16 @@ For Thinking, follow all five steps.
 For generated Thinking art, [keep a prompt history](https://github.com/twiddlingbits/ai-adventure-kit/blob/main/authoring/thinking/ILLUSTRATIONS.md#keep-a-prompt-history) in `ART-PROMPTS.md` next to your adventure. Append each revision, its references and the independent visual check. Check for private details before sharing this public source. Prompt history stays out of playable builds.
 
 ## Review a contribution
+
+### Our checklist
+
+- [ ] Review the exact changes, credits, permissions, test results and potential effects on saved games. Ask the author about anything unclear.
+- [ ] For Classic, review the game and walkthroughs in the kit first. Register the approved ID in the website and confirm the catalog refers to the right game and supported editions.
+- [ ] Run the [trusted review checks](#check-the-proposed-merge) and inspect the listing, cover and public opening. Rehearse AI scenarios or replay Classic walkthroughs, including failed attempts and recovery.
+- [ ] After approval, merge the catalog change and test the reviewed revision in a website preview. Check the card, first moves, media and saving and resuming.
+- [ ] Publish in a separate website release and verify the live game.
+
+### Check the proposed merge
 
 Keep the trusted base checkout separate from the proposed merge. Run these commands **from the trusted base**. The first check compares committed Git trees and rejects changes outside the data paths and executable or linked game files. The validator can also read an extracted source directory without Git.
 
@@ -48,9 +63,13 @@ npm run validate -- ../candidate
 
 Review the exact commit, including the diff, story permissions, cover, public opening, saved-game compatibility and playtest evidence. Never install dependencies or run scripts from the candidate. The [pull request workflow](../.github/workflows/catalog.yml) uses a read-only token, installs from the base lockfile and checks the proposed merge data. Protect workflow changes with human review.
 
+### Rehearse the game
+
+Replay [Classic walkthroughs](https://github.com/twiddlingbits/classic-adventure-kit/blob/main/docs/testing.md) in the kit. For Thinking games, use a separate working copy and the [local play guide](https://github.com/twiddlingbits/ai-adventure-kit/blob/main/authoring/PLAY.md). Use the [Game Master instructions](https://github.com/twiddlingbits/ai-adventure-kit/blob/main/toolkit/AUTHOR.md#instructions-for-the-coding-assistant-acting-as-gm) for catalog games without a generated `AGENTS.md`. Prefix toolkit commands with `npm exec --offline --` to use the installed version. Keep credentials and saves out of the validation checkout.
+
 ## Catalog development and updates
 
-- Keep each Thinking adventure's story, listing, media, prompt history and scenarios together. Keep historical Classic sources and cases in [archive/classic](../archive/classic/), outside the playable catalog. Legacy Classic saves cannot be restored by the kit. Check save compatibility separately for each registered format. Test-only games belong with the toolkit examples. Keep reusable logic out of story submissions.
+- Keep each Thinking adventure's story, listing, media, prompt history and scenarios together. Use Git history for retired editions. Check save compatibility separately for each registered format. Test-only games belong with the toolkit examples. Keep reusable logic out of story submissions.
 - Commit and merge tested changes locally. Push only when the owner asks. Remind the owner at handoff when unpushed work accumulates. Verify the intended remote commit after a push.
 - Keep `main` passing with the published package in the lockfile. A story-only change normally keeps that dependency. If a group of stories needs unreleased features, merge the work locally on one integration branch. Keep the validator and the game data in separate commits. Record the archive digest, source revisions, results and save compatibility. Test with the candidate package in a disposable checkout. Never commit that install.
   1. In the engine checkout, run `npm run toolkit:pack`. Record the path and SHA-256 of the resulting `.tgz`.

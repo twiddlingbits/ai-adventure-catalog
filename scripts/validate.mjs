@@ -114,29 +114,30 @@ function validateThinking(path, name, seen, budget) {
 
 export async function validate(root) {
   const names = directory(root);
-  for (const name of ["catalog.json", ...engines]) {
-    check(names.includes(name) && names.filter(n => n.toLowerCase() === name).length === 1,
-      "Missing or incorrectly capitalized " + name);
-  }
+  check(names.includes("catalog.json") && names.filter(n => n.toLowerCase() === "catalog.json").length === 1,
+    "Missing or incorrectly capitalized catalog.json");
+  check(!names.some(name => engines.includes(name.toLowerCase())), "Use top-level game folders");
   const budget = { bytes: 0 };
   const selection = read(join(root, "catalog.json"), 65_536, budget);
   check(selection && Object.keys(selection).length === 2 && engines.every(engine => Array.isArray(selection[engine])),
     "Expected classic and thinking lists in catalog.json");
   for (const engine of engines) {
     const list = selection[engine];
-    const folders = directory(join(root, engine));
+    const suffix = "-" + engine;
+    const folders = names.filter(name => name.toLowerCase().endsWith(suffix));
     check(list.length <= 128 && list.length === new Set(list).size && list.length === folders.length,
       "List each " + engine + " folder exactly once");
     const seen = new Map();
     for (const name of list) {
-      check(typeof name === "string" && identifier.test(name) && !reserved.test(name) && folders.includes(name),
+      const base = typeof name === "string" && name.endsWith(suffix) ? name.slice(0, -suffix.length) : "";
+      check(identifier.test(base) && !reserved.test(base) && folders.includes(name),
         "Invalid or missing " + engine + " folder in catalog.json");
       try {
-        const path = join(root, engine, name);
-        if (engine === "classic") validateClassic(path, name, budget);
+        const path = join(root, name);
+        if (engine === "classic") validateClassic(path, base, budget);
         else validateThinking(path, name, seen, budget);
       }
-      catch (error) { throw Error(engine + "/" + name + " " + error.message); }
+      catch (error) { throw Error(name + " " + error.message); }
     }
   }
   check(selection.classic.length + selection.thinking.length, "Empty catalog");

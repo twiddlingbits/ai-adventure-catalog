@@ -9,7 +9,7 @@ function infrastructure(directory) {
   });
   return tree.split("\0").filter(Boolean).filter(entry => {
     const name = entry.slice(entry.indexOf("\t") + 1);
-    if (name !== "catalog.json" && !/^(classic|thinking)\//.test(name)) return true;
+    if (name !== "catalog.json" && !/^[a-z][a-z0-9-]{0,39}-(classic|thinking)\//.test(name)) return true;
     if (!entry.startsWith("100644 blob ")) throw Error("Only regular, non-executable game data is allowed.");
     return false;
   }).join("\0");
@@ -17,5 +17,5 @@ function infrastructure(directory) {
 
 if (process.argv.length !== 3) throw Error("Pass a separate pull request checkout.");
 if (infrastructure(resolve(import.meta.dirname, "..")) !== infrastructure(resolve(process.argv[2]))) {
-  throw Error("Submit only catalog.json and games in classic/ or thinking/.");
+  throw Error("Submit only catalog.json and top-level game folders ending in -classic or -thinking.");
 }

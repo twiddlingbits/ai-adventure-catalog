@@ -38,8 +38,8 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /catalog.json
-            /classic/
-            /thinking/
+            /*-classic/
+            /*-thinking/
       - run: node scripts/check-pr.mjs ../candidate
       - run: npm run validate -- ../candidate
 

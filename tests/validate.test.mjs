@@ -8,10 +8,9 @@ import { validate } from "../scripts/validate.mjs";
 function candidate(t) {
   const root = mkdtempSync(join(tmpdir(), "catalog-"));
   t.after(() => rmSync(root, { recursive: true, force: true }));
-  const folder = "the-hollow-that-answers";
-  const game = join(root, "classic", folder);
-  cpSync(join("classic", folder), game, { recursive: true });
-  mkdirSync(join(root, "thinking"));
+  const folder = "the-hollow-that-answers-classic";
+  const game = join(root, folder);
+  cpSync(folder, game, { recursive: true });
   const select = (...classic) => writeFileSync(join(root, "catalog.json"), JSON.stringify({ classic, thinking: [] }));
   select(folder);
   return { root, folder, game, select };
@@ -19,13 +18,14 @@ function candidate(t) {
 
 function thinkingCandidate(t, story) {
   const {root, folder} = candidate(t);
-  const path = join(root, "thinking", story);
-  cpSync(join("thinking", story), path, {
+  const name = story + "-thinking";
+  const path = join(root, name);
+  cpSync(name, path, {
     recursive: true,
     filter: file => !file.split(/[\\/]/).some(part => part.startsWith(".")),
   });
-  writeFileSync(join(root, "catalog.json"), JSON.stringify({classic:[folder], thinking:[story]}));
-  return {root, path};
+  writeFileSync(join(root, "catalog.json"), JSON.stringify({classic:[folder], thinking:[name]}));
+  return {root, path, folder, name};
 }
 
 test("Thinking accepts referenced WebM illustrations and keeps covers still", async t => {
@@ -68,6 +68,17 @@ test("selection rejects unlisted, repeated, traversing and differently capitaliz
   }
 });
 
+test("the two editions can share a base name but must use their own suffix and list", async t => {
+  const {root, folder, name} = thinkingCandidate(t, "the-hollow-that-answers");
+  assert.deepEqual(await validate(root), {classic:1, thinking:1});
+  for (const classic of [name, "the-hollow-that-answers", "classic/the-hollow-that-answers"]) {
+    writeFileSync(join(root, "catalog.json"), JSON.stringify({classic:[classic], thinking:[folder]}));
+    await assert.rejects(validate(root), /folder/);
+  }
+  mkdirSync(join(root, "thinking"));
+  await assert.rejects(validate(root), /top-level/);
+});
+
 test("links, private files and oversized data fail before the toolkit reads a story", async t => {
   const { root, game } = candidate(t);
   const secret = join(game, ".env");
@@ -78,7 +89,7 @@ test("links, private files and oversized data fail before the toolkit reads a st
   truncateSync(kit, 65_537);
   await assert.rejects(validate(root), /65536 bytes/);
   rmSync(kit);
-  symlinkSync(join(root, "thinking"), kit, "junction");
+  symlinkSync(root, kit, "junction");
   await assert.rejects(validate(root), /without links/);
 });
 
@@ -87,7 +98,7 @@ test("Classic accepts only the matching kit ID without paths, scripts or extra f
   const kit = join(game, "kit.json");
   rmSync(kit);
   await assert.rejects(validate(root), /Include kit.json/);
-  for (const value of [null, {}, {id:"other"}, {id:"../kit"}, {id:folder, source:"./game.ts"}]) {
+  for (const value of [null, {}, {id:"other"}, {id:"../kit"}, {id:folder}, {id:"the-hollow-that-answers", source:"./game.ts"}]) {
     writeFileSync(kit, JSON.stringify(value));
     await assert.rejects(validate(root), /matching folder ID/);
   }
@@ -108,20 +119,19 @@ test("Classic listings and optional covers are validated separately from the gam
 });
 
 test("duplicate Thinking story IDs are rejected even in different folders", async t => {
-  const folder = "the-hollow-that-answers";
-  const { root, path } = thinkingCandidate(t, folder);
-  cpSync(path, join(root, "thinking", "alias"), { recursive: true });
-  writeFileSync(join(root, "catalog.json"), JSON.stringify({classic:[folder], thinking:[folder, "alias"]}));
-  await assert.rejects(validate(root), /duplicate story ID .*the-hollow-that-answers and alias/);
+  const { root, path, folder, name } = thinkingCandidate(t, "the-hollow-that-answers");
+  cpSync(path, join(root, "alias-thinking"), { recursive: true });
+  writeFileSync(join(root, "catalog.json"), JSON.stringify({classic:[folder], thinking:[name, "alias-thinking"]}));
+  await assert.rejects(validate(root), /duplicate story ID .*the-hollow-that-answers-thinking and alias-thinking/);
 });
 
 test("Thinking accepts freeform GM notes, with identity in the module and a separate listing", async t => {
   const { root, folder } = candidate(t);
-  const source = join("thinking", folder);
-  const game = join(root, "thinking", folder);
+  const source = "the-hollow-that-answers-thinking";
+  const game = join(root, source);
   mkdirSync(join(game, "tests"), { recursive: true });
   for (const file of ["module.md", "listing.json"]) cpSync(join(source, file), join(game, file));
-  writeFileSync(join(root, "catalog.json"), JSON.stringify({ classic: [folder], thinking: [folder] }));
+  writeFileSync(join(root, "catalog.json"), JSON.stringify({ classic: [folder], thinking: [source] }));
   writeFileSync(join(game, "tests", "rehearsal.md"), "  ");
   await assert.rejects(validate(root), /nonempty UTF-8/);
   writeFileSync(join(game, "tests", "rehearsal.md"), "Check that the lamp loses oil after a step.");
