@@ -10,6 +10,7 @@
     "test": "node --test tests/validate.test.mjs && node scripts/validate.mjs"
   },
   "dependencies": {
-    "ai-adventure-kit": "0.6.4"
+    "ai-adventure-kit": "0.6.4",
+    "classic-adventure-kit": "0.4.0"
   }
 }

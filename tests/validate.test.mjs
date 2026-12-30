@@ -48,16 +48,46 @@ test("only listed Thinking audio belongs in the submission", async t => {
   await assert.rejects(validate(root),/Unexpected audio file/);
 });
 
-test("an external checkout supplies game data only", async t => {
+test("a Classic submission supplies source but validation never executes it", async t => {
   const { root, game } = candidate(t);
   writeFileSync(join(root, "package.json"), "invalid");
+  writeFileSync(join(game, "game.ts"), "throw Error('executed game')");
+  writeFileSync(join(game, "helper.ts"), "throw Error('executed helper')");
   const result = await validate(root);
   assert.equal(result.classic, 1);
-  for (const file of ["game.ts", "adventure.json", "run.mjs", "kit.json"]) {
+  for (const file of ["package.json", "run.mjs", "kit.json", "helper.test.ts", "nul.ts", "game.js"]) {
     writeFileSync(join(game, file), "throw Error('executed')");
     await assert.rejects(validate(root), /Unexpected file/);
     rmSync(join(game, file));
   }
+});
+
+test("Classic allows either edition or both and rejects references without a playable file", async t => {
+  const { root, game } = candidate(t);
+  rmSync(join(game, "adventure.json"));
+  await validate(root);
+  rmSync(join(game, "game.ts"));
+  await assert.rejects(validate(root, {submission:true}), /game.ts or adventure.json/);
+  writeFileSync(join(game, "adventure.json"), JSON.stringify({id:"wrong"}));
+  await assert.rejects(validate(root), /ID must match/);
+  cpSync(join("the-hollow-that-answers-classic", "adventure.json"), join(game, "adventure.json"));
+  await assert.rejects(validate(root), /Unexpected file or folder setting.ts/);
+  rmSync(join(game, "setting.ts"));
+  await validate(root);
+});
+
+test("a maintainer can add a missing walkthrough before merging a Classic submission", async t => {
+  const { root, game } = candidate(t);
+  const tests = join(game, "tests");
+  rmSync(tests, {recursive:true});
+  await validate(root, {submission:true});
+  await assert.rejects(validate(root), /Include a walkthrough/);
+  mkdirSync(tests);
+  writeFileSync(join(tests, "check.ts"), "throw Error('executed test')");
+  await assert.rejects(validate(root, {submission:true}), /Unexpected test file/);
+  rmSync(join(tests, "check.ts"));
+  writeFileSync(join(tests, "check.json"), '{"steps":[]}');
+  await assert.rejects(validate(root, {submission:true}), /Missing walkthrough steps/);
 });
 
 test("selection rejects unlisted, repeated, traversing and differently capitalized folders", async t => {

@@ -28,25 +28,48 @@ function read(path, limit, budget) {
   if (path.endsWith(".json")) return JSON.parse(text);
 }
 
-// The website matches the folder base against its own reviewed Classic games.
-function validateClassic(path, entries, budget) {
+function validateTests(path, entries, budget, classic = false) {
+  const tests = entries.includes("tests") ? directory(join(path, "tests")) : [];
+  check(tests.length <= 64, "Include at most 64 test files");
+  for (const file of tests) {
+    const allowed = testName.test(file) || (!classic && file === "rehearsal.md");
+    check(allowed && !reserved.test(file), "Unexpected test file " + file);
+    const data = read(join(path, "tests", file), 1_000_000, budget);
+    if (classic) check(Array.isArray(data?.steps) && data.steps.length, "Missing walkthrough steps in " + file);
+    else if (file.endsWith(".json")) check(data && typeof data === "object" && Object.keys(data).length, "Empty test " + file);
+  }
+  return tests.length;
+}
+
+// Read submitted TypeScript as text. Run only reviewed sources in the separate kit suite.
+function validateClassic(path, entries, id, budget, submission) {
+  const typescript = entries.includes("game.ts");
+  check(typescript || entries.includes("adventure.json"), "Include game.ts or adventure.json");
   for (const file of entries) {
-    check(["listing.json", "cover.webp"].includes(file), "Unexpected file or folder " + file);
+    if (file === "tests") continue;
+    const ts = typescript && /^[a-z][a-z0-9-]{0,58}\.ts$/.test(file) && !reserved.test(file);
+    check(ts || ["adventure.json", "listing.json", "cover.webp", "LICENSE"].includes(file),
+      "Unexpected file or folder " + file);
     const source = join(path, file);
-    const value = read(source, file === "cover.webp" ? 4 * 1024 * 1024 : 65_536, budget);
-    if (file === "listing.json") {
+    const limit = file === "cover.webp" ? 4 * 1024 * 1024 : (ts || file === "adventure.json") ? 1_000_000 : 65_536;
+    const value = read(source, limit, budget);
+    if (file === "adventure.json") {
+      check(value?.id === id, "Classic ID must match the folder before -classic");
+    } else if (file === "listing.json") {
       const {description, difficulty, duration} = value ?? {};
       check(typeof description === "string" && description.trim() && Object.keys(value).length === 3 &&
         ["Easy", "Moderate", "Hard", "Expert"].includes(difficulty) && typeof duration === "string" &&
         duration.trim() && duration.length <= 40 && !/[\p{Cc}\p{Zl}\p{Zp}]/u.test(duration),
         "Expected exactly description, difficulty and duration in listing.json");
-    } else {
+    } else if (file === "cover.webp") {
       const cover = readFileSync(source);
       check(cover.length >= 20 && cover.toString("latin1", 0, 4) === "RIFF" &&
         cover.readUInt32LE(4) === cover.length - 8 && cover.toString("latin1", 8, 12) === "WEBP",
         "Invalid WebP cover");
     }
   }
+  const walkthroughs = validateTests(path, entries, budget, true);
+  check(submission || walkthroughs, "Include a walkthrough before publishing a Classic game");
 }
 
 function validateThinking(path, entries, name, seen, budget) {
@@ -85,14 +108,7 @@ function validateThinking(path, entries, name, seen, budget) {
     }
   }
 
-  const tests = entries.includes("tests") ? directory(join(path, "tests")) : [];
-  check(tests.length <= 64, "Include at most 64 test files");
-  for (const file of tests) {
-    const allowed = testName.test(file) || file === "rehearsal.md";
-    check(allowed && !reserved.test(file), "Unexpected test file " + file);
-    const data = read(join(path, "tests", file), 1_000_000, budget);
-    if (file.endsWith(".json")) check(data && typeof data === "object" && Object.keys(data).length, "Empty test " + file);
-  }
+  validateTests(path, entries, budget);
 
   // Only regular, bounded source files reach the toolkit. A scenario never supplies code.
   const { id, files } = prepare(path, "thinking");
@@ -131,7 +147,7 @@ export async function validate(root, { submission = false } = {}) {
         const entries = directory(path);
         check(entries.includes("listing.json"), "Include listing.json for Take a Lantern");
         check(entries.includes("cover.webp"), "Include cover.webp for Take a Lantern");
-        if (engine === "classic") validateClassic(path, entries, budget);
+        if (engine === "classic") validateClassic(path, entries, base, budget, submission);
         else validateThinking(path, entries, name, seen, budget);
       }
       catch (error) { throw Error(name + " " + error.message); }

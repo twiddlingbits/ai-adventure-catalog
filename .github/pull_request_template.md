@@ -1,6 +1,6 @@
 ## Game
 
-What’s the game called? For Classic, attach a ZIP of the game source here or link to it.
+What’s the game called? Which folder contains the complete game?
 
 ## Playtesting
 

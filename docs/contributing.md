@@ -17,13 +17,15 @@ You keep ownership of your work. You don’t need to release your game under the
 
 By submitting your adventure, you give Take a Lantern nonexclusive, royalty-free permission to include it in our public GitHub repositories, publish and run it on Take a Lantern, and make the technical changes needed to do so.
 
-You must have the right to grant that permission for everything you submit, including text, artwork, audio, video and any game source you attach or link to in your pull request.
+You must have the right to grant that permission for everything you submit, including the game source, text, artwork, audio and video.
 
 ## Game files
 
 **AI (Thinking)** — Name the folder after your game, like [`telling-the-bees-thinking/`](../telling-the-bees-thinking/). Add `module.md` and the media it uses.
 
-**Classic** — Use the game ID followed by `-classic`, like [`the-hollow-that-answers-classic/`](../the-hollow-that-answers-classic/). Put just the listing and cover in the folder. Attach a ZIP of your game source to the pull request or link to it in the description.
+**Classic** — Use the game ID followed by `-classic`, like [`the-hollow-that-answers-classic/`](../the-hollow-that-answers-classic/). Include `adventure.json` for JSON rules or `game.ts` and any TypeScript files it imports from the same folder. If you wrote both editions, include both.
+
+For either kind of game, include the files needed to play in the folder itself. If you have walkthroughs or test scenarios, put them in `tests/`.
 
 ## Example `listing.json`
 
