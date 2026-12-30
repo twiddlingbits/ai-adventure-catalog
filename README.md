@@ -7,8 +7,8 @@ This repository is the catalog of games published on [Take a Lantern](https://ww
 
 ## Submit an adventure
 
-Publishing is free. Playtest your game yourself and ask an AI assistant to try it too. Then open one pull request in this repository.
+Publishing is free. Playtest your game before submitting. Then open one pull request in this repository.
 
 Each game has its own top-level folder ending in [`-thinking`](telling-the-bees-thinking/) or [`-classic`](the-hollow-that-answers-classic/).
 
-**[See the submission checklist and example `listing.json`](docs/contributing.md)**
+**[See the submission checklist](docs/contributing.md)**
