@@ -1,5 +1,5 @@
 {
-  "name": "ai-adventure-catalog",
+  "name": "take-a-lantern-catalog",
   "private": true,
   "type": "module",
   "engines": {
@@ -10,6 +10,6 @@
     "test": "node --test tests/validate.test.mjs && node scripts/validate.mjs"
   },
   "dependencies": {
-    "ai-adventure": "0.5.0"
+    "ai-adventure-kit": "0.6.0"
   }
 }

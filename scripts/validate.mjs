@@ -1,6 +1,6 @@
 import { lstatSync, readFileSync, readdirSync } from "node:fs";
 import { join, resolve } from "node:path";
-import { prepare } from "ai-adventure";
+import { prepare } from "ai-adventure-kit";
 
 const engines = ["classic", "thinking"];
 const identifier = /^[a-z][a-z0-9-]{0,39}$/;

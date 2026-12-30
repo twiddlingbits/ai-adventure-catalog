@@ -1,8 +1,8 @@
-# AI Adventure Catalog of Games
+# Take a Lantern Catalog
 
 [Play on Take a Lantern](https://www.takealantern.com/) or explore the sources behind the games. You can work with an AI assistant to design puzzles, write scenes and test your adventures. During play, the two engines handle your commands differently.
 
-Compare the two editions of *The Hollow That Answers*. In Thinking, an AI Game Master runs the adventure from a plain-English [AI Adventure](https://github.com/twiddlingbits/ai-adventure) module. In Classic, [Classic Adventure Kit](https://github.com/twiddlingbits/classic-adventure-kit) parses commands locally and the author's TypeScript or JSON rules decide what happens. A host can ask AI to interpret unfamiliar phrasing.
+Compare the two editions of *The Hollow That Answers*. In Thinking, an AI Game Master runs the adventure from a plain-English [AI Adventure Kit](https://github.com/twiddlingbits/ai-adventure-kit) module. In Classic, [Classic Adventure Kit](https://github.com/twiddlingbits/classic-adventure-kit) runs the author’s TypeScript or JSON rules to decide what happens. A host can ask AI to interpret unfamiliar phrasing.
 
 This repository holds the Thinking stories and tests, plus listings and covers for both editions. Each Classic entry points to a reviewed kit game by ID. Changes here go live with a website release.
 
@@ -26,6 +26,6 @@ For Thinking, add your story, listing, media and tests in one folder. For Classi
 
 ## Credits and license
 
-The initial six games and their tests come from [AI Adventure at `4b2e329`](https://github.com/twiddlingbits/ai-adventure/tree/4b2e329cc606440931966047ba4bae963e091839/adventures). The Colossal Cave editions adapt Will Crowther's original adventure and the 350-point version by Crowther and Don Woods.
+The initial six games and their tests come from [AI Adventure Kit at `4b2e329`](https://github.com/twiddlingbits/ai-adventure-kit/tree/4b2e329cc606440931966047ba4bae963e091839/adventures). The Colossal Cave editions adapt Will Crowther's original adventure and the 350-point version by Crowther and Don Woods.
 
 The [MIT license](LICENSE) covers this repository's tooling code. Stories, adaptations, illustrations and other third-party material retain their respective rights and notices. Inclusion here grants no additional rights to that material.
