@@ -53,9 +53,11 @@ test("an external checkout supplies game data only", async t => {
   writeFileSync(join(root, "package.json"), "invalid");
   const result = await validate(root);
   assert.equal(result.classic, 1);
-  assert.ok(result.cases > 0);
-  writeFileSync(join(game, "tests", "run.mjs"), "throw Error('executed')");
-  await assert.rejects(validate(root), /Unexpected test file/);
+  for (const file of ["game.ts", "adventure.json", "run.mjs"]) {
+    writeFileSync(join(game, file), "throw Error('executed')");
+    await assert.rejects(validate(root), /Unexpected file/);
+    rmSync(join(game, file));
+  }
 });
 
 test("selection rejects unlisted, repeated, traversing and differently capitalized folders", async t => {
@@ -72,31 +74,44 @@ test("links, private files and oversized data fail before the toolkit reads a st
   writeFileSync(secret, "dummy");
   await assert.rejects(validate(root), /Unexpected file/);
   rmSync(secret);
-  const tests = join(game, "tests");
-  rmSync(tests, { recursive: true });
-  symlinkSync(join(root, "thinking"), tests, "junction");
+  const kit = join(game, "kit.json");
+  truncateSync(kit, 65_537);
+  await assert.rejects(validate(root), /65536 bytes/);
+  rmSync(kit);
+  symlinkSync(join(root, "thinking"), kit, "junction");
   await assert.rejects(validate(root), /without links/);
-  truncateSync(join(game, "adventure.json"), 4_000_001);
-  await assert.rejects(validate(root), /4000000 bytes/);
 });
 
-test("every Classic game requires a nonempty offline case", async t => {
+test("Classic accepts only the matching kit ID without paths, scripts or extra fields", async t => {
+  const { root, game, folder } = candidate(t);
+  const kit = join(game, "kit.json");
+  rmSync(kit);
+  await assert.rejects(validate(root), /Include kit.json/);
+  for (const value of [null, {}, {id:"other"}, {id:"../kit"}, {id:folder, source:"./game.ts"}]) {
+    writeFileSync(kit, JSON.stringify(value));
+    await assert.rejects(validate(root), /matching folder ID/);
+  }
+});
+
+test("Classic listings and optional covers are validated separately from the game", async t => {
   const { root, game } = candidate(t);
-  const tests = join(game, "tests");
-  rmSync(tests, { recursive: true });
-  mkdirSync(tests);
-  writeFileSync(join(tests, "commands.json"), '["look"]');
-  await assert.rejects(validate(root), /nonempty Classic/);
-  writeFileSync(join(tests, "bad.case.json"), '{"version":1,"turns":[]}');
-  await assert.rejects(validate(root), /Missing turns/);
-  writeFileSync(join(tests, "bad.case.json"), '{"version":1,"turns":[{"text":"take the lamp"}]}');
-  await assert.rejects(validate(root), /bad.case.json/);
+  const cover = join(game, "cover.webp");
+  writeFileSync(cover, "not a picture");
+  await assert.rejects(validate(root), /Invalid WebP/);
+  rmSync(cover);
+  await validate(root);
+  const valid = {description:"Explore.", difficulty:"Easy", duration:"10 minutes"};
+  for (const change of [{description:" "}, {difficulty:"Maybe"}, {duration:"a\nb"}, {duration:"x".repeat(41)}, {title:"Title"}]) {
+    writeFileSync(join(game, "listing.json"), JSON.stringify({...valid, ...change}));
+    await assert.rejects(validate(root), /description, difficulty and duration/);
+  }
 });
 
-test("duplicate story IDs are rejected even in different folders", async t => {
-  const { root, game, folder, select } = candidate(t);
-  cpSync(game, join(root, "classic", "alias"), { recursive: true });
-  select(folder, "alias");
+test("duplicate Thinking story IDs are rejected even in different folders", async t => {
+  const folder = "the-hollow-that-answers";
+  const { root, path } = thinkingCandidate(t, folder);
+  cpSync(path, join(root, "thinking", "alias"), { recursive: true });
+  writeFileSync(join(root, "catalog.json"), JSON.stringify({classic:[folder], thinking:[folder, "alias"]}));
   await assert.rejects(validate(root), /duplicate story ID .*the-hollow-that-answers and alias/);
 });
 
