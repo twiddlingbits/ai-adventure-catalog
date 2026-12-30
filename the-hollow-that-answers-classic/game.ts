@@ -264,9 +264,10 @@ export default defineGame({
         return g.fail(
           'A screech splits the air. ' +
             'You scramble back into the roost as hooked claws rake the stone where you stood.\n\n' +
-            'A drop strikes the rock. For a heartbeat, ' +
-            'the thunder of its echo drowns out every sound.\n\n' +
-            'The stonewings are circling now. Another careless step will kill you.'
+            'A drop of water falls from the ceiling and strikes the rock. ' +
+            'For a heartbeat, its echo swallows the scrape of your boots.\n\n' +
+            'The stonewings circle overhead, listening for your boots. ' +
+            "If they hear you cross again, they'll kill you."
         )
       },
       { args: 'noun', turns: 1 }

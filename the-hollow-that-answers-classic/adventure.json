@@ -63,7 +63,7 @@
     {
       "id": "roost",
       "name": "Stonewing roost",
-      "description": "Tiny claw holes pit the ceiling. Every few heartbeats a drop hits rock. The boom of each drip drowns out your footsteps, then echoes back louder from the pool tunnel to the south.",
+      "description": "Tiny claw holes pit the ceiling. Every few heartbeats, a drop of water falls from the ceiling and hits the rock. The boom of each drip drowns out your footsteps, then echoes back louder from the pool tunnel to the south.",
       "exits": [
         {
           "id": "west",
@@ -561,7 +561,7 @@
           "effects": [
             { "set": { "stonewingsAlerted": true } }
           ],
-          "text": "A screech splits the air. You scramble back into the roost as hooked claws rake the stone where you stood.\n\nA drop strikes the rock. For a heartbeat, the thunder of its echo drowns out every sound.\n\nThe stonewings are circling now. Another careless step will kill you.",
+          "text": "A screech splits the air. You scramble back into the roost as hooked claws rake the stone where you stood.\n\nA drop of water falls from the ceiling and strikes the rock. For a heartbeat, its echo swallows the scrape of your boots.\n\nThe stonewings circle overhead, listening for your boots. If they hear you cross again, they'll kill you.",
           "result": "blocked"
         }
       ],
