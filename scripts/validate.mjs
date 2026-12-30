@@ -28,19 +28,13 @@ function read(path, limit, budget) {
   if (path.endsWith(".json")) return JSON.parse(text);
 }
 
-// Only the host can resolve this public identifier to a reviewed game.
-// Never import game code or read a path supplied by a catalog entry.
-function validateClassic(path, name, budget) {
-  const entries = directory(path);
-  check(entries.includes("kit.json"), "Include kit.json for Classic Adventure Kit");
-  check(entries.includes("listing.json"), "Include listing.json for Take a Lantern");
+// The website matches the folder base against its own reviewed Classic games.
+function validateClassic(path, entries, budget) {
   for (const file of entries) {
-    check(["kit.json", "listing.json", "cover.webp"].includes(file), "Unexpected file or folder " + file);
+    check(["listing.json", "cover.webp"].includes(file), "Unexpected file or folder " + file);
     const source = join(path, file);
     const value = read(source, file === "cover.webp" ? 4 * 1024 * 1024 : 65_536, budget);
-    if (file === "kit.json") {
-      check(value?.id === name && Object.keys(value).length === 1, "Expected only the matching folder ID in kit.json");
-    } else if (file === "listing.json") {
+    if (file === "listing.json") {
       const {description, difficulty, duration} = value ?? {};
       check(typeof description === "string" && description.trim() && Object.keys(value).length === 3 &&
         ["Easy", "Moderate", "Hard", "Expert"].includes(difficulty) && typeof duration === "string" &&
@@ -55,12 +49,9 @@ function validateClassic(path, name, budget) {
   }
 }
 
-function validateThinking(path, name, seen, budget) {
+function validateThinking(path, entries, name, seen, budget) {
   const permitted = new Set(["listing.json", "cover.webp", "tests", "NOTES.md", "ART-PROMPTS.md",
     "module.md", "images", "voices", "effects", "narration"]);
-  const entries = directory(path);
-  check(entries.includes("tests"), "Include a tests folder");
-  check(entries.includes("listing.json"), "Include listing.json for Take a Lantern");
   check(entries.includes("module.md"), "Missing adventure source");
   let images = [];
   const audio = [];
@@ -94,8 +85,8 @@ function validateThinking(path, name, seen, budget) {
     }
   }
 
-  const tests = directory(join(path, "tests"));
-  check(tests.length > 0 && tests.length <= 64, "Include 1 to 64 test files");
+  const tests = entries.includes("tests") ? directory(join(path, "tests")) : [];
+  check(tests.length <= 64, "Include at most 64 test files");
   for (const file of tests) {
     const allowed = testName.test(file) || file === "rehearsal.md";
     check(allowed && !reserved.test(file), "Unexpected test file " + file);
@@ -112,7 +103,7 @@ function validateThinking(path, name, seen, budget) {
   for (const file of audio) check(files.has(file), "Unused audio " + file);
 }
 
-export async function validate(root) {
+export async function validate(root, { submission = false } = {}) {
   const names = directory(root);
   check(names.includes("catalog.json") && names.filter(n => n.toLowerCase() === "catalog.json").length === 1,
     "Missing or incorrectly capitalized catalog.json");
@@ -125,6 +116,9 @@ export async function validate(root) {
     const list = selection[engine];
     const suffix = "-" + engine;
     const folders = names.filter(name => name.toLowerCase().endsWith(suffix));
+    // Authors can submit a game before a maintainer chooses its menu position.
+    // Still validate every new folder, including its media and story identity.
+    if (submission) list.push(...folders.filter(name => !list.includes(name)));
     check(list.length <= 128 && list.length === new Set(list).size && list.length === folders.length,
       "List each " + engine + " folder exactly once");
     const seen = new Map();
@@ -134,8 +128,11 @@ export async function validate(root) {
         "Invalid or missing " + engine + " folder in catalog.json");
       try {
         const path = join(root, name);
-        if (engine === "classic") validateClassic(path, base, budget);
-        else validateThinking(path, name, seen, budget);
+        const entries = directory(path);
+        check(entries.includes("listing.json"), "Include listing.json for Take a Lantern");
+        check(entries.includes("cover.webp"), "Include cover.webp for Take a Lantern");
+        if (engine === "classic") validateClassic(path, entries, budget);
+        else validateThinking(path, entries, name, seen, budget);
       }
       catch (error) { throw Error(name + " " + error.message); }
     }
@@ -146,8 +143,9 @@ export async function validate(root) {
 
 if (import.meta.main) {
   try {
-    check(process.argv.length <= 3, "Expected at most one catalog directory");
-    const summary = await validate(resolve(process.argv[2] ?? "."));
+    const [root = ".", mode, ...rest] = process.argv.slice(2);
+    check((!mode || mode === "--submission") && !rest.length, "Expected [catalog directory] [--submission]");
+    const summary = await validate(resolve(root), { submission: mode === "--submission" });
     console.log(`Validated the catalog with ${summary.classic} Classic and ${summary.thinking} Thinking entries.`);
     console.log("Run Classic walkthroughs in Classic Adventure Kit and rehearse Thinking scenarios separately with a Game Master.");
   } catch (error) {

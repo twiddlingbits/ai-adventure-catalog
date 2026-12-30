@@ -16,6 +16,21 @@ function infrastructure(directory) {
 }
 
 if (process.argv.length !== 3) throw Error("Pass a separate pull request checkout.");
-if (infrastructure(resolve(import.meta.dirname, "..")) !== infrastructure(resolve(process.argv[2]))) {
+const base = resolve(import.meta.dirname, "..");
+const candidate = resolve(process.argv[2]);
+if (infrastructure(base) !== infrastructure(candidate)) {
   throw Error("Submit only catalog.json and top-level game folders ending in -classic or -thinking.");
+}
+
+// A new game can wait for menu placement. Removing a published entry is a
+// separate maintainer decision and must not slip into a submission.
+function menu(directory) {
+  return JSON.parse(execFileSync("git", ["-C", directory, "show", "HEAD:catalog.json"],
+    { encoding: "utf8", maxBuffer: 65_536 }));
+}
+const before = menu(base);
+const after = menu(candidate);
+for (const engine of ["classic", "thinking"]) {
+  if (!Array.isArray(after[engine]) || before[engine].some(name => !after[engine].includes(name)))
+    throw Error("Keep existing catalog entries when submitting an adventure.");
 }

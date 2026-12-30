@@ -53,7 +53,7 @@ test("an external checkout supplies game data only", async t => {
   writeFileSync(join(root, "package.json"), "invalid");
   const result = await validate(root);
   assert.equal(result.classic, 1);
-  for (const file of ["game.ts", "adventure.json", "run.mjs"]) {
+  for (const file of ["game.ts", "adventure.json", "run.mjs", "kit.json"]) {
     writeFileSync(join(game, file), "throw Error('executed')");
     await assert.rejects(validate(root), /Unexpected file/);
     rmSync(join(game, file));
@@ -85,31 +85,41 @@ test("links, private files and oversized data fail before the toolkit reads a st
   writeFileSync(secret, "dummy");
   await assert.rejects(validate(root), /Unexpected file/);
   rmSync(secret);
-  const kit = join(game, "kit.json");
-  truncateSync(kit, 65_537);
+  const listing = join(game, "listing.json");
+  truncateSync(listing, 65_537);
   await assert.rejects(validate(root), /65536 bytes/);
-  rmSync(kit);
-  symlinkSync(root, kit, "junction");
+  rmSync(listing);
+  symlinkSync(root, listing, "junction");
   await assert.rejects(validate(root), /without links/);
 });
 
-test("Classic accepts only the matching kit ID without paths, scripts or extra fields", async t => {
-  const { root, game, folder } = candidate(t);
-  const kit = join(game, "kit.json");
-  rmSync(kit);
-  await assert.rejects(validate(root), /Include kit.json/);
-  for (const value of [null, {}, {id:"other"}, {id:"../kit"}, {id:folder}, {id:"the-hollow-that-answers", source:"./game.ts"}]) {
-    writeFileSync(kit, JSON.stringify(value));
-    await assert.rejects(validate(root), /matching folder ID/);
-  }
+test("a submission can await menu placement but every file is still checked", async t => {
+  const { root, game, select } = candidate(t);
+  select();
+  await assert.rejects(validate(root), /folder/);
+  assert.deepEqual(await validate(root, { submission:true }), { classic:1, thinking:0 });
+  rmSync(join(game, "cover.webp"));
+  await assert.rejects(validate(root, { submission:true }), /Include cover.webp/);
 });
 
-test("Classic listings and optional covers are validated separately from the game", async t => {
+test("Thinking requires a cover but accepts a submission without test scenarios", async t => {
+  const { root, path, folder } = thinkingCandidate(t, "the-hollow-that-answers");
+  rmSync(join(path,"tests"), {recursive:true});
+  await validate(root);
+  writeFileSync(join(root, "catalog.json"), JSON.stringify({classic:[folder], thinking:[]}));
+  await validate(root, { submission:true });
+  rmSync(join(path, "cover.webp"));
+  await assert.rejects(validate(root, { submission:true }), /Include cover.webp/);
+});
+
+test("Classic listings and covers are both required", async t => {
   const { root, game } = candidate(t);
   const cover = join(game, "cover.webp");
   writeFileSync(cover, "not a picture");
   await assert.rejects(validate(root), /Invalid WebP/);
   rmSync(cover);
+  await assert.rejects(validate(root), /Include cover.webp/);
+  cpSync(join("the-hollow-that-answers-classic", "cover.webp"), cover);
   await validate(root);
   const valid = {description:"Explore.", difficulty:"Easy", duration:"10 minutes"};
   for (const change of [{description:" "}, {difficulty:"Maybe"}, {duration:"a\nb"}, {duration:"x".repeat(41)}, {title:"Title"}]) {
@@ -130,7 +140,7 @@ test("Thinking accepts freeform GM notes, with identity in the module and a sepa
   const source = "the-hollow-that-answers-thinking";
   const game = join(root, source);
   mkdirSync(join(game, "tests"), { recursive: true });
-  for (const file of ["module.md", "listing.json"]) cpSync(join(source, file), join(game, file));
+  for (const file of ["module.md", "listing.json", "cover.webp"]) cpSync(join(source, file), join(game, file));
   writeFileSync(join(root, "catalog.json"), JSON.stringify({ classic: [folder], thinking: [source] }));
   writeFileSync(join(game, "tests", "rehearsal.md"), "  ");
   await assert.rejects(validate(root), /nonempty UTF-8/);

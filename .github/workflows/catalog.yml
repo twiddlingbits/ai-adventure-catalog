@@ -41,7 +41,7 @@ jobs:
             /*-classic/
             /*-thinking/
       - run: node scripts/check-pr.mjs ../candidate
-      - run: npm run validate -- ../candidate
+      - run: npm run validate -- ../candidate --submission
 
   approved:
     if: github.event_name != 'pull_request'

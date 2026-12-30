@@ -1,20 +1,13 @@
-## Adventure submission
+## Game
 
-Name the game, its engine and what changed. For Classic, link the game review in Classic Adventure Kit.
+What’s the game called? For Classic, attach a ZIP of the game source here or link to it.
 
-## Your playtests
+## Playtesting
 
-- What did you try yourself?
-- What did an independent AI player try?
-- What did you fix and retest? Are there any known issues?
+What did you try yourself? What did the AI player try? Mention any problems that remain.
 
-## Before you submit
+## Credits and permissions
 
-- [ ] I followed the [submission checklist](https://github.com/twiddlingbits/take-a-lantern-catalog/blob/main/docs/contributing.md#submit-an-adventure) and ran the catalog checks.
-- [ ] I included only the game folder and catalog entry, with no private data or executable code.
-- [ ] I credited the creators and have permission to share all submitted material.
-- [ ] I flagged any changes that could affect saves or require a newer kit.
+Who created the game and its media? Confirm you have permission to share them.
 
-List credits, permissions and any compatibility notes here. Leave out private playtest logs.
-
-We handle the website review, integration and release.
+[Submission checklist](https://github.com/twiddlingbits/take-a-lantern-catalog/blob/main/docs/contributing.md#submit-an-adventure)
