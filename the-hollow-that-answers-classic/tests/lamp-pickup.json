@@ -1,0 +1,12 @@
+{
+  "name": "Examine the lamp without lighting it, then pick it up and light it on separate lines",
+  "steps": [
+    {"command":"get and light the lamp. go east.","expect":{"status":"unknown","turnsSpent":0,"inventory":[],"location":"hut","state":{"on":false,"oil":20}}},
+    {"command":"examine lamp","expect":{"status":"ok","text":"A small serrated wheel sits beside the wick. Scratched beside the gauge: ONE NOTCH PER TURN WHILE LIT. EVEN A LOOK.","state":{"on":false,"oil":20}}},
+    {"command":"get the lamp","expect":{"status":"ok","turnsSpent":1,"text":"I got the brass lamp."}},
+    {"command":"light it","expect":{"status":"ok","text":"The built-in striker lights the wick. The lamp gives amber light.","inventory":["lamp"],"turnsSpent":1,"state":{"on":true,"oil":19}}},
+    {"command":"get it","expect":{"status":"blocked","textExcludes":"I got","state":{"oil":18}}},
+    {"command":"look","expect":{"turnsSpent":1,"state":{"oil":17}}},
+    {"command":"inventory","expect":{"turnsSpent":0,"state":{"oil":17}}}
+  ]
+}

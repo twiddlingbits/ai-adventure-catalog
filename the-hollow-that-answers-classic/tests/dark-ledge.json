@@ -1,0 +1,18 @@
+{
+  "name": "The Hollow That Answers / dark ledge",
+  "seed": 0,
+  "steps": [
+    {"action":{"verb":"take","noun":"lamp"},"expect":{"status":"ok"}},
+    {"action":{"verb":"light","noun":"lamp"},"expect":{"status":"ok","textContains":"The built-in striker lights the wick. The lamp gives amber light."}},
+    {"action":{"verb":"go","noun":"east"},"expect":{"status":"ok","location":"ledge"}},
+    {"action":{"verb":"extinguish","noun":"lamp"},"expect":{"status":"ok","textContains":"The lamp goes out.","state":{"oil":18,"on":false,"spent":false}}},
+    {"action":{"verb":"examine","noun":"lamp"},"expect":{"status":"ok","textContains":"Your fingers find the striker of the brass lamp."}},
+    {"action":{"verb":"examine","noun":"flask"},"expect":{"status":"ok","textContains":"Your hand brushes the neck of an oil flask."}},
+    {"action":{"verb":"examine","noun":"drip"},"expect":{"status":"ok","textContains":"A drip lands far below and comes back a little louder."}},
+    {"action":{"verb":"take","noun":"flask"},"expect":{"status":"ok"}},
+    {"action":{"verb":"pour","noun":"flask"},"expect":{"status":"ok","textContains":"The last drop runs from the flask into the lamp. The flask is empty.","state":{"oil":20,"on":false,"spent":true}}},
+    {"action":{"verb":"pour","noun":"flask"},"expect":{"status":"blocked","turnsSpent":1,"textContains":"The oil flask is empty.","state":{"oil":20,"on":false,"spent":true}}},
+    {"action":{"verb":"light","noun":"lamp"},"expect":{"status":"ok","textContains":"The built-in striker lights the wick. The lamp gives amber light."}},
+    {"action":{"verb":"examine","noun":"flask"},"expect":{"status":"ok","textContains":"The flask is empty."}}
+  ]
+}

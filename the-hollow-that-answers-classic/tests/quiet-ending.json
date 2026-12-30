@@ -1,0 +1,18 @@
+{
+  "name": "Count the final tick without interrupting the victory text with oil warnings",
+  "steps": [
+    {"actions":[{"verb":"take","noun":"notebook"},{"verb":"take","noun":"lamp"},{"verb":"light","noun":"lamp"},{"verb":"go","noun":"east"},{"verb":"go","noun":"east"}],"expect":{"status":"attention","location":"roost"}},
+    {"actions":[{"verb":"wait"},{"verb":"go","noun":"east"}],"expect":{"status":"ok","location":"vault"}},
+    {"actions":[{"verb":"perform","literal":"short short long"},{"verb":"take","noun":"stone"},{"verb":"pull","noun":"lever"},{"verb":"go","noun":"up"}],"expect":{"status":"ok","state":{"oil":11}}},
+    {"control":"save"},
+    {"actions":[{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"}],"expect":{"status":"ok","state":{"oil":5}}},
+    {"action":{"verb":"sign","noun":"register"},"expect":{"status":"ended","outcome":"victory","score":10,"textExcludes":["oil left","wick is dry"],"state":{"oil":4,"on":true}}},
+    {"control":"restore"},
+    {"actions":[{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"}],"expect":{"status":"ok","state":{"oil":2}}},
+    {"action":{"verb":"sign","noun":"register"},"expect":{"status":"ended","outcome":"victory","score":10,"textExcludes":["oil left","wick is dry"],"state":{"oil":1,"on":true}}},
+    {"control":"restore"},
+    {"actions":[{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"}],"expect":{"status":"ok","state":{"oil":1}}},
+    {"action":{"verb":"sign","noun":"register"},"expect":{"status":"ended","outcome":"victory","score":10,"textExcludes":["oil left","wick is dry"],"state":{"oil":0,"on":false}}},
+    {"control":"restore"}
+  ]
+}

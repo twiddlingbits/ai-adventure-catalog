@@ -1,0 +1,28 @@
+{
+  "name": "The Hollow That Answers / treasures",
+  "seed": 0,
+  "steps": [
+    {"action":{"verb":"take","noun":"lamp"},"expect":{"status":"ok","inventory":["lamp"]}},
+    {"action":{"verb":"light","noun":"lamp"},"expect":{"status":"ok","state":{"on":true,"oil":19,"spent":false,"open":false,"pulled":false,"wrapped":false}}},
+    {"action":{"verb":"take","noun":"notebook"},"expect":{"status":"ok","inventory":["lamp","notebook"],"state":{"on":true,"oil":18,"spent":false,"open":false,"pulled":false,"wrapped":false}}},
+    {"action":{"verb":"backlight","noun":"notebook"},"expect":{"status":"ok","state":{"on":true,"oil":17,"spent":false,"open":false,"pulled":false,"wrapped":false},"textContains":"Backlit notebook pinpricks form two short marks and one long mark, in that order."}},
+    {"action":{"verb":"go","noun":"east"},"expect":{"status":"ok","location":"ledge","state":{"on":true,"oil":16,"spent":false,"open":false,"pulled":false,"wrapped":false}}},
+    {"action":{"verb":"take","noun":"pebbles"},"expect":{"status":"ok","inventory":["lamp","notebook","pebbles"],"state":{"on":true,"oil":15,"spent":false,"open":false,"pulled":false,"wrapped":false}}},
+    {"action":{"verb":"go","noun":"east"},"expect":{"status":"attention","location":"roost","state":{"on":true,"oil":14,"spent":false,"open":false,"pulled":false,"wrapped":false}}},
+    {"action":{"verb":"toss","noun":"pool-mouth"},"expect":{"status":"ok","state":{"on":true,"oil":13,"spent":false,"open":false,"pulled":false,"wrapped":false}}},
+    {"action":{"verb":"go","noun":"south"},"expect":{"status":"attention","location":"pool","objective":"Bring the sunstone home and sign the survey register. For the bonus, have the silver cricket in hand when you sign.","state":{"on":true,"oil":12,"spent":false,"open":false,"pulled":false,"wrapped":false}}},
+    {"action":{"verb":"wrap","noun":"cricket"},"expect":{"status":"ok","state":{"on":true,"oil":11,"spent":false,"open":false,"pulled":false,"wrapped":true}}},
+    {"action":{"verb":"take","noun":"cricket"},"expect":{"status":"ok","inventory":["cricket","lamp","notebook","pebbles"],"state":{"on":true,"oil":10,"spent":false,"open":false,"pulled":false,"wrapped":true}}},
+    {"action":{"verb":"go","noun":"north"},"expect":{"status":"ok","location":"roost","state":{"on":true,"oil":9,"spent":false,"open":false,"pulled":false,"wrapped":true}}},
+    {"action":{"verb":"go","noun":"east"},"expect":{"status":"ok","location":"vault","state":{"on":true,"oil":8,"spent":false,"open":false,"pulled":false,"wrapped":true}}},
+    {"action":{"verb":"perform","literal":"short short long"},"expect":{"status":"ok","state":{"on":true,"oil":7,"spent":false,"open":true,"pulled":false,"wrapped":true}}},
+    {"action":{"verb":"take","noun":"stone"},"expect":{"status":"ok","inventory":["cricket","lamp","notebook","pebbles","stone"],"state":{"on":true,"oil":6,"spent":false,"open":true,"pulled":false,"wrapped":true}}},
+    {"action":{"verb":"pull","noun":"lever"},"expect":{"status":"ok","state":{"on":true,"oil":5,"spent":false,"open":true,"pulled":true,"wrapped":true}}},
+    {"action":{"verb":"go","noun":"up"},"expect":{"status":"ok","location":"hut","state":{"on":true,"oil":4,"spent":false,"open":true,"pulled":true,"wrapped":true}}},
+    {"action":{"verb":"drop","noun":"cricket"},"expect":{"status":"ok","objective":"Bring the sunstone home and sign the survey register. For the bonus, have the silver cricket in hand when you sign.","placements":{"cricket":"hut"}}},
+    {"action":{"verb":"sign","noun":"register"},"expect":{"status":"ended","outcome":"victory","score":10}},
+    {"control":"undo","expect":{"location":"hut","score":null}},
+    {"control":"undo","expect":{"placements":{"cricket":"carried"},"state":{"oil":4}}},
+    {"action":{"verb":"sign","noun":"register"},"expect":{"status":"ended","outcome":"victory","score":15,"state":{"on":true,"oil":3,"spent":false,"open":true,"pulled":true,"wrapped":true},"textContains":"The register is signed. The sunstone sends little suns dancing over the rafters. In your pocket, the silver cricket gives one soft chirp. From deep in the mountain comes an answering chirp."}}
+  ]
+}

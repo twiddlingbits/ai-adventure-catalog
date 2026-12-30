@@ -1,0 +1,30 @@
+{
+  "name": "Read the pinpricks using either word order and a real source of light",
+  "steps": [
+    {"command":"get all","expect":{"status":"blocked","textContains":"one item at a time","turnsSpent":0}},
+    {"command":"x note","expect":{"status":"ok","textContains":"holding the page up"}},
+    {"command":"read register","expect":{"status":"ok","textContains":"Signing the register"}},
+    {"command":"remove cover from notebook","expect":{"status":"blocked","textContains":["looped","Take the notebook"]}},
+    {"command":"take notebook","expect":{"status":"ok"}},
+    {"command":"remove cover from notebook","expect":{"status":"blocked","turnsSpent":1,"textContains":"notebook in your hand","textExcludes":"Take the notebook"}},
+    {"command":"untie the loop on the cover","expect":{"status":"blocked","textContains":"looped"}},
+    {"command":"pull cover","expect":{"status":"blocked","textContains":"looped"}},
+    {"command":"untie loop","expect":{"status":"blocked","textContains":"looped"}},
+    {"command":"read notebook with lamp","expect":{"status":"blocked","textContains":"lamp is out"}},
+    {"actions":[{"verb":"take","noun":"lamp"},{"verb":"light","noun":"lamp"}],"expect":{"status":"ok"}},
+    {"command":"hold notebook to register","expect":{"status":"blocked","textContains":"light source"}},
+    {"command":"put register behind notebook","expect":{"status":"blocked","textContains":"light source"}},
+    {"command":"hold book to lamp","expect":{"status":"ok","turnsSpent":1,"textContains":"two short marks and one long mark"}},
+    {"command":"hold page up to lantern","expect":{"status":"ok","turnsSpent":1,"textContains":"two short marks and one long mark"}},
+    {"command":"hold the notebook up to the lamp","expect":{"status":"ok","turnsSpent":1,"textContains":"two short marks and one long mark"}},
+    {"command":"use lamp on book","expect":{"status":"ok","turnsSpent":1,"textContains":"two short marks and one long mark"}},
+    {"command":"shine the lamp through the notebook","expect":{"status":"ok","turnsSpent":1,"textContains":"two short marks and one long mark"}},
+    {"command":"shine lamp on book","expect":{"status":"ok","turnsSpent":1,"textContains":"two short marks and one long mark"}},
+    {"command":"put lamp behind notebook","expect":{"status":"ok","turnsSpent":1,"textContains":"two short marks and one long mark"}},
+    {"command":"read notebook with lamp","expect":{"status":"ok","turnsSpent":1,"textContains":"two short marks and one long mark"}},
+    {"command":"read the notebook using the lamp","expect":{"status":"ok","turnsSpent":1,"textContains":"two short marks and one long mark"}},
+    {"command":"read the field notebook with the brass lamp.","expect":{"status":"ok","turnsSpent":1,"textContains":"two short marks and one long mark"}},
+    {"command":"use lamp to read notebook","expect":{"status":"ok","turnsSpent":1,"textContains":"two short marks and one long mark"}},
+    {"command":"examine book with lamp","expect":{"status":"ok","turnsSpent":1,"textContains":"two short marks and one long mark"}}
+  ]
+}

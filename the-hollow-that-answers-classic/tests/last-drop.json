@@ -1,0 +1,124 @@
+{
+  "name": "The last oil burns while waiting, before movement",
+  "steps": [
+    {
+      "command": "get lamp",
+      "expect": {
+        "status": "ok"
+      }
+    },
+    {
+      "command": "light lamp",
+      "expect": {
+        "status": "ok"
+      }
+    },
+    {
+      "command": "east",
+      "expect": {
+        "status": "ok"
+      }
+    },
+    {
+      "command": "east",
+      "expect": {
+        "location": "roost",
+        "state": {
+          "oil": 17
+        }
+      }
+    },
+    {
+      "actions": [
+        {
+          "verb": "look"
+        },
+        {
+          "verb": "look"
+        },
+        {
+          "verb": "look"
+        },
+        {
+          "verb": "look"
+        },
+        {
+          "verb": "look"
+        },
+        {
+          "verb": "look"
+        },
+        {
+          "verb": "look"
+        },
+        {
+          "verb": "look"
+        },
+        {
+          "verb": "look"
+        },
+        {
+          "verb": "look"
+        },
+        {
+          "verb": "look"
+        },
+        {
+          "verb": "look"
+        },
+        {
+          "verb": "look"
+        },
+        {
+          "verb": "look"
+        },
+        {
+          "verb": "look"
+        },
+        {
+          "verb": "look"
+        }
+      ],
+      "expect": {
+        "state": {
+          "oil": 1
+        }
+      }
+    },
+    {
+      "actions": [
+        {
+          "verb": "wait"
+        },
+        {
+          "verb": "go",
+          "noun": "south"
+        }
+      ],
+      "expect": {
+        "turnsSpent": 2,
+        "location": "roost",
+        "status": "blocked",
+        "textContains": [
+          "dry",
+          "too dark"
+        ],
+        "state": {
+          "on": false,
+          "oil": 0,
+          "covered": false
+        }
+      }
+    },
+    {
+      "control": "undo",
+      "expect": {
+        "location": "roost",
+        "state": {
+          "on": true,
+          "oil": 1
+        }
+      }
+    }
+  ]
+}

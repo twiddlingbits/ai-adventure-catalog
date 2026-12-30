@@ -1,0 +1,12 @@
+{
+  "name": "The pool hint follows the treasure, even when dropped",
+  "steps": [
+    {"actions":[{"verb":"take","noun":"notebook"},{"verb":"take","noun":"lamp"},{"verb":"light","noun":"lamp"},{"verb":"go","noun":"east"},{"verb":"go","noun":"east"}],"expect":{"status":"attention","textContains":"painted cricket"}},
+    {"actions":[{"verb":"wait"},{"verb":"go","noun":"south"},{"verb":"take","noun":"cricket"},{"verb":"go","noun":"north"}],"expect":{"status":"attention"}},
+    {"action":{"verb":"drop","noun":"cricket"},"expect":{"status":"ok","placements":{"cricket":"roost"}}},
+    {"command":"look","expect":{"status":"ok","textContains":"Silver cricket","textExcludes":"painted cricket"}},
+    {"actions":[{"verb":"go","noun":"west"}],"expect":{"status":"blocked"}},
+    {"actions":[{"verb":"wait"},{"verb":"go","noun":"west"}],"expect":{"status":"ok"}},
+    {"action":{"verb":"go","noun":"east"},"expect":{"status":"attention","textExcludes":"painted cricket"}}
+  ]
+}

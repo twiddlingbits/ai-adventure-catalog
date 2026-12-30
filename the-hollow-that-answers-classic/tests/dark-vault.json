@@ -1,0 +1,17 @@
+{
+  "name": "The Hollow That Answers / dark vault",
+  "seed": 0,
+  "steps": [
+    {"action":{"verb":"take","noun":"lamp"},"expect":{"status":"ok"}},
+    {"action":{"verb":"light","noun":"lamp"},"expect":{"status":"ok","textContains":"The built-in striker lights the wick. The lamp gives amber light."}},
+    {"action":{"verb":"go","noun":"east"},"expect":{"status":"ok","location":"ledge"}},
+    {"action":{"verb":"go","noun":"east"},"expect":{"status":"attention","turnsSpent":1,"location":"roost"}},
+    {"action":{"verb":"extinguish","noun":"lamp"},"expect":{"status":"ok","textContains":"The lamp goes out.","state":{"oil":17,"on":false,"spent":false}}},
+    {"action":{"verb":"examine","noun":"pool-mouth"},"expect":{"status":"ok","textContains":"A cool draft marks the tunnel to the pool."}},
+    {"action":{"verb":"light","noun":"lamp"},"expect":{"status":"ok","textContains":"The built-in striker lights the wick. The lamp gives amber light."}},
+    {"action":{"verb":"wait"},"expect":{"status":"ok","textContains":"The next drop strikes. Its echo masks footsteps for one immediate crossing."}},
+    {"action":{"verb":"go","noun":"east"},"expect":{"status":"ok","location":"vault"}},
+    {"action":{"verb":"extinguish","noun":"lamp"},"expect":{"status":"ok","textContains":"The lamp goes out.","state":{"oil":14,"on":false,"spent":false}}},
+    {"action":{"verb":"examine","noun":"slab"},"expect":{"status":"ok","textContains":"The slab hums under your feet."}}
+  ]
+}

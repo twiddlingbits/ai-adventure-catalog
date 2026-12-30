@@ -1,0 +1,18 @@
+{
+  "name": "A missing direction costs oil without attempting a crossing",
+  "steps": [
+    {"action":{"verb":"take","noun":"lamp"},"expect":{"status":"ok"}},
+    {"action":{"verb":"light","noun":"lamp"},"expect":{"status":"ok"}},
+    {"action":{"verb":"go","noun":"east"},"expect":{"status":"ok"}},
+    {"action":{"verb":"go","noun":"east"},"expect":{"status":"attention","state":{"oil":17}}},
+    {"action":{"verb":"go"},"expect":{"status":"blocked","textContains":"Go where?","state":{"alerted":false,"oil":16}}},
+    {"action":{"verb":"go"},"expect":{"status":"blocked","state":{"alerted":false,"oil":15}}},
+    {"command":"wait stonewings","expect":{"status":"blocked","state":{"covered":false,"oil":15}}},
+    {"action":{"verb":"go","noun":"east"},"expect":{"status":"blocked","state":{"alerted":true,"oil":14}}},
+    {"action":{"verb":"go","noun":"east"},"expect":{"status":"ended","outcome":"defeat","state":{"oil":13}}},
+    {"control":"undo","expect":{"location":"roost","state":{"alerted":true,"oil":14}}},
+    {"action":{"verb":"wait"},"expect":{"status":"ok"}},
+    {"action":{"verb":"go","noun":"east"},"expect":{"status":"ok","location":"vault"}},
+    {"command":"wait stone","expect":{"status":"blocked","turnsSpent":0}}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "The Hollow That Answers / dark pool",
+  "seed": 0,
+  "steps": [
+    {"action":{"verb":"take","noun":"lamp"},"expect":{"status":"ok"}},
+    {"action":{"verb":"light","noun":"lamp"},"expect":{"status":"ok","textContains":"The built-in striker lights the wick. The lamp gives amber light."}},
+    {"action":{"verb":"go","noun":"east"},"expect":{"status":"ok","location":"ledge"}},
+    {"action":{"verb":"go","noun":"east"},"expect":{"status":"attention","turnsSpent":1,"location":"roost"}},
+    {"action":{"verb":"wait"},"expect":{"status":"ok","textContains":"The next drop strikes. Its echo masks footsteps for one immediate crossing."}},
+    {"action":{"verb":"go","noun":"south"},"expect":{"status":"ok","location":"pool"}},
+    {"action":{"verb":"wrap","noun":"cricket"},"expect":{"status":"blocked","turnsSpent":1,"textContains":"You need some soft cloth to muffle that bell."}},
+    {"action":{"verb":"extinguish","noun":"lamp"},"expect":{"status":"ok","textContains":"The lamp goes out.","state":{"oil":14,"on":false,"spent":false}}},
+    {"action":{"verb":"examine","noun":"cricket"},"expect":{"status":"ok","textContains":"Your fingertips find a small metal cricket."}}
+  ]
+}
