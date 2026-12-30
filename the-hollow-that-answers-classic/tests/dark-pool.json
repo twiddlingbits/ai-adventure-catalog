@@ -9,7 +9,7 @@
     {"action":{"verb":"wait"},"expect":{"status":"ok","textContains":"The next drop strikes. Its echo masks footsteps for one immediate crossing."}},
     {"action":{"verb":"go","noun":"south"},"expect":{"status":"ok","location":"pool"}},
     {"action":{"verb":"wrap","noun":"cricket"},"expect":{"status":"blocked","turnsSpent":1,"textContains":"You need some soft cloth to muffle that bell."}},
-    {"action":{"verb":"extinguish","noun":"lamp"},"expect":{"status":"ok","textContains":"The lamp goes out.","state":{"oil":14,"on":false,"spent":false}}},
+    {"action":{"verb":"extinguish","noun":"lamp"},"expect":{"status":"ok","textContains":"The lamp goes out.","state":{"lampOil":14,"lampLit":false,"flaskEmpty":false}}},
     {"action":{"verb":"examine","noun":"cricket"},"expect":{"status":"ok","textContains":"Your fingertips find a small metal cricket."}}
   ]
 }

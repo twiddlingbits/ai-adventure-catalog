@@ -4,9 +4,9 @@
     {"actions":[{"verb":"take","noun":"notebook"},{"verb":"take","noun":"lamp"},{"verb":"light","noun":"lamp"},{"verb":"go","noun":"east"},{"verb":"take","noun":"pebbles"},{"verb":"go","noun":"east"}],"expect":{"status":"attention"}},
     {"actions":[{"verb":"toss","noun":"pebbles"},{"verb":"go","noun":"south"}],"expect":{"status":"attention"}},
     {"action":{"verb":"take","noun":"cricket"},"expect":{"status":"attention"}},
-    {"action":{"verb":"wait"},"expect":{"status":"attention","textContains":"cannot mask the bell","state":{"covered":false}}},
+    {"action":{"verb":"wait"},"expect":{"status":"attention","textContains":"cannot mask the bell","state":{"footstepsMasked":false}}},
     {"action":{"verb":"go","noun":"north"},"expect":{"status":"blocked","textContains":"stop before stepping out","location":"pool","outcome":null}},
-    {"command":"cover bell with notebook","expect":{"status":"ok","state":{"wrapped":true}}},
+    {"command":"cover bell with notebook","expect":{"status":"ok","state":{"cricketMuffled":true}}},
     {"actions":[{"verb":"wait"},{"verb":"go","noun":"north"}],"expect":{"status":"ok","location":"roost"}}
   ]
 }

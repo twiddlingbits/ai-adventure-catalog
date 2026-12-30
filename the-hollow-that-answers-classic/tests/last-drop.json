@@ -24,7 +24,7 @@
       "expect": {
         "location": "roost",
         "state": {
-          "oil": 17
+          "lampOil": 17
         }
       }
     },
@@ -81,7 +81,7 @@
       ],
       "expect": {
         "state": {
-          "oil": 1
+          "lampOil": 1
         }
       }
     },
@@ -104,9 +104,9 @@
           "too dark"
         ],
         "state": {
-          "on": false,
-          "oil": 0,
-          "covered": false
+          "lampLit": false,
+          "lampOil": 0,
+          "footstepsMasked": false
         }
       }
     },
@@ -115,8 +115,8 @@
       "expect": {
         "location": "roost",
         "state": {
-          "on": true,
-          "oil": 1
+          "lampLit": true,
+          "lampOil": 1
         }
       }
     }

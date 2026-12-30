@@ -2,15 +2,15 @@
   "name": "The Hollow That Answers / dry wick",
   "seed": 0,
   "steps": [
-    {"action":{"verb":"light","noun":"lamp"},"expect":{"status":"ok","textContains":"The built-in striker lights the wick. The lamp gives amber light.","state":{"oil":19,"on":true,"spent":false}}},
-    {"actions":[{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"}],"expect":{"turnsSpent":14,"state":{"oil":5}}},
-    {"action":{"verb":"wait"},"expect":{"status":"ok","textContains":"A moment passes.\nFour units of oil left. You can refill the lamp at the hut.","state":{"oil":4,"on":true,"spent":false}}},
-    {"action":{"verb":"wait"},"expect":{"status":"ok","state":{"oil":3,"on":true,"spent":false}}},
-    {"action":{"verb":"wait"},"expect":{"status":"ok","state":{"oil":2,"on":true,"spent":false}}},
-    {"action":{"verb":"wait"},"expect":{"status":"ok","textContains":"A moment passes.\nOne unit of oil left. The flame will go out after one more action.","state":{"oil":1,"on":true,"spent":false}}},
-    {"action":{"verb":"extinguish","noun":"lamp"},"expect":{"status":"ok","textContains":"The lamp goes out.","state":{"oil":1,"on":false,"spent":false}}},
-    {"action":{"verb":"light","noun":"lamp"},"expect":{"status":"ok","textContains":"The wick flares briefly.\nThe wick is dry. Refill the lamp before lighting it.","state":{"oil":0,"on":false,"spent":false}}},
-    {"action":{"verb":"light","noun":"lamp"},"expect":{"status":"blocked","turnsSpent":1,"textContains":"The wick is dry. Refill the lamp before lighting it.","state":{"oil":0,"on":false,"spent":false}}},
-    {"action":{"verb":"refill","noun":"lamp"},"expect":{"status":"ok","textContains":"The brass gauge rises to the top.","state":{"oil":20,"on":false,"spent":false}}}
+    {"action":{"verb":"light","noun":"lamp"},"expect":{"status":"ok","textContains":"The built-in striker lights the wick. The lamp gives amber light.","state":{"lampOil":19,"lampLit":true,"flaskEmpty":false}}},
+    {"actions":[{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"}],"expect":{"turnsSpent":14,"state":{"lampOil":5}}},
+    {"action":{"verb":"wait"},"expect":{"status":"ok","textContains":"A moment passes.\nFour units of oil left. You can refill the lamp at the hut.","state":{"lampOil":4,"lampLit":true,"flaskEmpty":false}}},
+    {"action":{"verb":"wait"},"expect":{"status":"ok","state":{"lampOil":3,"lampLit":true,"flaskEmpty":false}}},
+    {"action":{"verb":"wait"},"expect":{"status":"ok","state":{"lampOil":2,"lampLit":true,"flaskEmpty":false}}},
+    {"action":{"verb":"wait"},"expect":{"status":"ok","textContains":"A moment passes.\nOne unit of oil left. The flame will go out after one more action.","state":{"lampOil":1,"lampLit":true,"flaskEmpty":false}}},
+    {"action":{"verb":"extinguish","noun":"lamp"},"expect":{"status":"ok","textContains":"The lamp goes out.","state":{"lampOil":1,"lampLit":false,"flaskEmpty":false}}},
+    {"action":{"verb":"light","noun":"lamp"},"expect":{"status":"ok","textContains":"The wick flares briefly.\nThe wick is dry. Refill the lamp before lighting it.","state":{"lampOil":0,"lampLit":false,"flaskEmpty":false}}},
+    {"action":{"verb":"light","noun":"lamp"},"expect":{"status":"blocked","turnsSpent":1,"textContains":"The wick is dry. Refill the lamp before lighting it.","state":{"lampOil":0,"lampLit":false,"flaskEmpty":false}}},
+    {"action":{"verb":"refill","noun":"lamp"},"expect":{"status":"ok","textContains":"The brass gauge rises to the top.","state":{"lampOil":20,"lampLit":false,"flaskEmpty":false}}}
   ]
 }

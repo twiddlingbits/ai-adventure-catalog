@@ -20,7 +20,7 @@
     {"actions":[{"verb":"whistle","noun":"pool-mouth"},{"verb":"listen"}],"expect":{"status":"ok","textContains":"rustling has moved south"}},
     {"action":{"verb":"go","noun":"east"},"expect":{"status":"ok","location":"vault"}},
     {"command":"hold page to sunstone","expect":{"status":"blocked","textContains":"still dark"}},
-    {"command":"knock on the slab short short long","expect":{"status":"ok","state":{"open":true}}},
+    {"command":"knock on the slab short short long","expect":{"status":"ok","state":{"sunstoneReleased":true}}},
     {"command":"get stone","expect":{"status":"ok","inventory":["stone","flask","lamp","notebook"]}},
     {"action":{"verb":"pull","noun":"lever"},"expect":{"status":"ok"}},
     {"command":"look up the shaft","expect":{"status":"ok","textContains":"ladder"}},

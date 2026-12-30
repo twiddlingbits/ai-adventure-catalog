@@ -1,12 +1,12 @@
 {
   "name": "Only offer the flask when usable, and keep the last unit for a refill",
   "steps": [
-    {"actions":[{"verb":"take","noun":"notebook"},{"verb":"take","noun":"lamp"},{"verb":"light","noun":"lamp"},{"verb":"go","noun":"east"},{"verb":"take","noun":"flask"}],"expect":{"status":"ok","state":{"oil":17}}},
-    {"actions":[{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"}],"expect":{"status":"ok","state":{"oil":4},"textContains":"refill the lamp from your flask"}},
-    {"actions":[{"verb":"wait"},{"verb":"wait"},{"verb":"wait"}],"expect":{"status":"ok","state":{"oil":1}}},
-    {"command":"refill lamp with flask","expect":{"status":"ok","state":{"oil":6,"spent":true,"on":true}}},
+    {"actions":[{"verb":"take","noun":"notebook"},{"verb":"take","noun":"lamp"},{"verb":"light","noun":"lamp"},{"verb":"go","noun":"east"},{"verb":"take","noun":"flask"}],"expect":{"status":"ok","state":{"lampOil":17}}},
+    {"actions":[{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"}],"expect":{"status":"ok","state":{"lampOil":4},"textContains":"refill the lamp from your flask"}},
+    {"actions":[{"verb":"wait"},{"verb":"wait"},{"verb":"wait"}],"expect":{"status":"ok","state":{"lampOil":1}}},
+    {"command":"refill lamp with flask","expect":{"status":"ok","state":{"lampOil":6,"flaskEmpty":true,"lampLit":true}}},
     {"action":{"verb":"go","noun":"west"},"expect":{"status":"ok"}},
     {"action":{"verb":"refill","noun":"reservoir","target":"flask"},"expect":{"status":"blocked","textContains":"Name the lamp"}},
-    {"action":{"verb":"refill","noun":"lamp","target":"reservoir"},"expect":{"status":"ok","state":{"oil":19}}}
+    {"action":{"verb":"refill","noun":"lamp","target":"reservoir"},"expect":{"status":"ok","state":{"lampOil":19}}}
   ]
 }
