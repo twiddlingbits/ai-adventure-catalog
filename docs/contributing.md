@@ -19,7 +19,7 @@ For Classic, develop the game and its walkthroughs in [Classic Adventure Kit](ht
 
 For Thinking, follow all five steps.
 
-1. Use a disposable working copy with the matching toolkit installed. From its root run `npm exec --offline -- ai-adventure-kit create river-crossing --thinking`. Keep this draft outside `classic/` and `thinking/`. Enter `river-crossing`, read its `AGENTS.md` and use `npm exec --offline -- ai-adventure-kit guide --thinking` to locate the authoring guide.
+1. Use a disposable working copy with the matching toolkit installed. From its root run `npm exec --offline -- aak create river-crossing --thinking`. Keep this draft outside `classic/` and `thinking/`. Enter `river-crossing`, read its `AGENTS.md` and use `npm exec --offline -- aak guide --thinking` to locate the authoring guide.
 2. Play through the draft. Include synthetic moves and expected results in its `tests/` folder. Add a regression case when fixing a bug. Avoid real conversations, personal details and paid service receipts.
 3. In a clean branch, copy the source files and tests into one folder under [thinking/](../thinking/). Add its folder name once to the corresponding list in [catalog.json](../catalog.json). Keep existing story IDs stable. Explain the effect of rule or module changes on existing saves.
 4. Run `npm test`. Commit only the catalog list and the game data. Keep `.env`, `.ai-adventure/`, `AGENTS.md`, nested Git files, generated builds, scripts and dependency changes out of submissions. Use a separate working copy for local previews so private files stay out of the clean validation tree.
