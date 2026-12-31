@@ -32,7 +32,14 @@ Before merging, check the final revision with `npm run validate -- ../candidate`
 
 ### Rehearse the game
 
-Use a trusted checkout for play. After `npm ci --ignore-scripts`, [replay the Classic walkthroughs](../README.md#play-from-source). When checking an engine change, run `npm run test:catalog` in [Classic Adventure Kit](https://github.com/twiddlingbits/classic-adventure-kit) with this reviewed checkout beside it. The kit tests these same files.
+After reviewing the game and its imports, run these commands from the root of a trusted catalog clone with Node.js 24 or newer. They install the dependencies and replay the walkthroughs for both Classic editions of *The Hollow That Answers*.
+
+```sh
+npm ci --ignore-scripts
+npx cak test the-hollow-that-answers-classic --both
+```
+
+When checking an engine change, run `npm run test:catalog` in [Classic Adventure Kit](https://github.com/twiddlingbits/classic-adventure-kit) with this reviewed checkout beside it. The kit tests these same files.
 
 For Thinking games, use a separate working copy and the [local play guide](https://github.com/twiddlingbits/ai-adventure-kit/blob/main/authoring/PLAY.md). Use the [Game Master instructions](https://github.com/twiddlingbits/ai-adventure-kit/blob/main/toolkit/AUTHOR.md#instructions-for-the-coding-assistant-acting-as-gm) for catalog games without a generated `AGENTS.md`. Prefix toolkit commands with `npm exec --offline --` to use the installed version. Keep credentials and saves out of the validation checkout.
 

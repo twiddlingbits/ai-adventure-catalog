@@ -13,16 +13,8 @@ Upload one complete folder ending in [`-thinking`](telling-the-bees-thinking/) o
 
 **[See the submission checklist](docs/contributing.md)**
 
-## Play from source
+## Licenses
 
-From a trusted clone of this repository, use Node.js 24 or newer. For example, play the TypeScript edition of *The Hollow That Answers* and run the same walkthroughs against both Classic editions.
+The [catalog license](LICENSE) covers the catalog tools and their tests and documentation. Authors keep the rights to their games. See the [submission permissions](docs/contributing.md#permissions).
 
-```sh
-npm ci --ignore-scripts
-npx cak play the-hollow-that-answers-classic/game.ts --ansi
-npx cak test the-hollow-that-answers-classic --both
-```
-
-To play the [JSON edition](the-hollow-that-answers-classic/adventure.json), use `adventure.json` in place of `game.ts`. The [Thinking edition](the-hollow-that-answers-thinking/) uses an [AI Game Master](https://github.com/twiddlingbits/ai-adventure-kit/blob/main/authoring/PLAY.md).
-
-The [Classic Hollow license](the-hollow-that-answers-classic/LICENSE) covers the [ported game source and walkthroughs](https://github.com/twiddlingbits/classic-adventure-kit/blob/main/docs/ports.md). See the [catalog license](LICENSE) for the tools and the terms for contributed work.
+The Classic edition of *The Hollow That Answers* has a [separate license](the-hollow-that-answers-classic/LICENSE) for its [source code and walkthroughs](https://github.com/twiddlingbits/classic-adventure-kit/blob/main/docs/ports.md).
