@@ -504,7 +504,7 @@ export default defineGame({
         // g.place moves an object to a different location.
         g.place('stonewings', 'roost')
         return g.ok(
-          'The slab answers in tune. The iron claws fold away and the sunstone shines free. ' +
+          'The slab answers in tune. The iron claws fold away. The sunstone lights up the vault. ' +
             'You hear the stonewings settling in the roost.'
         )
       },

@@ -12,6 +12,10 @@
     {"action":{"verb":"wait"},"expect":{"status":"ok","textContains":"The next drop strikes. Its echo masks footsteps for one immediate crossing."}},
     {"action":{"verb":"go","noun":"east"},"expect":{"status":"ok","location":"vault"}},
     {"action":{"verb":"extinguish","noun":"lamp"},"expect":{"status":"ok","textContains":"The lamp goes out.","state":{"lampOil":14,"lampLit":false,"flaskEmpty":false}}},
-    {"action":{"verb":"examine","noun":"slab"},"expect":{"status":"ok","textContains":"The slab hums under your feet."}}
+    {"action":{"verb":"examine","noun":"slab"},"expect":{"status":"ok","textContains":"The slab hums under your feet."}},
+    {"command":"say dot dot dash","expect":{"status":"ok","textContains":"The sunstone lights up the vault.","state":{"sunstoneReleased":true,"lampLit":false}}},
+    {"command":"look","expect":{"textContains":"ANSWER THE HOLLOW","textExcludes":"It's dark.","state":{"lampLit":false}}},
+    {"command":"get sunstone","expect":{"status":"ok","inventory":["lamp","stone"]}},
+    {"command":"look","expect":{"textContains":"ANSWER THE HOLLOW","state":{"lampLit":false}}}
   ]
 }
