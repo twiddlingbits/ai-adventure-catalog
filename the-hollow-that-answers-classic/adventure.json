@@ -227,6 +227,14 @@
       "description": "Pinpricks run along the ragged edge of the page. Without light behind the paper they are hard to make out. The loose cloth cover is held by a single loop. A sketch shows the surveyor holding the page up to a lamp."
     },
     {
+      "id": "cloth",
+      "name": "Cloth cover",
+      "at": "nowhere",
+      "portable": true,
+      "aliases": ["cloth", "cover", "notebook cover", "loop", "cloth loop"],
+      "description": "Soft, thick cloth with a loop at one corner."
+    },
+    {
       "id": "drip",
       "name": "Drip",
       "at": "ledge",
@@ -582,6 +590,12 @@
     },
 
     "wait": {
+      "aliases": [
+        "wait drop", "wait water", "wait drip",
+        "wait for drop", "wait for a drop", "wait for the drop",
+        "wait for drip", "wait for a drip", "wait for the drip",
+        "wait for a water drop", "wait for the water drop"
+      ],
       "meaning": "Let one turn pass. If the player asks to time an action with a drip or use water or its echo to cover noise, WAIT immediately before that action, even if the timing is mentioned last. If the echo is already sounding, act directly. Wanting to be quiet alone does not imply waiting.",
       "args": "none",
       "rules": [
@@ -851,7 +865,6 @@
     "call": {
       "aliases": [
         "shout",
-        "yell",
         "call out",
         "call out from the ledge",
         "call out from ledge",
@@ -877,6 +890,9 @@
 
     "perform": {
       "aliases": [
+        "say",
+        "speak",
+        "yell",
         "tap",
         "tap slab",
         "tap the slab",
@@ -892,11 +908,14 @@
         "knock slab",
         "knock the slab"
       ],
-      "meaning": "Perform a sequence of notes or taps.",
+      "meaning": "Say or perform the beats the player supplied, in order.",
       "literal": true,
       "blockers": [
         {
-          "if": { "not": { "here": "slab" } },
+          "if": { "not": { "any": [
+            { "here": "slab" },
+            { "here": "drip", "literal": false, "target": false }
+          ] } },
           "text": "There is no slab here."
         },
         {
@@ -904,15 +923,19 @@
           "text": "Only the slab hums in reply."
         },
         {
-          "if": { "state": { "sunstoneReleased": true } },
+          "if": { "here": "slab", "state": { "sunstoneReleased": true } },
           "text": "The claws are already open."
         },
         {
-          "if": { "literal": false },
+          "if": { "here": "slab", "any": [
+            { "literal": false },
+            { "words": ["pattern", "the pattern", "marks", "the marks", "patern"] }
+          ] },
           "text": "How does your rhythm go? Type TAP followed by the beats in order."
         },
         {
           "if": {
+            "here": "slab",
             "not": {
               "words": [
                 "short short long",
@@ -920,6 +943,10 @@
                 "twice briefly and once slowly",
                 "two short notes and one long note",
                 "..-",
+                ". . -",
+                "dot dot long",
+                "dot dot dash",
+                "two short marks and one long mark",
                 "twice short and once long",
                 "two short and one long",
                 "two short one long",
@@ -932,6 +959,10 @@
       ],
       "rules": [
         {
+          "if": { "here": "drip" },
+          "text": "The echo returns as two short notes and one long note, in that order. The sound dies at the bend in the low passage."
+        },
+        {
           "effects": [
             { "set": { "sunstoneReleased": true } },
             { "moveObject": "stonewings", "to": "roost" }
@@ -943,7 +974,14 @@
     },
 
     "remove": {
-      "aliases": ["untie", "unwrap"],
+      "meaning": "Unfasten the cloth cover and take it.",
+      "aliases": [
+        "untie", "unwrap", "unloop", "detach",
+        "get cover of", "get the cover of", "get cover from", "get the cover from",
+        "get cloth from", "get the cloth from", "get cloth cover from", "get the cloth cover from",
+        "take cover of", "take the cover of", "take cover from", "take the cover from",
+        "take cloth from", "take the cloth from", "take cloth cover from", "take the cloth cover from"
+      ],
       "turns": 1,
       "blockers": [
         {
@@ -955,15 +993,19 @@
           "text": "The pinpricks still run along the page. The cloth cover is now wrapped around the cricket."
         },
         {
-          "if": { "noun": "notebook", "carrying": "notebook" },
-          "text": "The cover is looped onto the notebook in your hand. You can wrap something in it without taking it off first."
+          "if": { "noun": "notebook", "target": true, "not": { "target": "notebook" } },
+          "text": "There is nothing to untie there."
         },
         {
-          "if": { "noun": "notebook" },
-          "text": "The cover is looped onto the notebook. You can wrap something in it without taking it off first. Take the notebook to bring the cover with you."
+          "if": { "noun": ["notebook", "cloth"], "not": { "placed": { "cloth": "nowhere" } } },
+          "text": "The cloth cover is already loose."
         }
       ],
       "rules": [
+        {
+          "if": { "noun": "notebook" },
+          "text": "You slip the loop free and take the cloth cover."
+        },
         {
           "result": "blocked",
           "text": "There is nothing to untie there."
@@ -983,23 +1025,27 @@
           "text": "The pinpricks still run along the page. The cloth cover is now wrapped around the cricket."
         },
         {
-          "if": { "noun": "notebook", "carrying": "notebook" },
-          "text": "The cover is looped onto the notebook in your hand. You can wrap something in it without taking it off first."
+          "if": { "noun": "notebook", "target": true, "not": { "target": "notebook" } },
+          "text": "There is nothing to untie there."
         },
         {
-          "if": { "noun": "notebook" },
-          "text": "The cover is looped onto the notebook. You can wrap something in it without taking it off first. Take the notebook to bring the cover with you."
+          "if": { "noun": ["notebook", "cloth"], "not": { "placed": { "cloth": "nowhere" } } },
+          "text": "The cloth cover is already loose."
         },
         {
-          "if": { "not": { "noun": "lever" } },
+          "if": { "not": { "noun": ["lever", "notebook"] } },
           "text": "Pull what?"
         },
         {
-          "if": { "state": { "shaftOpen": true } },
+          "if": { "noun": "lever", "state": { "shaftOpen": true } },
           "text": "The shaft is already open."
         }
       ],
       "rules": [
+        {
+          "if": { "noun": "notebook" },
+          "text": "You slip the loop free and take the cloth cover."
+        },
         {
           "effects": [
             { "set": { "shaftOpen": true } },
@@ -1082,6 +1128,29 @@
       "turns": 1
     },
 
+    "ring": {
+      "meaning": "Sound a bell.",
+      "args": "noun",
+      "blockers": [
+        {
+          "if": { "not": { "noun": "cricket" } },
+          "text": "That has no bell."
+        }
+      ],
+      "rules": [
+        {
+          "if": { "state": { "cricketMuffled": true } },
+          "text": "The cloth muffles the bell. All you hear is a soft tick."
+        },
+        {
+          "if": { "here": "stonewings" },
+          "text": "You give the cricket a gentle shake."
+        },
+        { "text": "The cricket's tiny bell gives a bright chirp." }
+      ],
+      "turns": 1
+    },
+
     "wrap": {
       "aliases": ["muffle", "cover"],
       "meaning": "Cover an object to dampen its sound.",
@@ -1091,7 +1160,7 @@
           "text": "Wrap what?"
         },
         {
-          "if": { "target": true, "not": { "target": "notebook" } },
+          "if": { "target": true, "not": { "target": ["notebook", "cloth"] } },
           "text": "That will not muffle the bell."
         },
         {
@@ -1099,7 +1168,18 @@
           "text": "The bell is already muffled."
         },
         {
-          "if": { "not": { "carrying": "notebook" } },
+          "if": { "target": "notebook", "not": { "placed": { "cloth": "nowhere" } } },
+          "text": "The notebook has no cover on it."
+        },
+        {
+          "if": {
+            "not": {
+              "any": [
+                { "carrying": "cloth" },
+                { "carrying": "notebook", "placed": { "cloth": "nowhere" } }
+              ]
+            }
+          },
           "text": "You need some soft cloth to muffle that bell."
         }
       ],
@@ -1107,6 +1187,7 @@
         {
           "effects": [
             { "set": { "cricketMuffled": true } },
+            { "moveObject": "cloth", "to": "nowhere" },
             {
               "object": "notebook",
               "description": "The pinpricks still run along the page. The cloth cover is now wrapped around the cricket.",
@@ -1154,7 +1235,7 @@
             { "set": { "registerSigned": true } },
             { "score": 15 }
           ],
-          "text": "The register is signed. The sunstone sends little suns dancing over the rafters. In your pocket, the silver cricket gives one soft chirp. From deep in the mountain comes an answering chirp.",
+          "text": "The register is signed. The sunstone sends little suns dancing over the rafters. In your pocket, the silver cricket gives one soft chirp. From deep in the mountain comes an answering chirp.\n\nScore: 15 out of 15. You earned 5 bonus points for bringing back the silver cricket.",
           "result": "victory"
         },
         {
@@ -1162,7 +1243,7 @@
             { "set": { "registerSigned": true } },
             { "score": 10 }
           ],
-          "text": "The register is signed. The sunstone is back in the surveyor's hut. In daylight it casts a dozen little suns on the wall.",
+          "text": "The register is signed. The sunstone is back in the surveyor's hut. In daylight it casts a dozen little suns on the wall.\n\nScore: 10 out of 15. Next time, bring back the silver cricket to earn 5 bonus points.",
           "result": "victory"
         }
       ],
@@ -1292,10 +1373,20 @@
 
     "after": [
       {
+        "if": { "verb": ["remove", "pull"], "noun": "notebook" },
+        "effects": [
+          { "moveObject": "cloth", "to": "carried" },
+          {
+            "object": "notebook",
+            "description": "The cover is off. Pinpricks run along the ragged edge of the page. A sketch shows the surveyor holding the page up to a lamp.",
+            "aliases": ["notebook", "book", "pinpricks", "page", "paper", "notes", "note"]
+          }
+        ]
+      },
+      {
         "if": {
-          "verb": "take",
+          "any": [{ "verb": "ring" }, { "verb": "take", "carrying": "cricket" }],
           "noun": "cricket",
-          "carrying": "cricket",
           "state": { "cricketMuffled": false },
           "here": "stonewings"
         },
@@ -1306,9 +1397,8 @@
       },
       {
         "if": {
-          "verb": "take",
+          "any": [{ "verb": "ring" }, { "verb": "take", "carrying": "cricket" }],
           "noun": "cricket",
-          "carrying": "cricket",
           "state": { "cricketMuffled": false },
           "here": "stonewings"
         },

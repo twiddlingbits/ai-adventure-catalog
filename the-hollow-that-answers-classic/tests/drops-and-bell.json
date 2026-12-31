@@ -1,0 +1,28 @@
+{
+  "name": "Wait for a drop in the roost and try the cricket's bell at the pool",
+  "steps": [
+    {"actions":[{"verb":"take","noun":"notebook"},{"verb":"take","noun":"lamp"},{"verb":"light","noun":"lamp"},{"verb":"go","noun":"east"},{"verb":"take","noun":"pebbles"},{"verb":"go","noun":"east"}],"expect":{"status":"attention","location":"roost"}},
+    {"control":"save"},
+    {"command":"wait drop","expect":{"status":"ok","turnsSpent":1,"state":{"footstepsMasked":true},"textContains":"The next drop strikes."}},
+    {"command":"wait water","expect":{"status":"ok","turnsSpent":1,"state":{"footstepsMasked":true},"textContains":"The next drop strikes."}},
+    {"command":"wait drip","expect":{"status":"ok","turnsSpent":1,"state":{"footstepsMasked":true},"textContains":"The next drop strikes."}},
+    {"command":"wait for the drip","expect":{"status":"ok","turnsSpent":1,"state":{"footstepsMasked":true}}},
+    {"command":"wait for a water drop","expect":{"status":"ok","turnsSpent":1,"state":{"footstepsMasked":true}}},
+    {"command":"s","expect":{"status":"ok","location":"pool","state":{"footstepsMasked":false}}},
+    {"command":"examine silver cricket","expect":{"textContains":"a tiny bell"}},
+    {"command":"ring bell","expect":{"status":"ok","turnsSpent":1,"textContains":"bright chirp","placements":{"cricket":"pool"}}},
+    {"command":"ring lamp","expect":{"status":"blocked","turnsSpent":1,"text":"That has no bell."}},
+    {"command":"take cricket","expect":{"status":"ok"}},
+    {"command":"ring the bell","expect":{"status":"ok","textContains":"bright chirp"}},
+    {"command":"cover bell with notebook","expect":{"status":"ok"}},
+    {"command":"get cloth from notebook","expect":{"status":"blocked","textContains":"now wrapped around the cricket","state":{"cricketMuffled":true}}},
+    {"command":"pull notebook with lamp","expect":{"status":"blocked","textContains":"now wrapped around the cricket","placements":{"cloth":"nowhere"}}},
+    {"command":"ring cricket","expect":{"status":"ok","turnsSpent":1,"textContains":"soft tick","state":{"cricketMuffled":true}}},
+    {"control":"restore"},
+    {"actions":[{"verb":"toss","noun":"pebbles"},{"verb":"go","noun":"south"}],"expect":{"status":"attention","location":"pool"}},
+    {"command":"ring bell","expect":{"status":"attention","turnsSpent":1,"state":{"stonewingsAlerted":true},"placements":{"cricket":"pool"},"textContains":["The wings overhead follow the sound.","Another exposed crossing will kill you."]}},
+    {"control":"undo"},
+    {"command":"muffle cricket with notebook","expect":{"status":"ok"}},
+    {"command":"ring bell","expect":{"status":"ok","state":{"stonewingsAlerted":false},"textContains":"soft tick"}}
+  ]
+}

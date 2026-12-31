@@ -157,6 +157,15 @@ export default {
       description: "Pinpricks run along the ragged edge of the page. Without light behind the paper they are hard to make out. The loose cloth cover is held by a single loop. A sketch shows the surveyor holding the page up to a lamp."
     },
     {
+      // The cover is a separate object only while it is loose.
+      id: "cloth",
+      name: "Cloth cover",
+      at: "nowhere",
+      portable: true,
+      aliases: ["cloth", "cover", "notebook cover", "loop", "cloth loop"],
+      description: "Soft, thick cloth with a loop at one corner."
+    },
+    {
       id: "drip",
       name: "Drip",
       at: "ledge",

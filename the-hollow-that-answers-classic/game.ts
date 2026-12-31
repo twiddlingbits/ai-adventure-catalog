@@ -279,7 +279,8 @@ export default defineGame({
     )
 
     g.on('after', action => {
-      if (action.verb === 'take' && action.noun === 'cricket' && noisy() && g.here('stonewings')) {
+      const soundedBell = action.verb === 'ring' || (action.verb === 'take' && g.held('cricket'))
+      if (soundedBell && action.noun === 'cricket' && !g.state.cricketMuffled && g.here('stonewings')) {
         g.state.stonewingsAlerted = true
         g.say(noise)
         return g.attention(warning)
@@ -287,7 +288,8 @@ export default defineGame({
     })
 
     g.action(
-      'wait|z',
+      'wait|z|wait drop|wait water|wait drip|wait for drop|wait for a drop|wait for the drop|' +
+        'wait for drip|wait for a drip|wait for the drip|wait for a water drop|wait for the water drop',
       () => {
         if (!g.here('stonewings')) return g.ok('A moment passes.')
         if (noisy()) {
@@ -451,15 +453,16 @@ export default defineGame({
       { meaning: 'Listen to your surroundings.', turns: 1 }
     )
 
+    const echo =
+      'The echo returns as two short notes and one long note, in that order. ' +
+      'The sound dies at the bend in the low passage.'
+
     g.action(
-      'call|shout|yell|call out|call out from the ledge|call out from ledge|shout hello|' +
+      'call|shout|call out|call out from the ledge|call out from ledge|shout hello|' +
         'call hello|call out hello|yell hello',
       () => {
         if (!g.here('drip')) return g.fail('There is no echo here.')
-        return g.ok(
-          'The echo returns as two short notes and one long note, in that order. ' +
-            'The sound dies at the bend in the low passage.'
-        )
+        return g.ok(echo)
       },
       { meaning: 'Call out and listen for a reply.', turns: 1 }
     )
@@ -471,6 +474,10 @@ export default defineGame({
       'twice briefly and once slowly',
       'two short notes and one long note',
       '..-',
+      '. . -',
+      'dot dot long',
+      'dot dot dash',
+      'two short marks and one long mark',
       'twice short and once long',
       'two short and one long',
       'two short one long',
@@ -478,16 +485,18 @@ export default defineGame({
     ]
 
     g.action(
-      'perform|tap|tap slab|tap the slab|tap stone slab|tap the stone slab|sing|play|' +
+      'perform|say|speak|yell|tap|tap slab|tap the slab|tap stone slab|tap the stone slab|sing|play|' +
         'answer|hum|knock|knock on slab|knock on the slab|knock slab|knock the slab',
       action => {
+        if (g.here('drip') && !action.literal && !action.target) return g.ok(echo)
         if (!g.here('slab')) return g.fail('There is no slab here.')
         if (action.target && action.target !== 'slab') return g.fail('Only the slab hums in reply.')
         if (g.state.sunstoneReleased) return g.fail('The claws are already open.')
-        if (!action.literal) {
+        const beats = action.literal?.toLowerCase().trim().replace(/\s+/g, ' ')
+        if (!beats || ['pattern', 'the pattern', 'marks', 'the marks', 'patern'].includes(beats)) {
           return g.fail('How does your rhythm go? Type TAP followed by the beats in order.')
         }
-        if (!rhythms.includes(action.literal.toLowerCase().trim().replace(/\s+/g, ' '))) {
+        if (!rhythms.includes(beats)) {
           return g.fail('The slab gives a hollow thud. A faint reply drifts in from the ledge.')
         }
 
@@ -499,7 +508,7 @@ export default defineGame({
             'You hear the stonewings settling in the roost.'
         )
       },
-      { meaning: 'Perform a sequence of notes or taps.', literal: true, turns: 1 }
+      { meaning: 'Say or perform the beats the player supplied, in order.', literal: true, turns: 1 }
     )
 
     g.on('after', action => {
@@ -520,36 +529,47 @@ export default defineGame({
       }
     })
 
-    function loosen(noun?: string) {
+    const pageAliases = ['notebook', 'book', 'pinpricks', 'page', 'paper', 'notes', 'note']
+
+    function removeCover(noun?: string, target?: string) {
       if (noun === 'cricket' && g.state.cricketMuffled) {
         return g.fail('The cover stays wrapped around the cricket to keep the bell silent.')
       }
+      if (noun === 'cloth') return g.fail('The cloth cover is already loose.')
       if (noun !== 'notebook') return g.fail('There is nothing to untie there.')
       if (g.state.cricketMuffled) {
         return g.fail(
           'The pinpricks still run along the page. The cloth cover is now wrapped around the cricket.'
         )
       }
-      if (g.held('notebook')) {
-        return g.fail(
-          'The cover is looped onto the notebook in your hand. ' +
-            'You can wrap something in it without taking it off first.'
-        )
-      }
-      return g.fail(
-        'The cover is looped onto the notebook. ' +
-          'You can wrap something in it without taking it off first. ' +
-          'Take the notebook to bring the cover with you.'
-      )
+      if (target && target !== 'notebook') return g.fail('There is nothing to untie there.')
+      if (g.objects.cloth.at !== 'nowhere') return g.fail('The cloth cover is already loose.')
+
+      // Once loose, the cloth travels independently of the notebook.
+      g.place('cloth', 'carried')
+      g.objects.notebook.aliases = pageAliases
+      g.objects.notebook.description =
+        'The cover is off. Pinpricks run along the ragged edge of the page. ' +
+        'A sketch shows the surveyor holding the page up to a lamp.'
+      return g.ok('You slip the loop free and take the cloth cover.')
     }
 
-    g.action('remove|untie|unwrap', action => loosen(action.noun), { turns: 1 })
+    // In "get cloth from notebook", the notebook is the object being unwrapped.
+    g.action(
+      'remove|untie|unwrap|unloop|detach|' +
+        'get cover of|get the cover of|get cover from|get the cover from|' +
+        'get cloth from|get the cloth from|get cloth cover from|get the cloth cover from|' +
+        'take cover of|take the cover of|take cover from|take the cover from|' +
+        'take cloth from|take the cloth from|take cloth cover from|take the cloth cover from',
+      action => removeCover(action.noun, action.target),
+      { meaning: 'Unfasten the cloth cover and take it.', turns: 1 }
+    )
 
     g.action(
       'pull',
       action => {
-        if (action.noun === 'notebook' || (action.noun === 'cricket' && g.state.cricketMuffled)) {
-          return loosen(action.noun)
+        if (action.noun === 'notebook' || action.noun === 'cloth' || (action.noun === 'cricket' && g.state.cricketMuffled)) {
+          return removeCover(action.noun, action.target)
         }
         if (action.noun !== 'lever') return g.fail('Pull what?')
         if (g.state.shaftOpen) return g.fail('The shaft is already open.')
@@ -609,18 +629,36 @@ export default defineGame({
     )
 
     g.action(
+      'ring',
+      action => {
+        if (action.noun !== 'cricket') return g.fail('That has no bell.')
+        if (g.state.cricketMuffled) return g.ok('The cloth muffles the bell. All you hear is a soft tick.')
+        // Near the stonewings, the same noise and warning apply as when picking it up.
+        return g.here('stonewings')
+          ? g.ok('You give the cricket a gentle shake.')
+          : g.ok("The cricket's tiny bell gives a bright chirp.")
+      },
+      { meaning: 'Sound a bell.', args: 'noun', turns: 1 }
+    )
+
+    g.action(
       'wrap|muffle|cover',
       action => {
         if (action.noun !== 'cricket') return g.fail('Wrap what?')
-        if (action.target && action.target !== 'notebook') {
+        if (action.target && action.target !== 'notebook' && action.target !== 'cloth') {
           return g.fail('That will not muffle the bell.')
         }
         if (g.state.cricketMuffled) return g.fail('The bell is already muffled.')
-        if (!g.held('notebook')) return g.fail('You need some soft cloth to muffle that bell.')
+        const attached = g.objects.cloth.at === 'nowhere'
+        if (!attached && action.target === 'notebook') return g.fail('The notebook has no cover on it.')
+        if (attached ? !g.held('notebook') : !g.held('cloth')) {
+          return g.fail('You need some soft cloth to muffle that bell.')
+        }
 
+        // WRAP can unloop the cover and use it in a single turn.
         g.state.cricketMuffled = true
-        // After wrapping, 'cover' and 'cloth' refer to the cricket instead of the notebook.
-        g.objects.notebook.aliases = ['notebook', 'book', 'pinpricks', 'page', 'paper', 'notes', 'note']
+        g.place('cloth', 'nowhere')
+        g.objects.notebook.aliases = pageAliases
         g.objects.cricket.aliases = [
           'cricket',
           'insect',
@@ -649,9 +687,11 @@ export default defineGame({
           g.held('cricket')
             ? 'The register is signed. The sunstone sends little suns dancing over the rafters. ' +
                 'In your pocket, the silver cricket gives one soft chirp. ' +
-                'From deep in the mountain comes an answering chirp.'
+                'From deep in the mountain comes an answering chirp.\n\n' +
+                'Score: 15 out of 15. You earned 5 bonus points for bringing back the silver cricket.'
             : "The register is signed. The sunstone is back in the surveyor's hut. " +
-                'In daylight it casts a dozen little suns on the wall.'
+                'In daylight it casts a dozen little suns on the wall.\n\n' +
+                'Score: 10 out of 15. Next time, bring back the silver cricket to earn 5 bonus points.'
         )
       },
       { meaning: 'Add your name to a document.', turns: 1 }
