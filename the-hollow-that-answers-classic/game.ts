@@ -297,7 +297,7 @@ export default defineGame({
         return g.ok('The next drop strikes. Its echo masks footsteps for one immediate crossing.')
       },
       {
-        meaning: 'Let one turn pass. If the player asks to time an action with a drip or use water or its echo to cover noise, WAIT immediately before that action, even if the timing is mentioned last. Wanting to be quiet alone does not imply waiting.',
+        meaning: 'Let one turn pass. If the player asks to time an action with a drip or use water or its echo to cover noise, WAIT immediately before that action, even if the timing is mentioned last. If the echo is already sounding, act directly. Wanting to be quiet alone does not imply waiting.',
         args: 'none',
         turns: 1
       }
