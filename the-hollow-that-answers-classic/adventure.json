@@ -312,7 +312,7 @@
       "name": "Expedition register",
       "at": "hut",
       "aliases": ["register", "expedition register", "logbook"],
-      "description": "Signing the register ends the expedition and scores the treasures in hand. Until then the trail stays open."
+      "description": "The register lies open, a pencil tied to its spine with string. A note in the surveyor’s hand reads:\n\n“Sign here when your expedition is complete. Only treasures in your possession will count. Once you sign, there’s no going back.”"
     },
     {
       "id": "stonewings",

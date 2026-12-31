@@ -7,7 +7,7 @@
     {"action":{"verb":"examine","noun":"notebook"},"expect":{"status":"ok","textContains":"Pinpricks run along the ragged edge of the page. Without light behind the paper they are hard to make out. The loose cloth cover is held by a single loop.","turnsSpent":1}},
     {"action":{"verb":"examine","noun":"chalk"},"expect":{"status":"ok","textContains":"The surveyor pressed so hard that the letters left grooves in the wood. BRING BACK THE SUNSTONE. Below, in finer strokes: BONUS FOR THE SILVER CRICKET. IF YOU DARE.","turnsSpent":1}},
     {"action":{"verb":"examine","noun":"shaft-mouth"},"expect":{"status":"ok","textContains":["The stone lip of the shaft is worn smooth.","Iron bars block the way."],"turnsSpent":1}},
-    {"action":{"verb":"examine","noun":"register"},"expect":{"status":"ok","textContains":"Signing the register ends the expedition and scores the treasures in hand. Until then the trail stays open.","turnsSpent":1}},
+    {"action":{"verb":"examine","noun":"register"},"expect":{"status":"ok","textContains":"The register lies open, a pencil tied to its spine with string. A note in the surveyor’s hand reads:\n\n“Sign here when your expedition is complete. Only treasures in your possession will count. Once you sign, there’s no going back.”","turnsSpent":1}},
     {"action":{"verb":"wait"},"expect":{"status":"ok","textContains":"A moment passes.","turnsSpent":1}},
     {"action":{"verb":"go","noun":"east"},"expect":{"status":"blocked","textContains":"It's too dark to explore that way without a light.","textExcludes":"Take a lit lamp with you.","turnsSpent":1}},
     {"action":{"verb":"light"},"expect":{"status":"blocked","textContains":"Light what?","turnsSpent":1}},

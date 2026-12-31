@@ -3,7 +3,7 @@
   "steps": [
     {"command":"get all","expect":{"status":"blocked","textContains":"one item at a time","turnsSpent":0}},
     {"command":"x note","expect":{"status":"ok","textContains":"holding the page up"}},
-    {"command":"read register","expect":{"status":"ok","textContains":"Signing the register"}},
+    {"command":"read register","expect":{"status":"ok","textContains":["a pencil tied to its spine","Only treasures in your possession will count.","Once you sign, there’s no going back."]}},
     {"command":"remove cover from notebook","expect":{"status":"blocked","textContains":["looped","Take the notebook"]}},
     {"command":"take notebook","expect":{"status":"ok"}},
     {"command":"remove cover from notebook","expect":{"status":"blocked","turnsSpent":1,"textContains":"notebook in your hand","textExcludes":"Take the notebook"}},

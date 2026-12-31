@@ -2,7 +2,7 @@
   "name": "Follow the words in the descriptions and take the shaft home",
   "steps": [
     {"command":"look around","expect":{"status":"ok","textContains":"Daylight","turnsSpent":1}},
-    {"command":"look in the register","expect":{"status":"ok","textContains":"ends the expedition"}},
+    {"command":"look in the register","expect":{"status":"ok","textContains":"Sign here when your expedition is complete."}},
     {"command":"unwrap the notebook","expect":{"status":"blocked","textContains":"looped"}},
     {"actions":[{"verb":"take","noun":"lamp"},{"verb":"light","noun":"lamp"},{"verb":"go","noun":"east"}],"expect":{"location":"ledge"}},
     {"command":"take a handful of pebbles","expect":{"status":"ok","inventory":["lamp","pebbles"]}},
