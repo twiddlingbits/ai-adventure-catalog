@@ -236,9 +236,9 @@
     },
     {
       "id": "drip",
-      "name": "Drip",
+      "name": "Well of black water",
       "at": "ledge",
-      "aliases": ["water", "sound", "echo", "well", "black water", "dripping", "dripping water"],
+      "aliases": ["well", "black water", "water", "drip", "dripping", "dripping water", "sound", "echo"],
       "description": "A drop strikes the water. Its echo comes back louder than the splash."
     },
     {

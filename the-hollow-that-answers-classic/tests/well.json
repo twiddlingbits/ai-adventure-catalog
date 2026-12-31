@@ -1,0 +1,13 @@
+{
+  "name": "The well on Drip ledge and the sound of the falling water",
+  "steps": [
+    {"command":"get lamp","expect":{"status":"ok"}},
+    {"command":"light lamp","expect":{"status":"ok"}},
+    {"command":"east","expect":{"location":"ledge","textContains":"Well of black water"}},
+    {"command":"examine well of black water","expect":{"status":"ok","textContains":"A drop strikes the water."}},
+    {"command":"examine drip","expect":{"status":"ok","textContains":"A drop strikes the water."}},
+    {"command":"throw pebbles into well","expect":{"status":"blocked","textContains":"You have no pebbles in hand."}},
+    {"command":"get pebbles","expect":{"status":"ok"}},
+    {"command":"throw pebbles into well","expect":{"status":"ok","textContains":"A pebble plips into the well."}}
+  ]
+}
