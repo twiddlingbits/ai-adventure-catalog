@@ -267,7 +267,8 @@ export default defineGame({
             'You scramble back into the roost as hooked claws rake the stone where you stood.\n\n' +
             'A drop of water falls from the ceiling and strikes the rock. ' +
             'For a heartbeat, its echo swallows the scrape of your boots.\n\n' +
-            'The stonewings circle lower now. One passes close enough to stir your hair.'
+            'The stonewings circle lower now. One passes close enough to stir your hair. ' +
+            "You doubt you'll be that lucky twice."
         )
       },
       { args: 'noun', turns: 1 }
