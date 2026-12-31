@@ -845,7 +845,7 @@
         }
       ],
       "turns": 1,
-      "aliases": ["hold", "shine", "put", "use"]
+      "aliases": ["hold", "shine", "illuminate", "put", "use"]
     },
 
     "call": {

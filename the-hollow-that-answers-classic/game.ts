@@ -399,7 +399,7 @@ export default defineGame({
     )
 
     g.action(
-      'backlight|hold|shine|put|use',
+      'backlight|hold|shine|illuminate|put|use',
       ({ noun, target }) => {
         if (noun !== 'notebook' && target !== 'notebook') {
           return g.fail(noun ? 'That won’t help here.' : 'Backlight what?')
