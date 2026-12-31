@@ -76,6 +76,7 @@ export default defineGame({
       }
 
       g.objects.cricket.name = g.state.cricketMuffled ? 'Silver cricket (muffled)' : 'Silver cricket'
+      g.objects.flask.name = g.state.flaskEmpty ? 'Oil flask (empty)' : 'Oil flask'
       g.objects.lamp.name =
         'Brass lamp (oil ' + g.state.lampOil + '/20, ' + (g.state.lampLit ? 'lit' : 'unlit') + ')'
     }
@@ -333,7 +334,11 @@ export default defineGame({
       if (g.state.lampOil === 20) return g.fail('The brass lamp is already full.')
       g.state.lampOil = Math.min(20, g.state.lampOil + 6)
       g.state.flaskEmpty = true
-      return g.ok('The last drop runs from the flask into the lamp. The flask is empty.')
+      // The lit wick will use one unit at turn end, before the player sees the gauge.
+      const reading = g.state.lampOil - (g.state.lampLit ? 1 : 0)
+      return g.ok(
+        `You pour the golden oil into the lamp. The needle rises to ${reading} of 20. The flask is empty.`
+      )
     }
 
     g.action(

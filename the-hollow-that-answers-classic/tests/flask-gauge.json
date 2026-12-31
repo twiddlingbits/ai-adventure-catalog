@@ -1,0 +1,26 @@
+{
+  "name": "The flask refill, lamp gauge and inventory agree after the lit wick burns its turn",
+  "steps": [
+    {"command":"examine lamp","expect":{"status":"ok","textContains":"twenty notches"}},
+    {"command":"get lamp","expect":{"status":"ok"}},
+    {"command":"light lamp","expect":{"status":"ok"}},
+    {"command":"get notebook","expect":{"status":"ok"}},
+    {"command":"examine shaft","expect":{"status":"ok"}},
+    {"command":"e","expect":{"status":"ok","location":"ledge"}},
+    {"command":"examine water","expect":{"status":"ok"}},
+    {"command":"get flask","expect":{"status":"ok"}},
+    {"command":"examine it","expect":{"status":"ok","textContains":"SIX UNITS"}},
+    {"command":"inventory","expect":{"turnsSpent":0,"textContains":["Brass lamp (oil 13/20, lit)","Oil flask"],"textExcludes":"(empty)"}},
+    {"command":"fill lamp with flask oil","expect":{"status":"ok","turn":10,"turnsSpent":1,"text":"You pour the golden oil into the lamp. The needle rises to 18 of 20. The flask is empty.","state":{"lampOil":18,"flaskEmpty":true}}},
+    {"control":"undo","expect":{"turn":9,"state":{"lampOil":13,"flaskEmpty":false}}},
+    {"command":"inventory","expect":{"textContains":"Brass lamp (oil 13/20, lit)","textExcludes":"(empty)"}},
+    {"command":"pour flask into lamp","expect":{"status":"ok","text":"You pour the golden oil into the lamp. The needle rises to 18 of 20. The flask is empty.","state":{"lampOil":18,"flaskEmpty":true}}},
+    {"command":"inventory","expect":{"turnsSpent":0,"textContains":["Brass lamp (oil 18/20, lit)","Oil flask (empty)"]}},
+    {"control":"save"},
+    {"command":"drop flask","expect":{"status":"ok"}},
+    {"control":"restore"},
+    {"command":"inventory","expect":{"textContains":["Brass lamp (oil 18/20, lit)","Oil flask (empty)"]}},
+    {"command":"examine oil flask","expect":{"status":"ok","text":"The flask is empty."}},
+    {"command":"fill lamp with flask oil","expect":{"status":"blocked","text":"The oil flask is empty."}}
+  ]
+}

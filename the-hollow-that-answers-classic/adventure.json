@@ -179,7 +179,7 @@
       "at": "hut",
       "portable": true,
       "aliases": ["lamp", "lantern", "light", "lamplight"],
-      "description": "A small serrated wheel sits beside the wick. Scratched beside the gauge: ONE NOTCH PER TURN WHILE LIT. EVEN A LOOK."
+      "description": "A small steel wheel beside the wick lets you strike a spark. The oil gauge has twenty notches, one for each unit of oil. Someone has scratched a warning into the brass beneath it.\n\nONE NOTCH PER TURN WHILE LIT. EVEN A LOOK."
     },
     {
       "id": "reservoir",
@@ -727,13 +727,8 @@
         {
           "effects": [
             { "add": { "lampOil": 6 } },
-            { "set": { "flaskEmpty": true } },
-            {
-              "object": "flask",
-              "description": "The flask is empty."
-            }
-          ],
-          "text": "The last drop runs from the flask into the lamp. The flask is empty."
+            { "set": { "flaskEmpty": true } }
+          ]
         }
       ],
       "turns": 1
@@ -772,13 +767,8 @@
         {
           "effects": [
             { "add": { "lampOil": 6 } },
-            { "set": { "flaskEmpty": true } },
-            {
-              "object": "flask",
-              "description": "The flask is empty."
-            }
-          ],
-          "text": "The last drop runs from the flask into the lamp. The flask is empty."
+            { "set": { "flaskEmpty": true } }
+          ]
         }
       ],
       "turns": 1
@@ -1354,6 +1344,20 @@
         "if": { "state": { "lampLit": true } },
         "effects": [
           { "add": { "lampOil": -1 } }
+        ]
+      },
+      {
+        "if": {
+          "status": "ok",
+          "verb": ["refill", "pour"],
+          "any": [{ "verb": "pour" }, { "target": "flask" }, { "not": { "here": "reservoir" } }]
+        },
+        "text": "You pour the golden oil into the lamp. The needle rises to {lampOil} of 20. The flask is empty."
+      },
+      {
+        "if": { "state": { "flaskEmpty": true } },
+        "effects": [
+          { "object": "flask", "name": "Oil flask (empty)", "description": "The flask is empty." }
         ]
       },
       {

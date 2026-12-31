@@ -131,7 +131,7 @@ export default {
       at: "hut",
       portable: true,
       aliases: ["lamp", "lantern", "light", "lamplight"],
-      description: "A small serrated wheel sits beside the wick. Scratched beside the gauge: ONE NOTCH PER TURN WHILE LIT. EVEN A LOOK."
+      description: "A small steel wheel beside the wick lets you strike a spark. The oil gauge has twenty notches, one for each unit of oil. Someone has scratched a warning into the brass beneath it.\n\nONE NOTCH PER TURN WHILE LIT. EVEN A LOOK."
     },
     {
       id: "reservoir",

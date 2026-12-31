@@ -2,7 +2,7 @@
   "name": "The Hollow That Answers / expedition",
   "seed": 0,
   "steps": [
-    {"action":{"verb":"examine","noun":"lamp"},"expect":{"status":"ok","textContains":"A small serrated wheel sits beside the wick. Scratched beside the gauge: ONE NOTCH PER TURN WHILE LIT. EVEN A LOOK.","turnsSpent":1}},
+    {"action":{"verb":"examine","noun":"lamp"},"expect":{"status":"ok","textContains":"A small steel wheel beside the wick lets you strike a spark. The oil gauge has twenty notches, one for each unit of oil. Someone has scratched a warning into the brass beneath it.\n\nONE NOTCH PER TURN WHILE LIT. EVEN A LOOK.","turnsSpent":1}},
     {"action":{"verb":"examine","noun":"reservoir"},"expect":{"status":"ok","textContains":"A battered iron drum fitted with a brass tap. A shallow groove beneath the tap fits the base of a miner's lamp.","turnsSpent":1}},
     {"action":{"verb":"examine","noun":"notebook"},"expect":{"status":"ok","textContains":"Pinpricks run along the ragged edge of the page. Without light behind the paper they are hard to make out. The loose cloth cover is held by a single loop.","turnsSpent":1}},
     {"action":{"verb":"examine","noun":"chalk"},"expect":{"status":"ok","textContains":"The surveyor pressed so hard that the letters left grooves in the wood. BRING BACK THE SUNSTONE. Below, in finer strokes: BONUS FOR THE SILVER CRICKET. IF YOU DARE.","turnsSpent":1}},

@@ -9,7 +9,7 @@
     {"action":{"verb":"take","noun":"notebook"},"expect":{"status":"ok"}},
     {"command":"walk through the tunnel","expect":{"location":"ledge"}},
     {"command":"gather some pebbles","expect":{"status":"ok"}},
-    {"command":"check my lamp","expect":{"status":"ok","textContains":"serrated wheel"}},
+    {"command":"check my lamp","expect":{"status":"ok","textContains":"steel wheel"}},
     {"command":"refill notebook with oil","expect":{"status":"blocked","textContains":"Only the lamp"}},
     {"command":"take flask","expect":{"status":"ok"}},
     {"command":"fill the lamp with oil from the flask","expect":{"status":"ok","state":{"flaskEmpty":true}}},
