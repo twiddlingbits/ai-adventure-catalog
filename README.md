@@ -16,5 +16,3 @@ Upload one complete folder ending in [`-thinking`](telling-the-bees-thinking/) o
 ## Licenses
 
 The [catalog license](LICENSE) covers the catalog tools and their tests and documentation. Authors keep the rights to their games. See the [submission permissions](docs/contributing.md#permissions).
-
-The Classic edition of *The Hollow That Answers* has a [separate license](the-hollow-that-answers-classic/LICENSE) for its [source code and walkthroughs](https://github.com/twiddlingbits/classic-adventure-kit/blob/main/docs/ports.md).
