@@ -227,7 +227,7 @@ export default {
       at: "pool",
       portable: true,
       aliases: ["cricket", "insect", "bell"],
-      description: "The hollow body holds a tiny bell."
+      description: "A beautifully crafted silver cricket, no bigger than your thumb. One antenna curls like a question mark. Its head is tilted to one side, as if listening for something. Through a gap in its folded wings, you can see a tiny bell."
     },
     {
       id: "register",

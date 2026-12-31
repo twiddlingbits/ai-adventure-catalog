@@ -15,7 +15,7 @@
     {"control":"restore"},
     {"action":{"verb":"go","noun":"south"},"expect":{"status":"attention","location":"pool","state":{"lampLit":true,"lampOil":12,"flaskEmpty":false,"sunstoneReleased":false,"shaftOpen":false,"cricketMuffled":false}}},
     {"control":"save"},
-    {"action":{"verb":"examine","noun":"cricket"},"expect":{"status":"ok","textContains":"The hollow body holds a tiny bell.","turnsSpent":1}},
+    {"action":{"verb":"examine","noun":"cricket"},"expect":{"status":"ok","text":"A beautifully crafted silver cricket, no bigger than your thumb. One antenna curls like a question mark. Its head is tilted to one side, as if listening for something. Through a gap in its folded wings, you can see a tiny bell.","turnsSpent":1}},
     {"action":{"verb":"take","noun":"cricket"},"expect":{"status":"attention","textContains":"The cricket's little bell rattles. The wings overhead follow the sound.\nA screech splits the air. The stonewings dive low, losing track of your boots only during the boom of a drip. Another exposed crossing will kill you.","turnsSpent":1}},
     {"action":{"verb":"wait"},"expect":{"text":"The cricket's little bell rattles. The wings overhead follow the sound. You wait for a drip, but its echo cannot mask the bell.","status":"attention","turnsSpent":1}},
     {"control":"restore"},

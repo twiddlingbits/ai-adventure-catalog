@@ -15,7 +15,7 @@
     {"control":"save"},
     {"command":"wrap cricket in cloth","expect":{"status":"ok","state":{"cricketMuffled":true}}},
     {"command":"inventory","expect":{"status":"ok","textContains":"Silver cricket (muffled)"}},
-    {"command":"x cricket","expect":{"status":"ok","textContains":"bell is silent"}},
+    {"command":"x cricket","expect":{"status":"ok","text":"Snug in its little cloth blanket, the silver cricket looks almost comfortable. Its bell is silent."}},
     {"command":"x book","expect":{"status":"ok","textContains":"wrapped around","textExcludes":"single loop"}},
     {"command":"examine the notebook cover","expect":{"status":"ok","textContains":"bell is silent"}},
     {"action":{"verb":"drop","noun":"notebook"},"expect":{"status":"ok","placements":{"notebook":"pool"}}},
@@ -23,13 +23,13 @@
     {"command":"wait","expect":{"status":"ok","turnsSpent":1}},
     {"command":"go north","expect":{"status":"ok","turnsSpent":1,"location":"roost"}},
     {"action":{"verb":"light","noun":"lamp"},"expect":{"status":"ok"}},
-    {"command":"x cover","expect":{"status":"ok","turnsSpent":1,"textContains":"wrapped snugly"}},
+    {"command":"x cover","expect":{"status":"ok","turnsSpent":1,"textContains":"Snug in its little cloth blanket"}},
     {"command":"look at the cloth","expect":{"status":"ok","textContains":"bell is silent"}},
     {"command":"remove cover","expect":{"status":"blocked","turnsSpent":1,"textContains":"stays wrapped","state":{"cricketMuffled":true}}},
     {"command":"x notebook","expect":{"status":"blocked","turnsSpent":0}},
     {"control":"restore"},
     {"command":"x cover","expect":{"status":"ok","textContains":"single loop","textExcludes":"silent"}},
-    {"command":"x cricket","expect":{"status":"ok","textContains":"tiny bell","textExcludes":"silent"}},
+    {"command":"x cricket","expect":{"status":"ok","textContains":["One antenna curls like a question mark.","a tiny bell."],"textExcludes":["cloth blanket","silent"]}},
     {"actions":[{"verb":"wrap","noun":"cricket"},{"verb":"wait"},{"verb":"go","noun":"north"}],"expect":{"status":"ok","location":"roost"}}
   ]
 }

@@ -135,7 +135,7 @@ export default defineGame({
         }
         if (id === 'cricket' && g.state.cricketMuffled) {
           return g.ok(
-            'The notebook cover is wrapped snugly around the silver cricket. Its bell is silent.'
+            'Snug in its little cloth blanket, the silver cricket looks almost comfortable. Its bell is silent.'
           )
         }
 
