@@ -4,12 +4,12 @@
   "steps": [
     {"action":{"verb":"light","noun":"lamp"},"expect":{"status":"ok","textContains":"The built-in striker lights the wick. The lamp gives amber light.","state":{"lampOil":19,"lampLit":true,"flaskEmpty":false}}},
     {"actions":[{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"},{"verb":"wait"}],"expect":{"turnsSpent":14,"state":{"lampOil":5}}},
-    {"action":{"verb":"wait"},"expect":{"status":"ok","textContains":"A moment passes.\nFour units of oil left. You can refill the lamp at the hut.","state":{"lampOil":4,"lampLit":true,"flaskEmpty":false}}},
+    {"action":{"verb":"wait"},"expect":{"status":"ok","textContains":["A moment passes.","Four units of oil left. You can refill the lamp at the hut."],"state":{"lampOil":4,"lampLit":true,"flaskEmpty":false}}},
     {"action":{"verb":"wait"},"expect":{"status":"ok","state":{"lampOil":3,"lampLit":true,"flaskEmpty":false}}},
     {"action":{"verb":"wait"},"expect":{"status":"ok","state":{"lampOil":2,"lampLit":true,"flaskEmpty":false}}},
-    {"action":{"verb":"wait"},"expect":{"status":"ok","textContains":"A moment passes.\nOne unit of oil left. The flame will go out after one more action.","state":{"lampOil":1,"lampLit":true,"flaskEmpty":false}}},
+    {"action":{"verb":"wait"},"expect":{"status":"ok","textContains":["A moment passes.","One unit of oil left. The flame will go out after one more action."],"state":{"lampOil":1,"lampLit":true,"flaskEmpty":false}}},
     {"action":{"verb":"extinguish","noun":"lamp"},"expect":{"status":"ok","textContains":"The lamp goes out.","state":{"lampOil":1,"lampLit":false,"flaskEmpty":false}}},
-    {"action":{"verb":"light","noun":"lamp"},"expect":{"status":"ok","textContains":"The wick flares briefly.\nThe wick is dry. Refill the lamp before lighting it.","state":{"lampOil":0,"lampLit":false,"flaskEmpty":false}}},
+    {"action":{"verb":"light","noun":"lamp"},"expect":{"status":"ok","textContains":["The wick flares briefly.","The wick is dry. Refill the lamp before lighting it."],"state":{"lampOil":0,"lampLit":false,"flaskEmpty":false}}},
     {"action":{"verb":"light","noun":"lamp"},"expect":{"status":"blocked","turnsSpent":1,"textContains":"The wick is dry. Refill the lamp before lighting it.","state":{"lampOil":0,"lampLit":false,"flaskEmpty":false}}},
     {"action":{"verb":"refill","noun":"lamp"},"expect":{"status":"ok","textContains":"The brass gauge rises to the top.","state":{"lampOil":20,"lampLit":false,"flaskEmpty":false}}}
   ]

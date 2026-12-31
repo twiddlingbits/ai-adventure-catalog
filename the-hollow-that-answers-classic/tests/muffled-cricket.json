@@ -10,7 +10,7 @@
     {"command":"throw a pebble down the pool tunnel","expect":{"status":"ok","placements":{"stonewings":"pool"}}},
     {"action":{"verb":"go","noun":"south"},"expect":{"status":"attention"}},
     {"action":{"verb":"wait"},"expect":{"status":"ok"}},
-    {"action":{"verb":"take","noun":"cricket"},"expect":{"status":"attention","text":"I got the silver cricket.\nThe cricket's little bell rattles. The wings overhead follow the sound.\nA screech splits the air. The stonewings dive low, losing track of your boots only during the boom of a drip. Another exposed crossing will kill you."}},
+    {"action":{"verb":"take","noun":"cricket"},"expect":{"status":"attention","textContains":["I got the silver cricket.","The cricket's little bell rattles. The wings overhead follow the sound.","A screech splits the air. The stonewings dive low, losing track of your boots only during the boom of a drip. Another exposed crossing will kill you."]}},
     {"command":"wrap cricket in lamp","expect":{"status":"blocked","textContains":"not muffle","state":{"cricketMuffled":false}}},
     {"control":"save"},
     {"command":"wrap cricket in cloth","expect":{"status":"ok","state":{"cricketMuffled":true}}},

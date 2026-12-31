@@ -1302,7 +1302,17 @@
         "effects": [
           { "set": { "stonewingsAlerted": true } }
         ],
-        "text": "The cricket's little bell rattles. The wings overhead follow the sound.\nA screech splits the air. The stonewings dive low, losing track of your boots only during the boom of a drip. Another exposed crossing will kill you.",
+        "text": "The cricket's little bell rattles. The wings overhead follow the sound."
+      },
+      {
+        "if": {
+          "verb": "take",
+          "noun": "cricket",
+          "carrying": "cricket",
+          "state": { "cricketMuffled": false },
+          "here": "stonewings"
+        },
+        "text": "A screech splits the air. The stonewings dive low, losing track of your boots only during the boom of a drip. Another exposed crossing will kill you.",
         "result": "attention"
       },
       {
