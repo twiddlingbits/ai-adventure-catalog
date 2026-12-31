@@ -19,6 +19,8 @@
     {"control":"undo","expect":{"state":{"footstepsMasked":true,"lampOil":16}}},
     {"control":"undo","expect":{"state":{"footstepsMasked":false,"lampOil":17}}},
     {"command":"go east","expect":{"status":"blocked","turnsSpent":1,"textContains":"screech","state":{"stonewingsAlerted":true,"lampOil":16}}},
+    {"actions":[{"verb":"go","noun":"south"},{"verb":"wait"}],"expect":{"status":"ended","outcome":"defeat","turnsSpent":1,"skipped":1,"textExcludes":"The next drop strikes."}},
+    {"control":"undo","expect":{"location":"roost","state":{"stonewingsAlerted":true,"footstepsMasked":false,"lampOil":16}}},
     {"actions":[{"verb":"wait"},{"verb":"go","noun":"south"}],"expect":{"status":"ok","turnsSpent":2,"location":"pool","state":{"stonewingsAlerted":false,"footstepsMasked":false,"lampOil":14}}},
     {"control":"undo","expect":{"location":"roost","state":{"stonewingsAlerted":true,"lampOil":16}}},
     {"command":"south","expect":{"status":"ended","outcome":"defeat"}},
