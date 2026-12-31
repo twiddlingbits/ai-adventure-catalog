@@ -27,6 +27,8 @@ You must have the right to grant that permission for everything you submit, incl
 
 For either kind of game, include the files needed to play in the folder itself. If you have walkthroughs or test scenarios, put them in `tests/`.
 
+If you used `create`, copy just the files listed above. Leave `node_modules/`, `package.json`, `package-lock.json`, `AGENTS.md` and `game.test.ts` in your project.
+
 ## Example `listing.json`
 
 Save your cover as `cover.webp` beside `listing.json`. Take a Lantern finds it by filename, so leave it out of the JSON. We recommend **768 × 432 pixels** (16∶9) and 200 KB or less.
