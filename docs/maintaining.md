@@ -26,7 +26,7 @@ Before merging, check the final revision with `npm run validate -- ../candidate`
 
 - A folder base or game ID starts with a lowercase letter and contains up to 40 lowercase letters, digits or hyphens. IDs are unique within an engine. Use regular files, exact filename case and UTF-8 text with LF line endings.
 - Classic folders include `listing.json`, `cover.webp` and at least one of `adventure.json` and `game.ts`. Keep any TypeScript helpers beside `game.ts` with lowercase, hyphenated filenames. Each source file can use up to 1,000,000 bytes. Keep license terms in `LICENSE` if supplied. Put up to 64 JSON walkthroughs in `tests/`, each up to 1,000,000 bytes. The submission check allows missing walkthroughs so a maintainer can add them before merging.
-- For Thinking, check the ID and title in the `module.md` header. Optional `tests/` may contain `rehearsal.md` and JSON scenarios, up to 64 files of 1,000,000 bytes each. Keep test material out of playable builds. Review public `NOTES.md` and [art prompt histories](https://github.com/twiddlingbits/ai-adventure-kit/blob/main/authoring/thinking/ILLUSTRATIONS.md#keep-a-prompt-history) for private data.
+- For Thinking, check the ID and title in the `module.md` header. Optional `tests/` may contain `rehearsal.md` and JSON scenarios, up to 64 files of 1,000,000 bytes each. Keep test material out of playable builds. Review public `NOTES.md` and [art prompt histories](https://github.com/twiddlingbits/ai-adventure-kit/blob/main/authoring/ILLUSTRATIONS.md#keep-a-prompt-history) for private data.
 - Check the media manifests. Allow up to 64 WebP images or silent VP9 WebM clips, 4 MiB per file and 24 MiB total for illustrations. Optional narration and effects can include up to 128 readings and 32 sound clips. Keep private voice bindings and auditions out of the catalog.
 - Limit other text files to 65,536 bytes and the catalog to 128 games per engine and 128 MiB total.
 
@@ -41,7 +41,7 @@ npx cak test the-hollow-that-answers-classic --both
 
 When checking an engine change, run `npm run test:catalog` in [Classic Adventure Kit](https://github.com/twiddlingbits/classic-adventure-kit) with this reviewed checkout beside it. The kit tests these same files.
 
-For Thinking games, use a separate working copy and the [local play guide](https://github.com/twiddlingbits/ai-adventure-kit/blob/main/authoring/PLAY.md). Use the [Game Master instructions](https://github.com/twiddlingbits/ai-adventure-kit/blob/main/toolkit/AUTHOR.md#instructions-for-the-coding-assistant-acting-as-gm) for catalog games without a generated `AGENTS.md`. Prefix toolkit commands with `npm exec --offline --` to use the installed version. Keep credentials and saves out of the validation checkout.
+For Thinking games, use a separate working copy and the [local play guide](https://github.com/twiddlingbits/ai-adventure-kit/blob/main/authoring/PLAY.md). Use the [Game Master instructions](https://github.com/twiddlingbits/ai-adventure-kit/blob/main/package/AUTHOR.md#instructions-for-the-coding-assistant-acting-as-gm) for catalog games without a generated `AGENTS.md`. Prefix toolkit commands with `npm exec --offline --` to use the installed version. Keep credentials and saves out of the validation checkout.
 
 ## Catalog development and updates
 
