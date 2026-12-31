@@ -68,7 +68,7 @@ export default {
     {
       id: "roost",
       name: "Stonewing roost",
-      description: "Tiny claw holes pit the ceiling. Every few heartbeats, a drop of water falls from the ceiling and hits the rock. The boom of each drip drowns out your footsteps, then echoes back louder from the pool tunnel to the south.",
+      description: "Tiny claw marks pit the ceiling. Every few heartbeats, a drop of water strikes the stone with a faint tap. The echo that comes back from the pool tunnel to the south is louder than the drip itself.",
       exits: [
         {
           id: "west",

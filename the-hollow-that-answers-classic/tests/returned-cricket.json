@@ -4,9 +4,9 @@
     {"actions":[{"verb":"take","noun":"notebook"},{"verb":"take","noun":"lamp"},{"verb":"light","noun":"lamp"},{"verb":"go","noun":"east"},{"verb":"go","noun":"east"}],"expect":{"status":"attention","textContains":"painted cricket"}},
     {"actions":[{"verb":"wait"},{"verb":"go","noun":"south"},{"verb":"take","noun":"cricket"},{"verb":"go","noun":"north"}],"expect":{"status":"attention"}},
     {"action":{"verb":"drop","noun":"cricket"},"expect":{"status":"ok","placements":{"cricket":"roost"}}},
-    {"command":"look","expect":{"status":"ok","textContains":"Silver cricket","textExcludes":"painted cricket"}},
+    {"command":"look","expect":{"status":"ok","description":"Tiny claw marks pit the ceiling. Every few heartbeats, a drop of water strikes the stone with a faint tap. The echo that comes back from the pool tunnel to the south is louder than the drip itself.","textContains":"Silver cricket","textExcludes":["painted cricket","Your boot scrapes"]}},
     {"actions":[{"verb":"go","noun":"west"}],"expect":{"status":"blocked"}},
     {"actions":[{"verb":"wait"},{"verb":"go","noun":"west"}],"expect":{"status":"ok"}},
-    {"action":{"verb":"go","noun":"east"},"expect":{"status":"attention","textExcludes":"painted cricket"}}
+    {"action":{"verb":"go","noun":"east"},"expect":{"status":"attention","textContains":["The stonewings are blind, but they heard you.","louder than the drip itself."],"textExcludes":"painted cricket"}}
   ]
 }

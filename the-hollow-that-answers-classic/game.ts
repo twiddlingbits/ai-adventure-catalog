@@ -51,7 +51,7 @@ export default defineGame({
       g.location.description = dark ? "It's dark." : setting.rooms[roomIndex(g.room)].description
 
       if (!dark && g.room === 'roost' && g.objects.cricket.at === 'pool') {
-        g.location.description += ' A painted cricket points south.'
+        g.location.description += ' \n\nA painted cricket points down the tunnel.'
       }
       // g.here checks for an object in this room, even when darkness hides it.
       if (!dark && g.state.footstepsMasked && g.here('stonewings')) {
@@ -208,8 +208,8 @@ export default defineGame({
       refreshScene()
       if (!g.here('stonewings')) return
       g.say(
-        'A rustle overhead. Blind stonewings track the scrape of your boots. ' +
-          'Each booming drip drowns out your footsteps and the wings fall still for a heartbeat.'
+        'Your boot scrapes the rock. A dozen pairs of wings rustle overhead. ' +
+          'The stonewings are blind, but they heard you.'
       )
       // g.attention stops any remaining commands so the player can react to the danger.
       return g.attention(noisy() ? noise : '')
@@ -267,8 +267,7 @@ export default defineGame({
             'You scramble back into the roost as hooked claws rake the stone where you stood.\n\n' +
             'A drop of water falls from the ceiling and strikes the rock. ' +
             'For a heartbeat, its echo swallows the scrape of your boots.\n\n' +
-            'The stonewings circle overhead, listening for your boots. ' +
-            "If they hear you cross again, they'll kill you."
+            'The stonewings circle lower now. One passes close enough to stir your hair.'
         )
       },
       { args: 'noun', turns: 1 }

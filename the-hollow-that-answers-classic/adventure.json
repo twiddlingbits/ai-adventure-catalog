@@ -63,7 +63,7 @@
     {
       "id": "roost",
       "name": "Stonewing roost",
-      "description": "Tiny claw holes pit the ceiling. Every few heartbeats, a drop of water falls from the ceiling and hits the rock. The boom of each drip drowns out your footsteps, then echoes back louder from the pool tunnel to the south.",
+      "description": "Tiny claw marks pit the ceiling. Every few heartbeats, a drop of water strikes the stone with a faint tap. The echo that comes back from the pool tunnel to the south is louder than the drip itself.",
       "exits": [
         {
           "id": "west",
@@ -375,7 +375,7 @@
     "roost": [
       {
         "if": { "placed": { "cricket": "pool" } },
-        "text": "A painted cricket points south."
+        "text": "\n\nA painted cricket points down the tunnel."
       },
       {
         "if": { "state": { "footstepsMasked": true }, "here": "stonewings" },
@@ -561,7 +561,7 @@
           "effects": [
             { "set": { "stonewingsAlerted": true } }
           ],
-          "text": "A screech splits the air. You scramble back into the roost as hooked claws rake the stone where you stood.\n\nA drop of water falls from the ceiling and strikes the rock. For a heartbeat, its echo swallows the scrape of your boots.\n\nThe stonewings circle overhead, listening for your boots. If they hear you cross again, they'll kill you.",
+          "text": "A screech splits the air. You scramble back into the roost as hooked claws rake the stone where you stood.\n\nA drop of water falls from the ceiling and strikes the rock. For a heartbeat, its echo swallows the scrape of your boots.\n\nThe stonewings circle lower now. One passes close enough to stir your hair.",
           "result": "blocked"
         }
       ],
@@ -1261,7 +1261,7 @@
       },
       {
         "if": { "here": "stonewings" },
-        "text": "A rustle overhead. Blind stonewings track the scrape of your boots. Each booming drip drowns out your footsteps and the wings fall still for a heartbeat.",
+        "text": "Your boot scrapes the rock. A dozen pairs of wings rustle overhead. The stonewings are blind, but they heard you.",
         "result": "attention"
       },
       {
