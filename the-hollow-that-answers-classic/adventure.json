@@ -540,6 +540,18 @@
         {
           "if": {
             "here": "stonewings",
+            "carrying": "cricket",
+            "state": { "cricketMuffled": false, "stonewingsAlerted": false }
+          },
+          "effects": [
+            { "set": { "stonewingsAlerted": true } }
+          ],
+          "text": "A screech splits the air. You scramble back into the roost as hooked claws rake the stone where you stood.\n\nA drop of water strikes the rock. For a heartbeat, its echo swallows the scrape of your boots. Above it all, clear as day, comes the tiny chime of the silver cricket.\n\nThe stonewings circle lower now. One passes close enough to stir your hair. You doubt you'll be that lucky twice.",
+          "result": "blocked"
+        },
+        {
+          "if": {
+            "here": "stonewings",
             "not": {
               "any": [
                 {

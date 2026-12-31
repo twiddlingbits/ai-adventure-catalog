@@ -262,11 +262,15 @@ export default defineGame({
         }
 
         g.state.stonewingsAlerted = true
+        const echo = noisy()
+          ? 'A drop of water strikes the rock. For a heartbeat, its echo swallows the scrape of your boots. ' +
+            'Above it all, clear as day, comes the tiny chime of the silver cricket.'
+          : 'A drop of water falls from the ceiling and strikes the rock. ' +
+            'For a heartbeat, its echo swallows the scrape of your boots.'
         return g.fail(
           'A screech splits the air. ' +
             'You scramble back into the roost as hooked claws rake the stone where you stood.\n\n' +
-            'A drop of water falls from the ceiling and strikes the rock. ' +
-            'For a heartbeat, its echo swallows the scrape of your boots.\n\n' +
+            `${echo}\n\n` +
             'The stonewings circle lower now. One passes close enough to stir your hair. ' +
             "You doubt you'll be that lucky twice."
         )
