@@ -375,7 +375,7 @@
     "roost": [
       {
         "if": { "placed": { "cricket": "pool" } },
-        "text": "\n\nA painted cricket points down the tunnel."
+        "text": "\n\nA painted cricket points south, toward the pool."
       },
       {
         "if": { "state": { "footstepsMasked": true }, "here": "stonewings" },

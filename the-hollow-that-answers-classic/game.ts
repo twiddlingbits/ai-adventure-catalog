@@ -51,7 +51,7 @@ export default defineGame({
       g.location.description = dark ? "It's dark." : setting.rooms[roomIndex(g.room)].description
 
       if (!dark && g.room === 'roost' && g.objects.cricket.at === 'pool') {
-        g.location.description += ' \n\nA painted cricket points down the tunnel.'
+        g.location.description += ' \n\nA painted cricket points south, toward the pool.'
       }
       // g.here checks for an object in this room, even when darkness hides it.
       if (!dark && g.state.footstepsMasked && g.here('stonewings')) {

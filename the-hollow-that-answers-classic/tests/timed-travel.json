@@ -16,7 +16,7 @@
     {"command":"fill lamp","expect":{"status":"ok"}},
     {"command":"e","expect":{"status":"ok"}},
     {"command":"get pebbles","expect":{"status":"ok"}},
-    {"command":"e","expect":{"status":"attention","location":"roost","textContains":["Your boot scrapes the rock. A dozen pairs of wings rustle overhead. The stonewings are blind, but they heard you.","Tiny claw marks pit the ceiling. Every few heartbeats, a drop of water strikes the stone with a faint tap. The echo that comes back from the pool tunnel to the south is louder than the drip itself.","\n\nA painted cricket points down the tunnel."],"textExcludes":["units of lamp oil","drowns out your footsteps","swallows the scrape of your boots"],"state":{"lampOil":16}}},
+    {"command":"e","expect":{"status":"attention","location":"roost","textContains":["Your boot scrapes the rock. A dozen pairs of wings rustle overhead. The stonewings are blind, but they heard you.","Tiny claw marks pit the ceiling. Every few heartbeats, a drop of water strikes the stone with a faint tap. The echo that comes back from the pool tunnel to the south is louder than the drip itself.","\n\nA painted cricket points south, toward the pool."],"textExcludes":["units of lamp oil","drowns out your footsteps","swallows the scrape of your boots"],"state":{"lampOil":16}}},
     {"command":"ins stonewings","expect":{"textContains":"hooked feet"}},
     {"control":"undo"},
     {"command":"get stonewings","expect":{"status":"blocked","textContains":"claws reach back"}},
