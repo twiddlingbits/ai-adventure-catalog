@@ -13,7 +13,7 @@ export default defineGame({
     cricketMuffled: false,
     stonewingsAlerted: false,
     footstepsMasked: false,
-    previousRoomIndex: -1, // No previous room at the start.
+    previousRoomIndex: -1, // No previous location at the start.
     exploredPassages: 0 // One bit for each passage the player has used.
   },
 
@@ -28,14 +28,14 @@ export default defineGame({
     // g.state holds this game's variables, starting with the values in initial.
     const noisy = () => g.held('cricket') && !g.state.cricketMuffled
 
-    // g.room is the current room's ID. We also check the room the player wants to enter.
+    // g.locationId identifies where the player is. Check the destination for light, too.
     // g.objects looks up each object by ID. Its "at" field tells us where it is.
-    const lit = (room = g.room) =>
-      room === 'hut' ||
-      (g.state.lampLit && (g.objects.lamp.at === room || g.held('lamp'))) ||
-      (g.state.sunstoneReleased && (g.objects.stone.at === room || g.held('stone')))
+    const lit = (locationId = g.locationId) =>
+      locationId === 'hut' ||
+      (g.state.lampLit && (g.objects.lamp.at === locationId || g.held('lamp'))) ||
+      (g.state.sunstoneReleased && (g.objects.stone.at === locationId || g.held('stone')))
 
-    const roomIndex = (id: string) => setting.rooms.findIndex(room => room.id === id)
+    const locationIndex = (id: string) => setting.locations.findIndex(location => location.id === id)
 
     const noise = "The cricket's little bell rattles. The wings overhead follow the sound."
     const warning =
@@ -46,14 +46,14 @@ export default defineGame({
     function refreshScene() {
       const dark = !lit()
 
-      // g.location is the current room object. Start with the original description
+      // g.location holds the current location record. Start with the original description
       // each time so a clue never appears twice.
-      g.location.description = dark ? "It's dark." : setting.rooms[roomIndex(g.room)].description
+      g.location.description = dark ? "It's dark." : setting.locations[locationIndex(g.locationId)].description
 
-      if (!dark && g.room === 'roost' && g.objects.cricket.at === 'pool') {
+      if (!dark && g.locationId === 'roost' && g.objects.cricket.at === 'pool') {
         g.location.description += ' \n\nA painted cricket points south, toward the pool.'
       }
-      // g.here checks for an object in this room, even when darkness hides it.
+      // g.here checks for an object in this location, even when darkness hides it.
       if (!dark && g.state.footstepsMasked && g.here('stonewings')) {
         g.location.description += ' The echo is still booming. It will cover your very next step.'
       }
@@ -61,7 +61,7 @@ export default defineGame({
       // g.data holds the full game state, including the outcome, objective and score.
       if (g.data.outcome === 'victory') {
         g.location.description += ' The signed register records the expedition’s end.'
-      } else if (g.room === 'hut' && g.held('stone')) {
+      } else if (g.locationId === 'hut' && g.held('stone')) {
         g.location.description +=
           ' The expedition is still open. Signing the register ends it. ' +
           'There is time to resupply or head back out.'
@@ -89,7 +89,7 @@ export default defineGame({
     })
 
     g.on('enter', () => {
-      if (g.room === 'pool') {
+      if (g.locationId === 'pool') {
         g.data.objective =
           'Bring the sunstone home and sign the survey register. For the bonus, ' +
           'have the silver cricket in hand when you sign.'
@@ -190,17 +190,17 @@ export default defineGame({
       refreshScene()
     })
 
-    // Players can retrace familiar passages in the dark. Sorting the room indexes
+    // Players can retrace familiar passages in the dark. Sorting the location indexes
     // gives both directions the same bit in the saved travel history.
     const passageBit = (to: string) => {
-      const [i, j] = [roomIndex(g.room), roomIndex(to)].sort((a, b) => a - b)
-      return 1 << (i * setting.rooms.length + j)
+      const [i, j] = [locationIndex(g.locationId), locationIndex(to)].sort((a, b) => a - b)
+      return 1 << (i * setting.locations.length + j)
     }
 
     g.on('leave', action => {
-      g.state.previousRoomIndex = roomIndex(g.room)
-      // g.exits lists the visible exits from the room we're about to leave.
-      g.state.exploredPassages |= passageBit(g.exits.find(exit => exit.id === action.noun)!.to)
+      g.state.previousRoomIndex = locationIndex(g.locationId)
+      // g.exits lists the visible exits from the location we're about to leave.
+      g.state.exploredPassages |= passageBit(g.exits.find(exit => exit.id === action.noun)!.destinationId)
     })
 
     g.on('enter', () => {
@@ -237,7 +237,7 @@ export default defineGame({
     g.action(
       'go|walk|head|run|continue|enter',
       action => {
-        const to = g.exits.find(exit => exit.id === action.noun)?.to
+        const to = g.exits.find(exit => exit.id === action.noun)?.destinationId
         if (!to) return g.fail('Go where?')
         if (!(g.state.exploredPassages & passageBit(to)) && (!lit() || !lit(to))) {
           return g.fail("It's too dark to explore that way without a light.")
@@ -247,7 +247,7 @@ export default defineGame({
         if (!g.here('stonewings')) return g.go(action)
 
         // A quiet retreat is safe. Any other crossing needs the echo of a drip.
-        if (roomIndex(to) === g.state.previousRoomIndex) {
+        if (locationIndex(to) === g.state.previousRoomIndex) {
           return noisy()
             ? g.fail(noise + ' You stop before stepping out. The bell would give you away.')
             : g.go(action)
@@ -332,7 +332,7 @@ export default defineGame({
 
     function fromFlask() {
       if (!g.held('flask')) return g.fail('You need the flask in hand.')
-      // g.inScope checks visibility. The lamp can be in the room or in the player's inventory.
+      // g.inScope checks visibility. The lamp can be in the location or in the player's inventory.
       if (!g.inScope('lamp')) return g.fail("You can't reach what you want to refill.")
       if (g.state.flaskEmpty) return g.fail('The oil flask is empty.')
       if (g.state.lampOil === 20) return g.fail('The brass lamp is already full.')
@@ -430,10 +430,10 @@ export default defineGame({
     g.action(
       'listen|listen to|listen for',
       () => {
-        if (g.room === 'ledge') {
+        if (g.locationId === 'ledge') {
           return g.ok('The drip has a booming echo. Try calling out from the ledge.')
         }
-        if (g.room === 'vault') {
+        if (g.locationId === 'vault') {
           return g.ok('The slab hums underfoot. A faint echo comes from the ledge.')
         }
         if (g.here('stonewings')) {
@@ -441,9 +441,9 @@ export default defineGame({
             'The wings rustle between drips. For a heartbeat each booming drop drowns out your steps.'
           )
         }
-        if (g.room === 'roost') return g.ok('The rustling has moved south. Only the drip remains.')
+        if (g.locationId === 'roost') return g.ok('The rustling has moved south. Only the drip remains.')
         return g.ok(
-          g.room === 'pool'
+          g.locationId === 'pool'
             ? 'Even your breathing echoes across the pool.'
             : 'You hear the wind through the roof of the hut.'
         )
@@ -492,7 +492,7 @@ export default defineGame({
         }
 
         g.state.sunstoneReleased = true
-        // g.place moves an object to a new location, even in another room.
+        // g.place moves an object to a different location.
         g.place('stonewings', 'roost')
         return g.ok(
           'The slab answers in tune. The iron claws fold away and the sunstone shines free. ' +
@@ -555,9 +555,9 @@ export default defineGame({
         if (g.state.shaftOpen) return g.fail('The shaft is already open.')
 
         g.state.shaftOpen = true
-        // g.rooms gives access to every room by ID. Reveal the ladder at both ends.
+        // g.locations gives access to every location by ID. Reveal the ladder at both ends.
         for (const id of ['hut', 'vault']) {
-          g.rooms[id].exits!.find(exit => exit.to === (id === 'hut' ? 'vault' : 'hut'))!.hidden = false
+          g.locations[id].exits!.find(exit => exit.destinationId === (id === 'hut' ? 'vault' : 'hut'))!.hidden = false
         }
         return g.ok(
           'The lever drops. Bars lift at both ends of the shaft, exposing a ladder up to the hut.'

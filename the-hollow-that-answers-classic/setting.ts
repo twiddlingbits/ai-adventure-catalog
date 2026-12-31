@@ -25,7 +25,7 @@ export default {
   help: "Try LIGHT, EXTINGUISH, FILL, POUR, READ, HOLD, LISTEN, CALL, THROW, TAP, PULL or SIGN. Name both objects when using one with another. WAIT lets a moment pass.",
   parser: { threeLetters:true, twoWords:false },
   start: "hut",
-  rooms: [
+  locations: [
     {
       id: "hut",
       name: "Survey hut",
@@ -33,14 +33,14 @@ export default {
       exits: [
         {
           id: "east",
-          to: "ledge",
-          name: "East through the tunnel",
+          destinationId: "ledge",
+          label: "East through the tunnel",
           aliases: ["east", "e", "tunnel", "path", "through the tunnel", "through tunnel"]
         },
         {
           id: "down",
-          to: "vault",
-          name: "Down the shaft",
+          destinationId: "vault",
+          label: "Down the shaft",
           aliases: ["down", "d", "shaft", "descend", "climb down the shaft", "ladder", "down the ladder", "climb down", "climb down ladder", "climb down the ladder", "climb down shaft"],
           hidden: true
         }
@@ -53,14 +53,14 @@ export default {
       exits: [
         {
           id: "west",
-          to: "hut",
-          name: "West through the tunnel to the hut",
+          destinationId: "hut",
+          label: "West through the tunnel to the hut",
           aliases: ["west", "w", "hut", "tunnel", "back", "through the tunnel", "through tunnel"]
         },
         {
           id: "east",
-          to: "roost",
-          name: "East through the low passage",
+          destinationId: "roost",
+          label: "East through the low passage",
           aliases: ["east", "e", "passage", "low passage", "through the low passage"]
         }
       ]
@@ -72,20 +72,20 @@ export default {
       exits: [
         {
           id: "west",
-          to: "ledge",
-          name: "West to the ledge",
+          destinationId: "ledge",
+          label: "West to the ledge",
           aliases: ["west", "w", "ledge"]
         },
         {
           id: "east",
-          to: "vault",
-          name: "East to the vault",
+          destinationId: "vault",
+          label: "East to the vault",
           aliases: ["east", "e", "vault"]
         },
         {
           id: "south",
-          to: "pool",
-          name: "South to the pool",
+          destinationId: "pool",
+          label: "South to the pool",
           aliases: ["south", "s", "pool", "fossil pool", "tunnel", "pool tunnel", "through the tunnel", "through tunnel", "through the pool tunnel", "through pool tunnel", "into the tunnel", "into tunnel", "into the pool tunnel", "into pool tunnel", "down the tunnel", "down the pool tunnel"]
         }
       ]
@@ -97,8 +97,8 @@ export default {
       exits: [
         {
           id: "north",
-          to: "roost",
-          name: "North to the roost",
+          destinationId: "roost",
+          label: "North to the roost",
           aliases: ["north", "n", "roost", "back", "back north", "tunnel", "pool tunnel", "through the tunnel", "through tunnel", "through the pool tunnel", "through pool tunnel", "into the tunnel", "into tunnel", "into the pool tunnel", "into pool tunnel", "down the tunnel", "down the pool tunnel"]
         }
       ]
@@ -110,14 +110,14 @@ export default {
       exits: [
         {
           id: "west",
-          to: "roost",
-          name: "West to the roost",
+          destinationId: "roost",
+          label: "West to the roost",
           aliases: ["west", "w", "back", "roost"]
         },
         {
           id: "up",
-          to: "hut",
-          name: "Up the shaft",
+          destinationId: "hut",
+          label: "Up the shaft",
           aliases: ["up", "u", "shaft", "climb", "climb shaft", "climb the shaft", "ascend", "ladder", "up the ladder", "climb up", "climb up ladder", "climb up the ladder", "climb the ladder", "climb ladder", "climb up shaft", "climb up the shaft"],
           hidden: true
         }
