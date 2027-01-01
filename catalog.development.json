@@ -39,44 +39,44 @@
         },
         {
           "github": "twiddlingbits/aw-youth-adventures",
-          "release": "v0.1.0-local.4",
-          "asset": "aw-youth-adventures-0.1.0-local.4.tgz",
-          "sha256": "5a2479a98543dacb7e3b606724811377fad6d511cbec14bea2a9b27a2326f8b8",
+          "release": "v0.1.0-local.5",
+          "asset": "aw-youth-adventures-0.1.0-local.5.tgz",
+          "sha256": "cf78067026b4b6af5b0ff773a2ddb249cd96e11cbab8647d602549339b7e1975",
           "game": "germany-1942"
         },
         {
           "github": "twiddlingbits/aw-youth-adventures",
-          "release": "v0.1.0-local.4",
-          "asset": "aw-youth-adventures-0.1.0-local.4.tgz",
-          "sha256": "5a2479a98543dacb7e3b606724811377fad6d511cbec14bea2a9b27a2326f8b8",
+          "release": "v0.1.0-local.5",
+          "asset": "aw-youth-adventures-0.1.0-local.5.tgz",
+          "sha256": "cf78067026b4b6af5b0ff773a2ddb249cd96e11cbab8647d602549339b7e1975",
           "game": "ruins-at-times-edge"
         },
         {
           "github": "twiddlingbits/aw-youth-adventures",
-          "release": "v0.1.0-local.4",
-          "asset": "aw-youth-adventures-0.1.0-local.4.tgz",
-          "sha256": "5a2479a98543dacb7e3b606724811377fad6d511cbec14bea2a9b27a2326f8b8",
+          "release": "v0.1.0-local.5",
+          "asset": "aw-youth-adventures-0.1.0-local.5.tgz",
+          "sha256": "cf78067026b4b6af5b0ff773a2ddb249cd96e11cbab8647d602549339b7e1975",
           "game": "space-hunt"
         },
         {
           "github": "twiddlingbits/aw-youth-adventures",
-          "release": "v0.1.0-local.4",
-          "asset": "aw-youth-adventures-0.1.0-local.4.tgz",
-          "sha256": "5a2479a98543dacb7e3b606724811377fad6d511cbec14bea2a9b27a2326f8b8",
+          "release": "v0.1.0-local.5",
+          "asset": "aw-youth-adventures-0.1.0-local.5.tgz",
+          "sha256": "cf78067026b4b6af5b0ff773a2ddb249cd96e11cbab8647d602549339b7e1975",
           "game": "quest-for-fire"
         },
         {
           "github": "twiddlingbits/classic-adventure-collection",
-          "release": "colossal-cave-1977-v0.1.0-experimental.1",
-          "asset": "colossal-cave-1977-0.1.0-experimental.1.tgz",
-          "sha256": "93dba362f3540437e38c664a92047571d948160cafb54b71a766c0b0073444c3",
+          "release": "colossal-cave-1977-v0.1.0-experimental.2",
+          "asset": "colossal-cave-1977-0.1.0-experimental.2.tgz",
+          "sha256": "f1ce41810862a9290d7bb07cb69fde2978447a929f93ac154f743dfaba20eafd",
           "game": "march-11"
         },
         {
           "github": "twiddlingbits/classic-adventure-collection",
-          "release": "colossal-cave-1977-v0.1.0-experimental.1",
-          "asset": "colossal-cave-1977-0.1.0-experimental.1.tgz",
-          "sha256": "93dba362f3540437e38c664a92047571d948160cafb54b71a766c0b0073444c3",
+          "release": "colossal-cave-1977-v0.1.0-experimental.2",
+          "asset": "colossal-cave-1977-0.1.0-experimental.2.tgz",
+          "sha256": "f1ce41810862a9290d7bb07cb69fde2978447a929f93ac154f743dfaba20eafd",
           "game": "march-31"
         }
       ]
