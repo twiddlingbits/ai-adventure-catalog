@@ -1,0 +1,28 @@
+# Validate the staged Lantern Games package
+
+This local migration check compares a reviewed publisher checkout with the contents of its extracted package before it is handed to a host. The existing four-folder submission pipeline remains active until cutover. Run the validator from this trusted checkout. Never install or import a submitted game for this check.
+
+```powershell
+node --test tests/publisher.test.mjs
+node scripts/validate-publisher.mjs C:/lantern-games
+node scripts/validate-publisher.mjs C:/lantern-games ../uai-site-resolution/.build/publisher-f0963cda/package
+```
+
+Supply a previously verified extraction of the package as the final argument. The directory contains `package.json`. The validator reads the package’s `uai.listings` map. Selectors, folders and public game IDs have separate purposes. Each combination of game ID and edition must be unique.
+
+Each listing supplies `id`, `edition`, `title`, `entry`, `engine`, `requires`, `description`, `difficulty` and `duration`. The adjacent `cover.webp` is required. Compare title and ID to the JSON document or Markdown front matter. For these four editions only, the supported inputs are `adventure.cak.json` with no required service and `module.aak.md` with the AI service. A source-only `game.cak.ts` and `setting.ts` may accompany the reviewed Classic rules. No TypeScript or test files belong in the playable package.
+
+The check enforces manifest membership for images, video, narration and effects. It verifies file headers and compares SHA-256 digests for every launch file against the reviewed source. The two sets must agree even if an entire optional resource directory was omitted from the package. Cover and media header checks do not prove files render correctly. Run kit content validation and gameplay tests separately. The source checkout remains the review boundary for story content, rights and authoring alternatives.
+
+## Local evidence
+
+For the `lantern-games-0.1.0-preview.0.tgz` candidate with SHA-256 `f0963cda26c19c1ae73df77d0903386e71354a987495ac3dbda6f1a6ec81bfbb`, all 192 launch files matched. The four counts include listings, entries, covers and companion resources. The root package manifest and two license files account for the other three files in the archive.
+
+| Package selector | Public ID and edition | Files |
+| --- | --- | ---: |
+| the-dragons-small-lair-thinking | dragon/thinking | 61 |
+| telling-the-bees-thinking | bees/thinking | 60 |
+| the-hollow-that-answers-thinking | the-hollow-that-answers/thinking | 68 |
+| the-hollow-that-answers-classic | the-hollow-that-answers/classic | 3 |
+
+The six [negative and positive checks](../tests/publisher.test.mjs) include missing assets, replaced media, stale entry names, duplicate identity, stale IDs, leaked private fields and executable files. The [validator](../scripts/validate-publisher.mjs) has only Node built-in dependencies.
