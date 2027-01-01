@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "shelves": [
+    {
+      "id": "thinking",
+      "games": [
+        {
+          "github": "twiddlingbits/lantern-games",
+          "release": "v0.1.0-preview.1",
+          "asset": "lantern-games-0.1.0-preview.1.tgz",
+          "sha256": "6475ecbaaa5591a47ecb17bfb0c59dd6938d1cf19e19c658276aa2cd4539ebd6",
+          "game": "the-dragons-small-lair-thinking"
+        },
+        {
+          "github": "twiddlingbits/lantern-games",
+          "release": "v0.1.0-preview.1",
+          "asset": "lantern-games-0.1.0-preview.1.tgz",
+          "sha256": "6475ecbaaa5591a47ecb17bfb0c59dd6938d1cf19e19c658276aa2cd4539ebd6",
+          "game": "telling-the-bees-thinking"
+        },
+        {
+          "github": "twiddlingbits/lantern-games",
+          "release": "v0.1.0-preview.1",
+          "asset": "lantern-games-0.1.0-preview.1.tgz",
+          "sha256": "6475ecbaaa5591a47ecb17bfb0c59dd6938d1cf19e19c658276aa2cd4539ebd6",
+          "game": "the-hollow-that-answers-thinking"
+        }
+      ]
+    },
+    {
+      "id": "classic",
+      "games": [
+        {
+          "github": "twiddlingbits/lantern-games",
+          "release": "v0.1.0-preview.1",
+          "asset": "lantern-games-0.1.0-preview.1.tgz",
+          "sha256": "6475ecbaaa5591a47ecb17bfb0c59dd6938d1cf19e19c658276aa2cd4539ebd6",
+          "game": "the-hollow-that-answers-classic"
+        },
+        {
+          "github": "twiddlingbits/aw-youth-adventures",
+          "release": "v0.1.0-local",
+          "asset": "aw-youth-adventures-0.1.0-local.tgz",
+          "sha256": "28aba64de6799b1a53812f949d4ee8ce83f53373a684ad169edff01163915457",
+          "game": "germany-1942"
+        },
+        {
+          "github": "twiddlingbits/aw-youth-adventures",
+          "release": "v0.1.0-local",
+          "asset": "aw-youth-adventures-0.1.0-local.tgz",
+          "sha256": "28aba64de6799b1a53812f949d4ee8ce83f53373a684ad169edff01163915457",
+          "game": "ruins-at-times-edge"
+        },
+        {
+          "github": "twiddlingbits/aw-youth-adventures",
+          "release": "v0.1.0-local",
+          "asset": "aw-youth-adventures-0.1.0-local.tgz",
+          "sha256": "28aba64de6799b1a53812f949d4ee8ce83f53373a684ad169edff01163915457",
+          "game": "space-hunt"
+        },
+        {
+          "github": "twiddlingbits/aw-youth-adventures",
+          "release": "v0.1.0-local",
+          "asset": "aw-youth-adventures-0.1.0-local.tgz",
+          "sha256": "28aba64de6799b1a53812f949d4ee8ce83f53373a684ad169edff01163915457",
+          "game": "quest-for-fire"
+        },
+        {
+          "github": "twiddlingbits/classic-adventure-collection",
+          "release": "colossal-cave-1977-v0.1.0-experimental.0",
+          "asset": "colossal-cave-1977-0.1.0-experimental.0.tgz",
+          "sha256": "57da8d113df1ba41d38615f81a1e2adee2f43a613959d93266b0e9af7f749a1d",
+          "game": "march-11"
+        },
+        {
+          "github": "twiddlingbits/classic-adventure-collection",
+          "release": "colossal-cave-1977-v0.1.0-experimental.0",
+          "asset": "colossal-cave-1977-0.1.0-experimental.0.tgz",
+          "sha256": "57da8d113df1ba41d38615f81a1e2adee2f43a613959d93266b0e9af7f749a1d",
+          "game": "march-31"
+        }
+      ]
+    }
+  ]
+}
