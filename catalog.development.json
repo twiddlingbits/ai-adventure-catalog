@@ -67,17 +67,17 @@
         },
         {
           "github": "twiddlingbits/classic-adventure-collection",
-          "release": "colossal-cave-1977-v0.1.0-experimental.2",
-          "asset": "colossal-cave-1977-0.1.0-experimental.2.tgz",
-          "sha256": "f1ce41810862a9290d7bb07cb69fde2978447a929f93ac154f743dfaba20eafd",
-          "game": "march-11"
+          "release": "colossal-cave-1977-v0.1.0-experimental.3",
+          "asset": "colossal-cave-1977-0.1.0-experimental.3.tgz",
+          "sha256": "7d2f5259ebca2e9ff5c7b7f2d44dedbc5df0920883de6bf5de6a29838981c09b",
+          "game": "march-31"
         },
         {
           "github": "twiddlingbits/classic-adventure-collection",
-          "release": "colossal-cave-1977-v0.1.0-experimental.2",
-          "asset": "colossal-cave-1977-0.1.0-experimental.2.tgz",
-          "sha256": "f1ce41810862a9290d7bb07cb69fde2978447a929f93ac154f743dfaba20eafd",
-          "game": "march-31"
+          "release": "colossal-cave-1977-v0.1.0-experimental.3",
+          "asset": "colossal-cave-1977-0.1.0-experimental.3.tgz",
+          "sha256": "7d2f5259ebca2e9ff5c7b7f2d44dedbc5df0920883de6bf5de6a29838981c09b",
+          "game": "woods-350"
         }
       ]
     }
