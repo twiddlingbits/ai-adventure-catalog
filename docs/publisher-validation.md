@@ -5,7 +5,7 @@ This local migration check compares a reviewed publisher checkout with the conte
 ```powershell
 node --test tests/publisher.test.mjs
 node scripts/validate-publisher.mjs C:/lantern-games
-node scripts/validate-publisher.mjs C:/lantern-games C:/universal-adventure-interface/.local/publisher-8cd324cd/package
+node scripts/validate-publisher.mjs C:/lantern-games C:/universal-adventure-interface/.local/publisher-6475ecba/package
 ```
 
 Supply a previously verified extraction of the package as the final argument. The directory contains `package.json`. The validator reads the package’s `uai.listings` map. Selectors, folders and public game IDs have separate purposes. Each combination of game ID and edition must be unique.
@@ -16,7 +16,7 @@ The check enforces manifest membership for images, video, narration and effects.
 
 ## Local evidence
 
-For the `lantern-games-0.1.0-preview.0.tgz` candidate with SHA-256 `f0963cda26c19c1ae73df77d0903386e71354a987495ac3dbda6f1a6ec81bfbb`, all 192 launch files matched. The four counts include listings, entries, covers and companion resources. The root package manifest and two license files account for the other three files in the archive.
+The final local `lantern-games-0.1.0-preview.1.tgz` candidate from `9cfaf44948eaf1fd21b7a05815d74f748aceaee7` has SHA-256 `6475ecbaaa5591a47ecb17bfb0c59dd6938d1cf19e19c658276aa2cd4539ebd6`. All 192 launch files matched the clean checkout. Only the root `LICENSE` line endings changed from the earlier `8cd324cd` archive. The four counts include listings, entries, covers and companion resources. The root package manifest and two license files account for the other three files in the archive.
 
 | Package selector | Public ID and edition | Files |
 | --- | --- | ---: |
