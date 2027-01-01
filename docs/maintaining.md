@@ -1,4 +1,4 @@
-# Maintain the Take a Lantern Catalog
+# Maintain the UAI Adventure Catalog
 
 Authors follow the [submission checklist](contributing.md). We review their game and prepare it for publication.
 

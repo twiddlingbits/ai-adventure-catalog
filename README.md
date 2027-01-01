@@ -1,4 +1,4 @@
-# Take a Lantern Catalog
+# UAI Adventure Catalog
 
 This repository contains the complete games published on [Take a Lantern](https://www.takealantern.com/). Each game folder holds its playable source, listing, cover and any media and tests.
 
