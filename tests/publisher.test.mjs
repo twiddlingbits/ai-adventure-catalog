@@ -6,7 +6,7 @@ import {mkdirSync,writeFileSync,readFileSync,rmSync,mkdtempSync,renameSync} from
 import {validatePublisher,comparePublisher} from '../scripts/validate-publisher.mjs'
 const root=new URL('../',import.meta.url)
 const listing={id:'example',edition:'thinking',engine:'ai-adventure-kit/engine',entry:'module.aak.md',
-  requires:['ai'],title:'Example',description:'A short story.',difficulty:'Easy',duration:'15 min'}
+  requires:['ai'],title:'Example',updated:'1983',description:'A short story.',difficulty:'Easy',duration:'15 min'}
 function fixture(t){
   const dir=mkdtempSync(join(tmpdir(),'publisher-check-'))
   t.after(()=>rmSync(dir,{recursive:true,force:true}))
@@ -81,4 +81,16 @@ test('extra root code and replaced media cannot pass an unchanged review',t=>{
   pack.put('images/room.webp',readFileSync(join(src.game,'cover.webp')))
   pack.put('../secret.ts','unexpected')
   assert.throws(()=>comparePublisher(src.dir,pack.dir),/Unexpected top-level/)
+})
+
+test('public listings require a real source date and retain its precision',t=>{
+  const {dir,put}=fixture(t)
+  for(const updated of ['0001','1983-08','2000-02-29','9999-12-31']){
+    put('listing.json',{...listing,updated})
+    assert.equal(validatePublisher(dir)[0].listing.updated,updated)
+  }
+  for(const updated of [undefined,1983,null,'0000','1983-00','1983-13','1983-8','1900-02-29','1983-04-31','2024-01-01T00:00Z']){
+    put('listing.json',{...listing,updated})
+    assert.throws(()=>validatePublisher(dir),/updated/)
+  }
 })

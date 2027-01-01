@@ -5,12 +5,12 @@ This local migration check compares a reviewed publisher checkout with the conte
 ```powershell
 node --test tests/publisher.test.mjs
 node scripts/validate-publisher.mjs C:/lantern-games
-node scripts/validate-publisher.mjs C:/lantern-games ../uai-site-resolution/.build/publisher-f0963cda/package
+node scripts/validate-publisher.mjs C:/lantern-games C:/universal-adventure-interface/.local/publisher-8cd324cd/package
 ```
 
 Supply a previously verified extraction of the package as the final argument. The directory contains `package.json`. The validator reads the package’s `uai.listings` map. Selectors, folders and public game IDs have separate purposes. Each combination of game ID and edition must be unique.
 
-Each listing supplies `id`, `edition`, `title`, `entry`, `engine`, `requires`, `description`, `difficulty` and `duration`. The adjacent `cover.webp` is required. Compare title and ID to the JSON document or Markdown front matter. For these four editions only, the supported inputs are `adventure.cak.json` with no required service and `module.aak.md` with the AI service. A source-only `game.cak.ts` and `setting.ts` may accompany the reviewed Classic rules. No TypeScript or test files belong in the playable package.
+Each listing supplies `id`, `edition`, `title`, `entry`, `engine`, `requires`, `description`, `difficulty`, `duration` and `updated`. The adjacent `cover.webp` is required. Compare title and ID to the JSON document or Markdown front matter. For these four editions only, the supported inputs are `adventure.cak.json` with no required service and `module.aak.md` with the AI service. A source-only `game.cak.ts` and `setting.ts` may accompany the reviewed Classic rules. No TypeScript or test files belong in the playable package.
 
 The check enforces manifest membership for images, video, narration and effects. It verifies file headers and compares SHA-256 digests for every launch file against the reviewed source. The two sets must agree even if an entire optional resource directory was omitted from the package. Cover and media header checks do not prove files render correctly. Run kit content validation and gameplay tests separately. The source checkout remains the review boundary for story content, rights and authoring alternatives.
 
@@ -26,3 +26,7 @@ For the `lantern-games-0.1.0-preview.0.tgz` candidate with SHA-256 `f0963cda26c1
 | the-hollow-that-answers-classic | the-hollow-that-answers/classic | 3 |
 
 The six [negative and positive checks](../tests/publisher.test.mjs) include missing assets, replaced media, stale entry names, duplicate identity, stale IDs, leaked private fields and executable files. The [validator](../scripts/validate-publisher.mjs) has only Node built-in dependencies.
+
+## Dating an edition
+
+Require `updated` in a published listing. Record the last change to the playable source, including story, rules, puzzles and in-game media. Change the date in the same submission and review it against the source diff. Use a real calendar date such as `"2026-12-27"`. For historical material preserve the known precision, for example `"1983"` or `"1983-08"`. Dates stay strings. Packaging, a directory move, cover or catalog copy edits, and engine-only work leave it alone. Verify each edition independently. Validation checks the calendar. Reviewers check what changed.

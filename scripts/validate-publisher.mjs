@@ -28,7 +28,13 @@ function mediaHeader(bytes,filename){
     :ext==='mp3'&&bytes.length>4&&(bytes.toString('ascii',0,3)==='ID3'||(bytes.readUInt16BE(0)&0xffe0)===0xffe0)
   check(valid,'Invalid media header: '+filename)
 }
-const fields=['id','edition','title','entry','engine','requires','description','difficulty','duration'].sort()
+function validUpdated(value) {
+  if (typeof value !== 'string' || !/^(?!0000)\d{4}(?:-\d{2}(?:-\d{2})?)?$/.test(value)) return false
+  const day = value + '0000-01-01'.slice(value.length)
+  const date = new Date(day + 'T00:00:00Z')
+  return Number.isFinite(date.getTime()) && date.toISOString().startsWith(day)
+}
+const fields=['id','edition','title','entry','engine','requires','description','difficulty','duration','updated'].sort()
 function validateEdition(root,selector,relative,packed,budget){
   const segments=relative.replace(/^\.\//,'').split('/')
   check(segments.pop()==='listing.json'&&segments.length>0&&segments.every(s=>slug.test(s)),
@@ -48,7 +54,8 @@ function validateEdition(root,selector,relative,packed,budget){
   }
   check(names.includes('listing.json'),'Missing listing.json')
   const listing=JSON.parse(text(read('listing.json')))
-  check(isDeepStrictEqual(Object.keys(listing).sort(),fields),'Expected nine listing fields')
+  check(isDeepStrictEqual(Object.keys(listing).sort(),fields),'Expected ten listing fields including updated')
+  check(validUpdated(listing.updated),'Invalid listing date: updated')
   const {id,title,edition,engine,entry,requires,difficulty,duration,description}=listing
   check([id,edition].every(s=>typeof s==='string'&&slug.test(s))&&[title,description,duration].every(plain)
     &&duration.length<=40&&['Easy','Moderate','Hard','Expert'].includes(difficulty),'Invalid public metadata')
