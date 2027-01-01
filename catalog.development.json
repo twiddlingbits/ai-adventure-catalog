@@ -39,30 +39,30 @@
         },
         {
           "github": "twiddlingbits/aw-youth-adventures",
-          "release": "v0.1.0-local",
-          "asset": "aw-youth-adventures-0.1.0-local.tgz",
-          "sha256": "28aba64de6799b1a53812f949d4ee8ce83f53373a684ad169edff01163915457",
+          "release": "v0.1.0-local.1",
+          "asset": "aw-youth-adventures-0.1.0-local.1.tgz",
+          "sha256": "5296d16c59c3323d0d8771b992c4896149ba655a12437ee7deabf924e225babd",
           "game": "germany-1942"
         },
         {
           "github": "twiddlingbits/aw-youth-adventures",
-          "release": "v0.1.0-local",
-          "asset": "aw-youth-adventures-0.1.0-local.tgz",
-          "sha256": "28aba64de6799b1a53812f949d4ee8ce83f53373a684ad169edff01163915457",
+          "release": "v0.1.0-local.1",
+          "asset": "aw-youth-adventures-0.1.0-local.1.tgz",
+          "sha256": "5296d16c59c3323d0d8771b992c4896149ba655a12437ee7deabf924e225babd",
           "game": "ruins-at-times-edge"
         },
         {
           "github": "twiddlingbits/aw-youth-adventures",
-          "release": "v0.1.0-local",
-          "asset": "aw-youth-adventures-0.1.0-local.tgz",
-          "sha256": "28aba64de6799b1a53812f949d4ee8ce83f53373a684ad169edff01163915457",
+          "release": "v0.1.0-local.1",
+          "asset": "aw-youth-adventures-0.1.0-local.1.tgz",
+          "sha256": "5296d16c59c3323d0d8771b992c4896149ba655a12437ee7deabf924e225babd",
           "game": "space-hunt"
         },
         {
           "github": "twiddlingbits/aw-youth-adventures",
-          "release": "v0.1.0-local",
-          "asset": "aw-youth-adventures-0.1.0-local.tgz",
-          "sha256": "28aba64de6799b1a53812f949d4ee8ce83f53373a684ad169edff01163915457",
+          "release": "v0.1.0-local.1",
+          "asset": "aw-youth-adventures-0.1.0-local.1.tgz",
+          "sha256": "5296d16c59c3323d0d8771b992c4896149ba655a12437ee7deabf924e225babd",
           "game": "quest-for-fire"
         },
         {
