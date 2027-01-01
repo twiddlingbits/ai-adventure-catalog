@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "shelves": [
+    {"id":"thinking","games":[
+      {"package":"lantern-games","game":"the-dragons-small-lair-thinking"},
+      {"package":"lantern-games","game":"telling-the-bees-thinking"},
+      {"package":"lantern-games","game":"the-hollow-that-answers-thinking"}
+    ]},
+    {"id":"classic","games":[
+      {"package":"lantern-games","game":"the-hollow-that-answers-classic"},
+      {"package":"aw-youth-adventures","game":"germany-1942"},
+      {"package":"aw-youth-adventures","game":"ruins-at-times-edge"},
+      {"package":"aw-youth-adventures","game":"space-hunt"},
+      {"package":"aw-youth-adventures","game":"quest-for-fire"},
+      {"package":"colossal-cave-1977","game":"march-11"},
+      {"package":"colossal-cave-1977","game":"march-31"}
+    ]}
+  ]
+}

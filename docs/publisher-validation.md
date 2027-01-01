@@ -30,3 +30,11 @@ The six [negative and positive checks](../tests/publisher.test.mjs) include miss
 ## Dating an edition
 
 Require `updated` in a published listing. Record the last change to the playable source, including story, rules, puzzles and in-game media. Change the date in the same submission and review it against the source diff. Use a real calendar date such as `"2026-12-27"`. For historical material preserve the known precision, for example `"1983"` or `"1983-08"`. Dates stay strings. Packaging, a directory move, cover or catalog copy edits, and engine-only work leave it alone. Verify each edition independently. Validation checks the calendar. Reviewers check what changed.
+
+## Local Take a Lantern catalog
+
+[The local catalog](../catalog.local.json) lists ten editions on two shelves. Each pointer names a reviewed package and a selector in its `uai.listings`. The package name identifies the local installation. It does not imply that the publisher distributes the game on npm. The publisher supplies the listing, edition ID and game files. The host supplies the approved engine installation and controls where it runs.
+
+The isolated `codex/tal-uai-player` site reads this file on the next request and validates the complete replacement. To check an edit without changing the shared preview, use a disposable copy as `TAL_CATALOG` and select another port. Remove one pointer or reorder entries. Confirm the menu changes without a new build and a duplicate or unknown entry leaves the previous list intact. Never include a source folder, secret, script or engine approval here.
+
+This file exercises selection from already installed candidates. Keep the publication catalog and workflows unchanged until reviewed GitHub revisions, private release assets, integrity checks and durable rollback are available.
