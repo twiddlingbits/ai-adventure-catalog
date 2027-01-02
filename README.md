@@ -1,6 +1,6 @@
 # Universal Adventure Catalog
 
-The Universal Adventure Catalog is the authoritative list of publicly available games that use the Universal Adventure Interface (UAI). You can browse games ranging from a 1970s classic like *Colossal Cave Adventure* to an illustrated RPG run by an AI Game Master.
+The Universal Adventure Catalog is the authoritative list of publicly available games that use the [Universal Adventure Interface (UAI)](https://github.com/twiddlingbits/universal-adventure-interface). You can browse games ranging from a 1970s classic like *Colossal Cave Adventure* to an illustrated RPG run by an AI Game Master.
 
 With UAI, you can publish an adventure once and make it playable in a browser, a terminal, or someone else’s app.
 
@@ -13,7 +13,7 @@ With UAI, you can publish an adventure once and make it playable in a browser, a
 | Game authors and publishers | Create and test games. Keep the game files, artwork and audio in their own repositories and publish releases. |
 | [Classic Adventure Kit](https://github.com/twiddlingbits/classic-adventure-kit) and [AI Adventure Kit](https://github.com/twiddlingbits/ai-adventure-kit) | Provide the game engines and tools for writing, testing and validating adventures. |
 | Universal Adventure Catalog | Lists reviewed games from any publisher and links each edition to a specific release. |
-| Universal Adventure Interface | Defines how a host app and a game engine work together. Its terminal and browser players can load and run compatible games. |
+| [Universal Adventure Interface](https://github.com/twiddlingbits/universal-adventure-interface) | Defines how a host app and a game engine work together. Its terminal and browser players can load and run compatible games. |
 | [Take a Lantern](https://www.takealantern.com/) | Publishes games from the Universal Adventure Catalog. Maintains a list of trusted game engines. |
 
 ## Where games are published
@@ -80,7 +80,9 @@ Copy the package record from the publisher’s `dist/release-review.json` under 
 
 ## Publish a game
 
-Use Node.js 24 or later. Install UAI with `npm install --save-dev universal-adventure-interface` and install the kit your game uses. You can publish your game on GitHub without an npm account.
+To publish a game, create a package containing your adventure, its listing and any supporting media. Attach the package to a public GitHub Release, then [submit it to the Universal Adventure Catalog](#submit-an-adventure).
+
+You can publish multiple games in a single package.
 
 ### Game listings
 
@@ -108,6 +110,8 @@ Place `cover.webp` beside each Classic or Thinking listing. Historical editions 
 Credit the artist and source, document permissions and edits, and suggest short alt text in your submission. Identify generated artwork and keep the [prompt history](https://github.com/twiddlingbits/ai-adventure-kit/blob/main/authoring/ILLUSTRATIONS.md#keep-a-prompt-history) with the source.
 
 ### Prepare the package
+
+Use Node.js 24 or later and install any kit your game uses. To add the `uai release` command to your project, run `npm install --save-dev universal-adventure-interface` in your game repository or install a locally built UAI archive.
 
 Adapt this Classic example in your `package.json`. Supply your own game, tests and repository. Add `dist/` to `.gitignore`.
 
