@@ -8,16 +8,16 @@
       "sha256": "6475ecbaaa5591a47ecb17bfb0c59dd6938d1cf19e19c658276aa2cd4539ebd6"
     },
     "aw-youth-adventures": {
-      "github": "twiddlingbits/aw-youth-adventures",
-      "release": "v0.1.0-local.10",
-      "asset": "aw-youth-adventures-0.1.0-local.10.tgz",
-      "sha256": "4d344f6993b7e73cbd65962cb3eef506b4299e0024f78e51e9fdddbf13acca52"
+      "github": "twiddlingbits/aw-adv-dist",
+      "release": "v0.1.0-local.14",
+      "asset": "aw-youth-adventures-0.1.0-local.14.tgz",
+      "sha256": "e3bf25352d75c3b0af1c0b6548acd888256eaf4424f0e6965183ecd0c6ad2b50"
     },
     "colossal-cave-1977": {
       "github": "twiddlingbits/classic-adventure-collection",
-      "release": "colossal-cave-1977-v0.1.0-experimental.6",
-      "asset": "colossal-cave-1977-0.1.0-experimental.6.tgz",
-      "sha256": "6d537b3e9fdfe3843f485f1257d3b21210fc814b42bcb2c8656dd5aea2a57993"
+      "release": "colossal-cave-1977-v0.1.0-experimental.7",
+      "asset": "colossal-cave-1977-0.1.0-experimental.7.tgz",
+      "sha256": "781b242a68d244f0cac57ef644bc2ed957bc81d0b8062db28f5450f5820b163c"
     }
   },
   "shelves": [

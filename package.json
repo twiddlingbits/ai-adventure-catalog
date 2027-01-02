@@ -8,7 +8,7 @@
   "scripts": {
     "validate": "node scripts/validate.mjs",
     "validate:publisher": "node scripts/validate-publisher.mjs",
-    "test": "node --test tests/validate.test.mjs tests/publisher.test.mjs && node scripts/validate.mjs"
+    "test": "node --test tests/validate.test.mjs tests/publisher.test.mjs tests/public-index.test.mjs && node scripts/validate.mjs"
   },
   "dependencies": {
     "ai-adventure-kit": "0.10.0",

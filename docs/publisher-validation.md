@@ -38,3 +38,15 @@ Require `updated` in a published listing. Record the last change to the playable
 The isolated `codex/tal-uai-player` site reads this file on the next request and validates the complete replacement. To check an edit without changing the shared preview, use a disposable copy as `TAL_CATALOG` and select another port. Remove one pointer or reorder entries. Confirm the menu changes without a new build and a duplicate or unknown entry leaves the previous list intact. Never include a source folder, secret, script or engine approval here.
 
 This file exercises selection from already installed candidates. Keep the publication catalog and workflows unchanged until reviewed GitHub revisions, private release assets, integrity checks and durable rollback are available.
+
+## Generate the UAI player index
+
+Keep selection and release pins in [catalog.json](../catalog.json). Generate the public index from those selections and the checked release archives. Never edit a second list of games. From the repository root, with Node 24 and Python 3 installed, run the following command with a new destination file.
+
+```sh
+node scripts/public-index.mjs /path/to/archives /path/to/index.json
+```
+
+The default result includes website links and no downloads. Append the full SHA-256 of each release cleared for public download as a separate argument. Review the package, notices, availability without credentials, engine requirements and links first. A package update requires a fresh decision. Keep web-only packages out of the download list. The generator checks each archive against the catalog digest and reads only package and listing JSON without extracting files or executing game code. It publishes only the selected metadata and approved download records.
+
+Check the staged result with the matching UAI CLI and a fresh install. Verify the website paths before promoting the generated `index.json` to the catalog repository root. A new catalog revision, publication of the index and a website deployment are separate actions. Do not check archive caches, private manifests, access tokens or unpublished game files into this repository.
