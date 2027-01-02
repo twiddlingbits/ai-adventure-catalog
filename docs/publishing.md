@@ -64,4 +64,4 @@ After final approval, check the target commit, tag, attachments and notes on Git
 
 - [Kit adventures](https://github.com/twiddlingbits/aw-uai-kit-adventures) package three Thinking editions and a Classic JSON game with their playable media.
 - [Early TRS-80 adventures](https://github.com/twiddlingbits/uai-ports-aw-early-adventures) ship four programs and two engines with Node and browser builds.
-- [Original Adventure Collection](https://github.com/twiddlingbits/original-adventure-collection) builds both Colossal Cave editions from a nested package. The release tag starts with `colossal-cave-1977-v`.
+- [Original Adventure Collection](https://github.com/twiddlingbits/original-adventure-collection) packages both Colossal Cave editions and the Scott Adams adventures together. Each listing selects the Cave or ScottFree engine.

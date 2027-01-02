@@ -21,9 +21,27 @@ test('all listings appear in package and manifest order within each engine categ
   assert.deepEqual(result.shelves.map(s=>s.games.map(g=>g.id)),[['harbor'],['harbor','dock','hill'],[]])
   assert.deepEqual(result.shelves[1].games.map(g=>g.game),['port','dock','port'])
   assert.doesNotMatch(JSON.stringify(result),/private.bin|never copy|\.tgz|sha256|localPackage|"web"|"package"/)
-  for(const engine of ['aw-early-adventures/microadv','aw-early-adventures/quest','colossal-cave-1977/engine'])
+  for(const engine of ['aw-early-adventures/microadv','aw-early-adventures/quest'])
     assert.equal(categoryFor(engine),'original')
   assert.throws(()=>categoryFor('unapproved/engine'),/Unknown engine/)
+})
+
+test('one original adventure package provides independent Cave and ScottFree engines',()=>{
+  const name='original-adventure-collection'
+  const release=pin(name,'c')
+  const source={version:1,packages:{[name]:release}}
+  const games={
+    march:{id:'cave',title:'Cave',edition:'march',updated:'1977',engine:name+'/cave'},
+    port:{id:'harbor',title:'The Harbor',edition:'shareware',updated:'1997',engine:name+'/scott-free'}
+  }
+  const result=publicIndex(source,()=>games,[release.sha256])
+  assert.deepEqual(Object.keys(result.packages),[name])
+  assert.deepEqual(result.shelves[2].games.map(g=>[g.package,g.game,g.engine,g.engineName]),[
+    [name,'march',name+'/cave','Colossal Cave 8086'],
+    [name,'port',name+'/scott-free','ScottFree']
+  ])
+  games.port.engine=name+'/unknown'
+  assert.throws(()=>publicIndex(source,()=>games),/Unknown engine/)
 })
 
 test('a single package update supplies corrections, additions and removals',()=>{

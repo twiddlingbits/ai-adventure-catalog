@@ -22,7 +22,7 @@ One game can have several editions. For example, *The Hollow That Answers* has a
 | --- | --- |
 | [Anthony Wood’s kit adventures](https://github.com/twiddlingbits/aw-uai-kit-adventures) | *The Dragon’s Small Lair*, *Telling the Bees* and both editions of *The Hollow That Answers* |
 | [Anthony Wood’s early adventures](https://github.com/twiddlingbits/uai-ports-aw-early-adventures) | Four TRS-80 games from 1983 |
-| [Original Adventure Collection](https://github.com/twiddlingbits/original-adventure-collection) | Two editions of *Colossal Cave Adventure* |
+| [Original Adventure Collection](https://github.com/twiddlingbits/original-adventure-collection) | Two editions of *Colossal Cave Adventure* and the Scott Adams adventures |
 
 ## Submit an adventure
 
@@ -30,9 +30,34 @@ Anyone can submit a game. **You must attach your game package to a public GitHub
 
 Follow the [publishing guide](docs/publishing.md) to build and attach `<package-name>-<version>.tgz`, then [request a catalog review](docs/contributing.md) with a link to the published release.
 
-## How it works
+## The catalog.json format
 
-[`catalog.json`](catalog.json) lists each game package once. Each package supplies all the games it lists. With `"release": "latest"`, the next daily refresh proposes the author’s newly published release. A maintainer can also pin a package to a specific release.
+[`catalog.json`](catalog.json) lists packages. Each package supplies its own games. Here’s a catalog with one package.
+
+```json
+{
+  "version": 1,
+  "packages": {
+    "original-adventure-collection": {
+      "github": "twiddlingbits/original-adventure-collection",
+      "release": "latest"
+    }
+  }
+}
+```
+
+| Field | Meaning |
+| --- | --- |
+| `version` | The catalog format version. Use `1`. |
+| `packages` | One entry per game package. Each key must match the `name` in that package’s `package.json`. |
+| `github` | The public GitHub repository in `owner/repository` form. |
+| `release` | Use `"latest"` to follow published releases or a specific Git tag to pin one release. |
+| `asset` | For a pin only, the exact filename of the attached `.tgz` archive. |
+| `sha256` | For a pin only, the archive’s SHA-256 checksum as 64 lowercase hexadecimal characters. |
+
+The package name tells the catalog which attachment to look for. In this example, the daily refresh looks for `original-adventure-collection-<version>.tgz`. It proposes the most recently published release with a matching attachment, skipping drafts and prereleases. The same repository can publish other packages under different names. See [how to pin a release](docs/development-releases.md#pin-one-release).
+
+Every entry in the package’s `uai.listings` map points to a `listing.json` file. Each listing names its own engine. For example, the collection uses `original-adventure-collection/cave` for Colossal Cave and `original-adventure-collection/scott-free` for Scott Adams games. Both engines ship in the same archive and run independently.
 
 ### How the catalog finds *The Dragon’s Small Lair*
 

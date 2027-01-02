@@ -5,7 +5,8 @@ const engines = {
   'classic-adventure-kit/engine': ['classic', 'Classic Adventure Kit'],
   'aw-early-adventures/microadv': ['original', 'Micro Adventure'],
   'aw-early-adventures/quest': ['original', 'Quest for Fire'],
-  'colossal-cave-1977/engine': ['original', 'Colossal Cave 8086']
+  'original-adventure-collection/cave': ['original', 'Colossal Cave 8086'],
+  'original-adventure-collection/scott-free': ['original', 'ScottFree']
 }
 
 // Group listings without loading publisher code. Each host decides what it can run.
