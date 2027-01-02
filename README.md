@@ -1,6 +1,6 @@
 # Universal Adventure Catalog
 
-The Universal Adventure Catalog is the **authoritative list** of publicly available games that use the [Universal Adventure Interface (UAI)](https://github.com/twiddlingbits/universal-adventure-interface). You can browse games ranging from a 1970s classic like *Colossal Cave Adventure* to an illustrated RPG run by an AI Game Master.
+The Universal Adventure Catalog is the authoritative list of publicly available games that use the [Universal Adventure Interface (UAI)](https://github.com/twiddlingbits/universal-adventure-interface). You can browse games ranging from a 1970s classic like *Colossal Cave Adventure* to an illustrated RPG run by an AI Game Master.
 
 With UAI, you can publish an adventure once and make it playable in a browser, a terminal, or someone else’s app.
 
