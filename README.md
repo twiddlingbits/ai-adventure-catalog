@@ -4,7 +4,7 @@ The Universal Adventure Catalog is the authoritative list of publicly available 
 
 With UAI, you can publish an adventure once and make it playable in a browser, a terminal, or someone else’s app.
 
-[Play on Take a Lantern](https://www.takealantern.com/) · [View the catalog](catalog.json) · [Publish a game](#publish-a-game) · [Submit an adventure](#submit-an-adventure) · [Catalog format](#the-catalogjson-format) · [Maintenance](#maintain-the-catalog) · [Requirements](REQUIREMENTS.md)
+[Play on Take a Lantern](https://www.takealantern.com/) · [View the catalog](catalog.json) · [Publish a game](#publish-a-game) · [Submit an adventure](#submit-an-adventure) · [Catalog format](#the-catalogjson-format) · [Requirements](REQUIREMENTS.md)
 
 ## Who does what
 
@@ -139,41 +139,20 @@ Under `uaiRelease`, set `packageDir` if the prepared package lives outside the r
 4. Review the tag, commit, attachments and notices on GitHub. Choose **Publish release**. Verify the download and checksum while signed out, then [submit your adventure](#submit-an-adventure). Give each subsequent release a new version.
 
 ## Maintain the catalog
-
 Use Node.js 24 or later and Python 3 in a trusted catalog checkout. Run `node scripts/validate.mjs` and `node --test tests/*.test.mjs`. Check a proposed submission from this checkout with `node scripts/validate.mjs ../candidate`. The catalog reads package data without running publisher code.
 
 ### Check a game package
-
-For Classic and Thinking games, compare the publisher source with a separately verified extraction of the archive.
-
-```sh
-node scripts/validate-publisher.mjs ../your-game ../extracted/package
-```
-
-Omit the last path to check just the source. The validator checks the listing, entry, cover, media references and file hashes. Publishers test playability and fix game issues.
+For Classic and Thinking games, run `node scripts/validate-publisher.mjs ../your-game ../extracted/package` to compare the source with a verified extraction of the archive. Omit the last path to check just the source. The validator checks the listing, entry, cover, media references and file hashes. Publishers test playability and fix game issues.
 
 ### Refresh the catalog
-
-For the initial refresh, choose a new output folder outside the repository.
-
-```sh
-node scripts/refresh.mjs ../refresh
-```
-
-This downloads archives into `../refresh/archives/` and writes two files. `resolved-catalog.json` records exact releases and checksums. `index.json` lets players search without downloading games. It groups editions by engine under Thinking, Classic or Original, preserving package and listing order within each group.
+Run `node scripts/refresh.mjs ../refresh` with a new output folder outside the repository. The command downloads packages to `../refresh/archives/` and writes two files.
+- `resolved-catalog.json` records exact releases and checksums.
+- `index.json` lets players search without downloading games. It groups editions by engine under Thinking, Classic or Original, preserving package and listing order within each group.
 
 ### Generate the UAI player index
-
-The first refresh omits download and website links. To rebuild the index from verified archives, use a new output filename.
-
-```sh
-node scripts/public-index.mjs ../refresh/archives ../refresh/checked-index.json
-```
-
-Append each approved archive’s full SHA-256 to allow downloads of that package. Append `--hosted=dragon/thinking` for a verified website link, using the actual game ID and edition. Hosts independently decide which engines to run.
-
-Check the result with a clean UAI installation. Commit the reviewed index as `index.json` alongside `resolved-catalog.json`. Keep the archives outside Git.
-
-For later updates, run `node scripts/refresh.mjs ../next-refresh --previous=index.json`. A download approval requires the same publisher, package and checksum. Website links carry forward only when the publisher, package, game key, public edition and engine still match.
-
-The [daily workflow](.github/workflows/refresh.yml) needs permission to open pull requests. Review changed listings and approvals before merging. A changed archive requires a new download approval.
+The first refresh omits download and website links. To rebuild the index from verified archives, run `node scripts/public-index.mjs ../refresh/archives ../refresh/checked-index.json` with a new output filename.
+- Append each approved archive’s full SHA-256 to allow downloads. A changed archive requires a new approval.
+- Append `--hosted=dragon/thinking` for a verified website link, using the actual game ID and edition. Hosts independently decide which engines to run.
+- Check the result with a clean UAI installation. Commit the reviewed index as `index.json` alongside `resolved-catalog.json`. Keep the archives outside Git.
+- For later updates, run `node scripts/refresh.mjs ../next-refresh --previous=index.json`. Download approvals require the same publisher, package and checksum. Website links carry forward only when the publisher, package, game key, public edition and engine still match.
+- The [daily workflow](.github/workflows/refresh.yml) needs permission to open pull requests. Review changed listings and approvals before merging.
