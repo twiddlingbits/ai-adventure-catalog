@@ -30,6 +30,12 @@ Anyone can submit a game. [Publish your game](docs/publishing.md) in your own re
 
 ## How it works
 
-[`catalog.json`](catalog.json) groups games into Thinking, Classic and Original adventures. Each entry in `categories` has an ordered list of `editions`. Each edition names a `package` and a `gameKey`. The package identifies a specific release, and the key selects a listing inside it. This lets the catalog include individual editions from a larger collection.
+[`catalog.json`](catalog.json) lists each game package once. The catalog includes every game listed in that package. To fix a game, the author publishes a new package. Updating the package reference picks up the changes for all its games.
 
-The [maintainer guide](docs/maintaining.md) explains how to check releases and generate `index.json` so players can search the catalog without downloading any games.
+For example, here’s how a player finds *Germany 1942*.
+
+1. **Find the release.** The `aw-early-adventures` record in [`catalog.json`](catalog.json) gives the GitHub repository, release tag, archive filename and SHA-256 checksum.
+2. **Find the game.** In the verified archive, [`package.json`](https://github.com/twiddlingbits/uai-ports-aw-early-adventures/blob/main/package.json) lists four games under `uai.listings`. The `germany-1942` entry points to [`microadv/games/germany-1942/listing.json`](https://github.com/twiddlingbits/uai-ports-aw-early-adventures/blob/main/microadv/games/germany-1942/listing.json).
+3. **Open the game.** The listing identifies the engine as `aw-early-adventures/microadv` and the game file as `GERMDSK.CMD` in the same folder. A player that supports this engine can open the game.
+
+The [index generator](docs/publisher-validation.md#generate-the-uai-player-index) reads listings as data and groups games by engine. It produces `index.json` so players can search without downloading the games. The [maintainer guide](docs/maintaining.md) explains the checks for package updates, downloads and website links.

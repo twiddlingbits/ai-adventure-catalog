@@ -1,79 +1,59 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
-import {readFileSync} from 'node:fs'
+import {categoryFor} from '../scripts/catalog.mjs'
 import {publicIndex} from '../scripts/public-index.mjs'
 
-const input=JSON.parse(readFileSync(new URL('../catalog.json',import.meta.url)))
-const inventory=(name)=>Object.fromEntries(input.categories.flatMap(({id,editions})=>editions
-  .filter(item=>item.package===name).map(({gameKey})=>[gameKey,{
-    id:gameKey,edition:id,title:'Test title',updated:'1983',entry:'private.bin',private:'never copy',
-    engine:id==='thinking'?'ai-adventure-kit/engine':id==='classic'?'classic-adventure-kit/engine':
-      name==='aw-early-adventures'?'aw-early-adventures/microadv':'colossal-cave-1977/engine',
-    requires:id==='thinking'?['ai']:[]
-  }])))
+const pin=(name,digit)=>({github:'example/'+name,release:'v1',asset:name+'.tgz',sha256:digit.repeat(64)})
+const source={version:1,packages:{coast:pin('coast','a'),valley:pin('valley','b')}}
+const classic={id:'harbor',edition:'classic',title:'The Harbor',updated:'2026',
+  engine:'classic-adventure-kit/engine',requires:[],entry:'private.bin'}
+const thinking={...classic,edition:'thinking',engine:'ai-adventure-kit/engine',requires:['ai']}
+const data={
+  coast:{port:classic,boat:thinking,dock:{...classic,id:'dock'}},
+  valley:{port:{...classic,id:'hill',web:'https://example.org/untrusted',private:'never copy'}}
+}
+const inspect=name=>data[name]
 
-test('the index preserves order without implying download or hosting approval',()=>{
-  const result=publicIndex(input,inventory)
+test('all listings appear in package and manifest order within each engine category',()=>{
+  const result=publicIndex(source,inspect)
   assert.deepEqual(result.packages,{})
-  for(const [i,category] of input.categories.entries()){
-    assert.deepEqual(result.shelves[i].games.map(g=>g.game),category.editions.map(g=>g.gameKey))
-    for(const item of result.shelves[i].games){
-      assert.ok(!Object.hasOwn(item,'web'))
-      assert.equal(item.package,undefined)
-    }
-  }
-  assert.doesNotMatch(JSON.stringify(result),/private.bin|never copy|\.tgz|sha256|localPackage/)
+  assert.deepEqual(result.shelves.map(s=>s.id),['thinking','classic','original'])
+  assert.deepEqual(result.shelves.map(s=>s.games.map(g=>g.id)),[['harbor'],['harbor','dock','hill'],[]])
+  assert.deepEqual(result.shelves[1].games.map(g=>g.game),['port','dock','port'])
+  assert.doesNotMatch(JSON.stringify(result),/private.bin|never copy|\.tgz|sha256|localPackage|"web"|"package"/)
+  for(const engine of ['aw-early-adventures/microadv','aw-early-adventures/quest','colossal-cave-1977/engine'])
+    assert.equal(categoryFor(engine),'original')
+  assert.throws(()=>categoryFor('unapproved/engine'),/Unknown engine/)
 })
 
-test('download approval binds an exact package digest and never another package',()=>{
-  const name='aw-early-adventures'
-  const result=publicIndex(input,inventory,[input.packages[name].sha256])
-  assert.deepEqual(Object.keys(result.packages),[name])
-  assert.deepEqual(result.packages[name],input.packages[name])
-  assert.ok(result.shelves[2].games.some(g=>g.package===name))
-  assert.ok(result.shelves.slice(0,2).every(s=>s.games.every(g=>!g.package)))
-  assert.throws(()=>publicIndex(input,inventory,['f'.repeat(64)]),/digest/)
+test('a single package update supplies corrections, additions and removals',()=>{
+  const catalog=structuredClone(source)
+  catalog.packages.coast={...pin('coast','c'),release:'v2',asset:'games-v2.tgz'}
+  const read=(name,record)=>record.release==='v2'
+    ? {port:{...classic,title:'New Harbor'},pier:{...classic,id:'pier'}} : inspect(name)
+  const index=publicIndex(catalog,read)
+  assert.deepEqual(index.shelves[0].games,[])
+  assert.deepEqual(index.shelves[1].games.map(g=>g.id),['harbor','pier','hill'])
+  assert.equal(index.shelves[1].games[0].title,'New Harbor')
+  assert.throws(()=>publicIndex(catalog,read,[source.packages.coast.sha256]),/digest/)
 })
 
-test('reject missing selectors, ambiguous keys and terminal control characters',()=>{
-  assert.throws(()=>publicIndex(input,()=>({})),/selector/)
-  for(const change of [{id:'duplicate'},{title:'escape\x1b'},{engine:'unapproved/engine'}]){
-    assert.throws(()=>publicIndex(input,name=>{
-      const rows=inventory(name)
-      for(const row of Object.values(rows))Object.assign(row,change)
-      return rows
-    }))
-  }
-})
-
-test('independent publishers can list both formats and reuse another package’s game key',()=>{
-  const catalog=structuredClone(input)
-  const name='harbor-games'
-  const record={github:'example/harbor-games',release:'v1',asset:'games.tgz',sha256:'b'.repeat(64)}
-  catalog.packages[name]=record
-  const [thinking,classic]=catalog.categories
-  const shared=classic.editions[0].gameKey
-  classic.editions.push({package:name,gameKey:shared})
-  thinking.editions.push({package:name,gameKey:'harbor'})
-  const game={id:'harbor',title:'Harbor',updated:'2026',web:'https://example.org/unreviewed'}
-  const rows={
-    [shared]:{...game,edition:'classic',engine:'classic-adventure-kit/engine',requires:[]},
-    harbor:{...game,edition:'thinking',engine:'ai-adventure-kit/engine',requires:['ai']}
-  }
-  const inspect=key=>key===name?rows:inventory(key)
-  const index=publicIndex(catalog,inspect,[record.sha256],['harbor/classic'])
-  const [local,other]=index.shelves[1].games
+test('hosting applies to a single public edition, downloads to a single exact archive',()=>{
+  const index=publicIndex(source,inspect,[source.packages.valley.sha256],['harbor/classic'])
+  assert.deepEqual(index.packages,{valley:source.packages.valley})
+  const [local,,other]=index.shelves[1].games
   assert.equal(local.game,other.game)
   assert.equal(local.package,undefined)
-  assert.equal(local.web,undefined)
-  assert.equal(other.package,name)
-  assert.equal(other.web,'https://www.takealantern.com/games/harbor/classic')
-  assert.equal(index.shelves[0].games.at(-1).package,name)
-  assert.equal(index.shelves[0].games.at(-1).web,undefined)
-  const webOnly=publicIndex(catalog,inspect,[],['harbor/thinking']).shelves[0].games.at(-1)
-  assert.ok(webOnly.web)
-  assert.equal(webOnly.package,undefined)
-  assert.throws(()=>publicIndex(catalog,inspect,[],['missing/classic']),/Unknown hosted/)
-  rows[shared].id=local.id
-  assert.throws(()=>publicIndex(catalog,inspect),/Duplicate playable edition/)
+  assert.equal(local.web,'https://www.takealantern.com/games/harbor/classic')
+  assert.equal(index.shelves[0].games[0].web,undefined)
+  assert.equal(other.package,'valley')
+  assert.equal(other.web,undefined)
+  assert.throws(()=>publicIndex(source,inspect,[],['missing/classic']),/Unknown hosted/)
+})
+
+test('an invalid listing rejects the release instead of silently disappearing',()=>{
+  for(const records of [{},[],{'../path':classic},{game:classic},{game:{...classic,id:'other',title:'\x1b'}},
+    {game:{...classic,id:'other',engine:'unknown/engine'}},{game:{...thinking,id:'other',requires:[]}}]){
+    assert.throws(()=>publicIndex(source,name=>name==='valley'?records:inspect(name)))
+  }
 })

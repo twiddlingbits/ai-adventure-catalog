@@ -41,7 +41,12 @@ def listings(path, digest, name):
     manifest = files.pop("./package.json")
     if manifest["name"] != name:
         raise ValueError("Package name mismatch")
-    return {key: files[file] for key, file in manifest["uai"]["listings"].items()}
+    entries = manifest["uai"]["listings"]
+    if not isinstance(entries, dict) or not entries:
+        raise ValueError("Expected at least one listing per package")
+    if len(entries) != len(files) or set(entries.values()) != set(files):
+        raise ValueError("Every listing.json must be declared exactly once in uai.listings")
+    return {key: files[file] for key, file in entries.items()}
 
 
 if __name__ == "__main__":

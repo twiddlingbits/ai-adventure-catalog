@@ -19,13 +19,13 @@ Require `updated` in a published listing. Record the last change to the playable
 
 ## Generate the UAI player index
 
-Keep selection and release pins in [catalog.json](../catalog.json). Generate the public index from those selections and the checked release archives. Never edit a second list of games. From the repository root, with Node 24 and Python 3 installed, run the following command with a new destination file.
+Keep the package references in [catalog.json](../catalog.json). The index includes every game declared in `package.json` under `uai.listings`. Each `listing.json` in the archive must be declared exactly once. An unknown engine or duplicate game ID and edition pair stops generation. From the repository root, with Node 24 and Python 3 installed, run the following command with a new destination file.
 
 ```sh
 node scripts/public-index.mjs /path/to/archives /path/to/index.json
 ```
 
-By default, the index lists the selected editions without download or website links. Verify the package, notices, availability without credentials, engine requirements and website paths before adding either kind of link.
+By default, the index lists all editions without download or website links. Verify the package, notices, availability without credentials, engine requirements and website paths before adding either kind of link.
 
 - To approve a download, append the archive’s full SHA-256 as a separate argument. That approval covers the entire package. Review it again when the archive changes.
 - For each edition confirmed on Take a Lantern, append `--hosted=id/edition`, for example `--hosted=dragon/thinking`. Use the public ID and edition from the listing.

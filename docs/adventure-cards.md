@@ -19,7 +19,7 @@ The historical year identifies the edition. Where the listing uses [`updated`](p
 
 ## How Take a Lantern uses the catalog
 
-The [catalog](../catalog.json) names each package once and selects its editions under Thinking, Classic or Original. The [website’s author guides](https://www.takealantern.com/authoring/index.html) cover writing and testing the games. On a card, the type label interrupts a single border in the button color. The centered title follows the picture. Leave room for the metadata, summary and action to wrap.
+The [catalog](../catalog.json) names each package once. The generator uses the engine in each listing to group games under Thinking, Classic or Original. The [website’s author guides](https://www.takealantern.com/authoring/index.html) cover writing and testing the games. On a card, the type label interrupts a single border in the button color. The centered title follows the picture. Leave room for the metadata, summary and action to wrap.
 
 Thinking and Classic show difficulty, duration and playable media when known. Leave out “Modern”. Original shows the verified edition or platform and year, any distinguishing score limit and the playable media. Use the description for more precise provenance. Media can include Illustrations, Video and Audio. Text only describes play even when a card has art. A site fallback occupies the same area when a cover is missing or unavailable.
 

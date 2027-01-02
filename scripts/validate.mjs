@@ -2,13 +2,13 @@
 import {execFileSync} from 'node:child_process'
 import {readFileSync} from 'node:fs'
 import {resolve} from 'node:path'
-import {selections} from './catalog.mjs'
+import {releases} from './catalog.mjs'
 
 const base = resolve(import.meta.dirname, '..')
 
 export function readCatalog(text) {
   if (Buffer.byteLength(text) > 65536) throw Error('Catalog exceeds 64 KiB')
-  return selections(JSON.parse(text))
+  return releases(JSON.parse(text))
 }
 
 function checkout(path) {
@@ -17,7 +17,7 @@ function checkout(path) {
   const index = entries.findIndex(entry => /^100644 blob [0-9a-f]+\tcatalog\.json$/.test(entry))
   if (index < 0) throw Error('Expected a regular catalog.json')
   entries.splice(index, 1)
-  return {entries, categories:readCatalog(git('show', 'HEAD:catalog.json'))}
+  return {entries, packages:readCatalog(git('show', 'HEAD:catalog.json'))}
 }
 
 export function checkSubmission(original, candidate) {
@@ -26,14 +26,14 @@ export function checkSubmission(original, candidate) {
   // Each directory entry includes the hash of its complete subtree.
   if (before.entries.join('\0') !== after.entries.join('\0'))
     throw Error('Change only catalog.json. Send game files to the publisher.')
-  for (const [category, keys] of Object.entries(before.categories))
-    if (keys.some(key => !after.categories[category].includes(key)))
-      throw Error('Review removals separately from submissions.')
-  return after.categories
+  for (const name of Object.keys(before.packages))
+    if (!Object.hasOwn(after.packages, name))
+      throw Error('Review package removals separately from submissions.')
+  return after.packages
 }
 
 if (import.meta.main) {
-  const categories = process.argv[2] ? checkSubmission(base, resolve(process.argv[2]))
+  const packages = process.argv[2] ? checkSubmission(base, resolve(process.argv[2]))
     : readCatalog(readFileSync(resolve(base,'catalog.json'), 'utf8'))
-  console.log(Object.entries(categories).map(([id, games]) => id + ' ' + games.length).join(', '))
+  console.log('Verified package references:', Object.keys(packages).join(', '))
 }
