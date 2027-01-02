@@ -1,6 +1,6 @@
 # Universal Adventure Catalog
 
-The Universal Adventure Catalog is the authoritative list of publicly available games that use the [Universal Adventure Interface (UAI)](https://github.com/twiddlingbits/universal-adventure-interface). You can browse games ranging from a 1970s classic like *Colossal Cave Adventure* to an illustrated RPG run by an AI Game Master.
+The Universal Adventure Catalog is the authoritative list of publicly available games that use the Universal Adventure Interface (UAI). You can browse games ranging from a 1970s classic like *Colossal Cave Adventure* to an illustrated RPG run by an AI Game Master.
 
 With UAI, you can publish an adventure once and make it playable in a browser, a terminal, or someone else’s app.
 
@@ -13,7 +13,7 @@ With UAI, you can publish an adventure once and make it playable in a browser, a
 | Game authors and publishers | Create and test games. Keep the game files, artwork and audio in their own repositories and publish releases. |
 | [Classic Adventure Kit](https://github.com/twiddlingbits/classic-adventure-kit) and [AI Adventure Kit](https://github.com/twiddlingbits/ai-adventure-kit) | Provide the game engines and tools for writing, testing and validating adventures. |
 | Universal Adventure Catalog | Lists reviewed games from any publisher and links each edition to a specific release. |
-| [Universal Adventure Interface](https://github.com/twiddlingbits/universal-adventure-interface) | Defines how a host app and a game engine work together. Its terminal and browser players can load and run compatible games. |
+| Universal Adventure Interface | Defines how a host app and a game engine work together. Its terminal and browser players can load and run compatible games. |
 | [Take a Lantern](https://www.takealantern.com/) | Publishes games from the Universal Adventure Catalog. Maintains a list of trusted game engines. |
 
 ## Where games are published
