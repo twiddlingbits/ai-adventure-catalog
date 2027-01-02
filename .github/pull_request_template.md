@@ -1,15 +1,9 @@
-## Game
+## Catalog change
 
-What’s the game called? Which folder contains the complete game?
+Which shelf, package and game does this change? Link the reviewed publisher release and its listing. Include the archive checksum, credits, distribution terms and playtest results.
 
-## Playtesting
+- [ ] I changed only `catalog.json`.
+- [ ] I checked the package and game keys against the publisher’s manifest.
+- [ ] I ran `node scripts/validate.mjs`.
 
-What did you try yourself? What did the AI player try? Mention any problems that remain.
-
-## Credits and permissions
-
-Who created the game and its media? Include any required credits or license notices.
-
-- [ ] I have the right to grant the [submission permissions](https://github.com/twiddlingbits/universal-adventure-catalog/blob/main/docs/contributing.md#permissions) for everything I submit, and I grant them to Take a Lantern.
-
-[Submission checklist](https://github.com/twiddlingbits/universal-adventure-catalog/blob/main/docs/contributing.md#submit-an-adventure)
+[Submit a game to Lantern Games](https://github.com/twiddlingbits/lantern-games/blob/main/docs/contributing.md) · [Catalog checklist](https://github.com/twiddlingbits/universal-adventure-catalog/blob/main/docs/contributing.md)

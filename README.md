@@ -1,23 +1,24 @@
 # Universal Adventure Catalog
 
-The [catalog](catalog.json) selects the editions and their order for Universal Adventure Interface (UAI) players, including Take a Lantern. Edit this file to change the three shelves. Each entry points to a reviewed publisher package. See [release status and index generation](docs/development-releases.md).
+[**Open the game directory**](catalog.json) · [Play on Take a Lantern](https://www.takealantern.com/)
 
-- **Thinking adventures** use the Thinking engine in [AI Adventure Kit](https://github.com/twiddlingbits/ai-adventure-kit). You write a module in plain English. An AI Game Master plays the characters and decides what happens when players try something.
-- **Classic adventures** use [Classic Adventure Kit](https://github.com/twiddlingbits/classic-adventure-kit). You write the rules in JSON or TypeScript. A parser turns the player’s words into actions and your rules decide what happens.
-- **Original adventures** run historical games through compatible engines. The publisher supplies the edition, its game data and the engine.
+This directory tells players which adventures are available and where to find them. Publishers keep the games, artwork, sound and tests in their own repositories.
 
-The game folders here support submissions and regression tests. For the UAI release, update the playable files in the owning publisher project and pin the reviewed package here. Generate the public index from the catalog. Keep private downloads out of the index.
+## How it works
+
+[`catalog.json`](catalog.json) lists the games in order on three shelves — Thinking, Classic and Original. Each entry names a publisher package and a game in that package.
+
+```json
+{
+  "package": "lantern-games",
+  "game": "the-hollow-that-answers-classic"
+}
+```
+
+The package record gives the GitHub repository, release, archive filename and SHA-256 checksum. The [publisher’s manifest](https://github.com/twiddlingbits/lantern-games/blob/main/package.json) points to the [game listing](https://github.com/twiddlingbits/lantern-games/blob/main/the-hollow-that-answers-classic/listing.json).
+
+Players browse a generated `index.json` without downloading the games. [Release instructions](docs/maintaining.md) explain how to build and verify it.
 
 ## Submit an adventure
 
-Publishing is free. Playtest your game before submitting. Then open one pull request in this repository.
-
-Upload one complete folder ending in [`-thinking`](telling-the-bees-thinking/) or [`-classic`](the-hollow-that-answers-classic/).
-
-[Write the card description and prepare your cover](docs/adventure-cards.md).
-
-**[See the submission checklist](docs/contributing.md)**
-
-## Licenses
-
-The [catalog license](LICENSE) covers the catalog tools and their tests and documentation. Authors keep the rights to their games. See the [submission permissions](docs/contributing.md#permissions).
+Send your game to [Lantern Games](https://github.com/twiddlingbits/lantern-games). To list an existing publisher release, follow the [catalog checklist](docs/contributing.md).

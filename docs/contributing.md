@@ -1,15 +1,14 @@
 # Submit an adventure
 
-Open **one pull request** in the [UAI Adventure Catalog](https://github.com/twiddlingbits/universal-adventure-catalog). Publishing is free.
+**Have a game to share?** Follow the [Lantern Games submission checklist](https://github.com/twiddlingbits/lantern-games/blob/main/docs/contributing.md). Open one pull request there with the game files, credits and playtest results. The publisher prepares the release. Maintainers add it to this directory.
 
-## Before you submit
+## List a published game
 
-- [ ] Play the game yourself. Try to finish it, make a mistake and see if you can recover.
-- [ ] Ask an AI assistant to play without reading the source or a walkthrough. Fix any problems and try again.
-- [ ] [Fork the catalog](https://github.com/twiddlingbits/universal-adventure-catalog/fork) to make your own copy on GitHub. You can do the rest in your browser without cloning it.
-- [ ] Prepare one [game folder](#game-files) with [`listing.json`](#example-listingjson) and `cover.webp`. Leave out keys, private logs and saves.
-- [ ] At the top level of your fork, choose **Add file → Upload files**. Drag in the folder and commit the changes.
-- [ ] [Open a pull request](https://docs.github.com/en/pull-requests/how-tos/create-pull-requests/creating-a-pull-request-from-a-fork) from your fork to this catalog’s `main` branch. Summarize both playtests, credit the creators and confirm the [permissions](#permissions) below.
+1. Find the publisher’s GitHub release, archive filename and SHA-256 checksum. Check the release permissions and the game’s key in the package’s `uai.listings` map.
+2. Edit [catalog.json](../catalog.json). Reference the release once in `packages`. Add the package name and game key to the appropriate shelf in `shelves`. If you update a shared release, check every game that uses it.
+3. Run `node scripts/validate.mjs` using Node.js 24 or later. Open a catalog pull request with only the change to `catalog.json`. Include the release link, permissions and test results.
+
+Keep stories, rules, art and walkthroughs with the publisher. See the [maintainer checklist](maintaining.md) for review and index generation.
 
 ## Permissions
 
@@ -21,24 +20,8 @@ You must have the right to grant that permission for everything you submit, incl
 
 ## Game files
 
-**AI (Thinking)** — Name the folder after your game, like [`telling-the-bees-thinking/`](../telling-the-bees-thinking/). Add `module.md` and the media it uses.
-
-**Classic** — Use the game ID followed by `-classic`, like [`the-hollow-that-answers-classic/`](../the-hollow-that-answers-classic/). Include `adventure.json` for JSON rules or `game.ts` and any TypeScript files it imports from the same folder. If you wrote both editions, include both.
-
-For either kind of game, include the files needed to play in the folder itself. If you have walkthroughs or test scenarios, put them in `tests/`.
-
-If you used `create`, copy just the files listed above. Leave `node_modules/`, `package.json`, `package-lock.json`, `AGENTS.md` and `game.test.ts` in your project.
+The [publisher manifest](https://github.com/twiddlingbits/lantern-games/blob/main/package.json) links game keys to their listings. The [cover guide](adventure-cards.md#prepare-the-cover) and [publisher checks](publisher-validation.md) describe the files a host needs.
 
 ## Example `listing.json`
 
-Save your cover as `cover.webp` beside `listing.json`. Take a Lantern finds it by filename, so leave it out of the JSON. See the [cover guide](adventure-cards.md#prepare-the-cover) for source artwork and web sizes.
-
-Describe the game without giving away the solution. Set `difficulty` to `Easy`, `Moderate`, `Hard` or `Expert`. Use `duration` for the estimated playing time.
-
-```json
-{
-  "description": "The last ferry is leaving. Can you get the mail aboard?",
-  "difficulty": "Moderate",
-  "duration": "10–15 min"
-}
-```
+See [Telling the Bees](https://github.com/twiddlingbits/lantern-games/blob/main/telling-the-bees-thinking/listing.json) for a Thinking listing and [The Hollow That Answers](https://github.com/twiddlingbits/lantern-games/blob/main/the-hollow-that-answers-classic/listing.json) for a Classic listing.

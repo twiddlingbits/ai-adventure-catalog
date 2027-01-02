@@ -4,7 +4,16 @@ import {join} from 'node:path'
 import {tmpdir} from 'node:os'
 import {mkdirSync,writeFileSync,readFileSync,rmSync,mkdtempSync,renameSync} from 'node:fs'
 import {validatePublisher,comparePublisher} from '../scripts/validate-publisher.mjs'
-const root=new URL('../',import.meta.url)
+// Minimal RIFF headers exercise the validator without shipping game artwork.
+function webp(marker=0){
+  const bytes=Buffer.alloc(30)
+  bytes.write('RIFF')
+  bytes.writeUInt32LE(bytes.length-8,4)
+  bytes.write('WEBPVP8X',8)
+  bytes.writeUInt32LE(10,16)
+  bytes[24]=marker
+  return bytes
+}
 const listing={id:'example',edition:'thinking',engine:'ai-adventure-kit/engine',entry:'module.aak.md',
   requires:['ai'],title:'Example',updated:'1983',description:'A short story.',difficulty:'Easy',duration:'15 min'}
 function fixture(t){
@@ -13,7 +22,7 @@ function fixture(t){
   const game=join(dir,'story')
   mkdirSync(join(game,'images'),{recursive:true})
   const put=(name,value)=>writeFileSync(join(game,name),typeof value==='string'||Buffer.isBuffer(value)?value:JSON.stringify(value))
-  const cover=readFileSync(new URL('telling-the-bees-thinking/cover.webp',root))
+  const cover=webp()
   put('../package.json',{uai:{listings:{selector:'./story/listing.json'}}})
   put('listing.json',listing)
   put('cover.webp',cover)
@@ -75,7 +84,7 @@ test('the complete source resource set must survive packaging',t=>{
 
 test('extra root code and replaced media cannot pass an unchanged review',t=>{
   const src=fixture(t),pack=fixture(t)
-  const other=readFileSync(new URL('the-dragons-small-lair-thinking/cover.webp',root))
+  const other=webp(1)
   pack.put('images/room.webp',other)
   assert.throws(()=>comparePublisher(src.dir,pack.dir),/differ/)
   pack.put('images/room.webp',readFileSync(join(src.game,'cover.webp')))
