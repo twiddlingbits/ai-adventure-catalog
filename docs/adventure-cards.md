@@ -13,7 +13,7 @@ For example, [Telling the Bees](../telling-the-bees-thinking/listing.json) gives
 Choose the instructions for the files you’re submitting.
 
 - **Game folder in this catalog.** The module or Classic game supplies the title. Use exactly `description`, `difficulty` and `duration` in [`listing.json`](contributing.md#example-listingjson). Put `cover.webp` beside it. Both files are required.
-- **Staged Lantern Games package.** Follow the [publisher listing rules](publisher-validation.md). Match the title and ID to the game source. Use the actual engine, entry file and required services. A cover is required here too.
+- **Staged AW UAI Kit Adventures package.** Follow the [publisher listing rules](publisher-validation.md). Match the title and ID to the game source. Use the actual engine, entry file and required services. A cover is required here too.
 - **Historical package.** Follow its publisher’s format. Some [historical editions](development-releases.md) have no cover. Identify the edition by its author, year and distinguishing features. For example, distinguish Will Crowther’s March 31, 1977 original from the 350-point expansion by Crowther and Don Woods.
 
 The historical year identifies the edition. Where the listing uses [`updated`](publisher-validation.md#dating-an-edition), record the last change to playable content at the precision you know. A cover, description or packaging change leaves that date alone. Don’t add a `year` field.

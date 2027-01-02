@@ -1,11 +1,11 @@
-# Validate the staged Lantern Games package
+# Validate the staged AW UAI Kit Adventures package
 
 This local migration check compares a reviewed publisher checkout with the contents of its extracted package before it is handed to a host. The existing four-folder submission pipeline remains active until cutover. Run the validator from this trusted checkout. Never install or import a submitted game for this check.
 
 ```powershell
 node --test tests/publisher.test.mjs
-node scripts/validate-publisher.mjs C:/lantern-games
-node scripts/validate-publisher.mjs C:/lantern-games C:/universal-adventure-interface/.local/publisher-6475ecba/package
+node scripts/validate-publisher.mjs C:/aw-uai-kit-adventures
+node scripts/validate-publisher.mjs C:/aw-uai-kit-adventures C:/universal-adventure-interface/.local/publisher-6475ecba/package
 ```
 
 Supply a previously verified extraction of the package as the final argument. The directory contains `package.json`. The validator reads the package’s `uai.listings` map. Selectors, folders and public game IDs have separate purposes. Each combination of game ID and edition must be unique.
