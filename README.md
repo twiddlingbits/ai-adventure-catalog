@@ -111,7 +111,7 @@ Credit the artist and source, document permissions and edits, and suggest short 
 
 ### Prepare the package
 
-Use Node.js 24 or later and install any kit your game uses. To add the `uai release` command to your project, run `npm install --save-dev universal-adventure-interface` in your game repository or install a locally built UAI archive.
+Use Node.js 24 or later and install any kit your game uses. To add the `uai release` command to your project, run `npm install --save-dev universal-adventure-interface@latest` in your game repository.
 
 Adapt this Classic example in your `package.json`. Supply your own game, tests and repository. Add `dist/` to `.gitignore`.
 

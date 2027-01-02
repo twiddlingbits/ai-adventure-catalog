@@ -1,0 +1,409 @@
+{
+  "version": 1,
+  "packages": {
+    "lantern-games": {
+      "github": "twiddlingbits/aw-uai-kit-adventures",
+      "release": "v0.1.0-preview.1",
+      "asset": "lantern-games-0.1.0-preview.1.tgz",
+      "sha256": "6475ecbaaa5591a47ecb17bfb0c59dd6938d1cf19e19c658276aa2cd4539ebd6"
+    },
+    "aw-early-adventures": {
+      "github": "twiddlingbits/uai-ports-aw-early-adventures",
+      "release": "v0.1.0-local.15",
+      "asset": "aw-early-adventures-0.1.0-local.15.tgz",
+      "sha256": "75e266744a30be03f429b7f31a83e49d7d7102e4e38c6312fdf821ce9b13886b"
+    },
+    "original-adventure-collection": {
+      "github": "twiddlingbits/original-adventure-collection",
+      "release": "v0.1.0-experimental.8",
+      "asset": "original-adventure-collection-0.1.0-experimental.8.tgz",
+      "sha256": "f98d480241366b22dabcbabf716c34d5c0e721378c5555b27f1e8bc3e1906ca2"
+    }
+  },
+  "shelves": [
+    {
+      "id": "thinking",
+      "title": "Thinking Adventures",
+      "games": [
+        {
+          "game": "the-dragons-small-lair-thinking",
+          "id": "dragon",
+          "edition": "thinking",
+          "title": "The Dragon's Small Lair",
+          "updated": "2026-12-27",
+          "engine": "ai-adventure-kit/engine",
+          "engineName": "AI Adventure Kit",
+          "requires": [
+            "ai"
+          ],
+          "description": "You wake on a dragon’s hoard. One of you has armor. The other had better think fast.",
+          "web": "https://www.takealantern.com/games/dragon/thinking",
+          "package": "lantern-games"
+        },
+        {
+          "game": "telling-the-bees-thinking",
+          "id": "bees",
+          "edition": "thinking",
+          "title": "Telling the Bees",
+          "updated": "2026-12-27",
+          "engine": "ai-adventure-kit/engine",
+          "engineName": "AI Adventure Kit",
+          "requires": [
+            "ai"
+          ],
+          "description": "Tam’s bees have left their hives. Bring them home and tell them the sad news.",
+          "web": "https://www.takealantern.com/games/bees/thinking",
+          "package": "lantern-games"
+        },
+        {
+          "game": "the-hollow-that-answers-thinking",
+          "id": "the-hollow-that-answers",
+          "edition": "thinking",
+          "title": "The Hollow That Answers",
+          "updated": "2026-12-27",
+          "engine": "ai-adventure-kit/engine",
+          "engineName": "AI Adventure Kit",
+          "requires": [
+            "ai"
+          ],
+          "description": "Twenty units of oil. One very dark mountain. Bring the sunstone back to the survey hut.",
+          "web": "https://www.takealantern.com/games/the-hollow-that-answers/thinking",
+          "package": "lantern-games"
+        }
+      ]
+    },
+    {
+      "id": "classic",
+      "title": "Classic Adventures",
+      "games": [
+        {
+          "game": "the-hollow-that-answers-classic",
+          "id": "the-hollow-that-answers",
+          "edition": "classic",
+          "title": "The Hollow That Answers",
+          "updated": "2026-12-31",
+          "engine": "classic-adventure-kit/engine",
+          "engineName": "Classic Adventure Kit",
+          "requires": [],
+          "description": "Twenty units of oil. One very dark mountain. Bring the sunstone back to the survey hut. The silver cricket earns a bonus.",
+          "web": "https://www.takealantern.com/games/the-hollow-that-answers/classic",
+          "package": "lantern-games"
+        }
+      ]
+    },
+    {
+      "id": "original",
+      "title": "Original Adventures",
+      "games": [
+        {
+          "game": "germany-1942",
+          "id": "germany-1942",
+          "edition": "original-1983",
+          "title": "Germany 1942",
+          "updated": "1983",
+          "engine": "aw-early-adventures/microadv",
+          "engineName": "Micro Adventure",
+          "requires": [],
+          "web": "https://www.takealantern.com/games/germany-1942/original-1983",
+          "package": "aw-early-adventures"
+        },
+        {
+          "game": "ruins-at-times-edge",
+          "id": "ruins-at-times-edge",
+          "edition": "original",
+          "title": "Ruins at Time's Edge",
+          "updated": "1983-08",
+          "engine": "aw-early-adventures/microadv",
+          "engineName": "Micro Adventure",
+          "requires": [],
+          "web": "https://www.takealantern.com/games/ruins-at-times-edge/original",
+          "package": "aw-early-adventures"
+        },
+        {
+          "game": "space-hunt",
+          "id": "space-hunt",
+          "edition": "original",
+          "title": "Space Hunt",
+          "updated": "1983",
+          "engine": "aw-early-adventures/microadv",
+          "engineName": "Micro Adventure",
+          "requires": [],
+          "web": "https://www.takealantern.com/games/space-hunt/original",
+          "package": "aw-early-adventures"
+        },
+        {
+          "game": "quest-for-fire",
+          "id": "quest-for-fire",
+          "edition": "original",
+          "title": "Quest for Fire",
+          "updated": "1983-11-07",
+          "engine": "aw-early-adventures/quest",
+          "engineName": "Quest for Fire",
+          "requires": [],
+          "web": "https://www.takealantern.com/games/quest-for-fire/original",
+          "package": "aw-early-adventures"
+        },
+        {
+          "game": "march-31",
+          "id": "colossal-cave-1977",
+          "edition": "march-31",
+          "title": "Colossal Cave Adventure",
+          "updated": "1977-03-31",
+          "engine": "original-adventure-collection/cave",
+          "engineName": "Colossal Cave 8086",
+          "requires": [],
+          "description": "Will Crowther’s original, from the March 31, 1977 PDP-10 Fortran source.",
+          "web": "https://www.takealantern.com/games/colossal-cave-1977/march-31",
+          "package": "original-adventure-collection"
+        },
+        {
+          "game": "woods-350",
+          "id": "colossal-cave-1977",
+          "edition": "woods-350",
+          "title": "Colossal Cave Adventure — 350 points",
+          "updated": "1977",
+          "engine": "original-adventure-collection/cave",
+          "engineName": "Colossal Cave 8086",
+          "requires": [],
+          "description": "Will Crowther and Don Woods’s expanded 1977 adventure, built from the PDP-10 Fortran source.",
+          "web": "https://www.takealantern.com/games/colossal-cave-1977/woods-350",
+          "package": "original-adventure-collection"
+        },
+        {
+          "game": "adv01",
+          "id": "adventureland",
+          "edition": "shareware",
+          "title": "Adventureland",
+          "updated": "1997",
+          "engine": "original-adventure-collection/scott-free",
+          "engineName": "ScottFree",
+          "requires": [],
+          "description": "The Scott Adams Collection 2.2 · v4.16",
+          "web": "https://www.takealantern.com/games/adventureland/shareware",
+          "package": "original-adventure-collection"
+        },
+        {
+          "game": "adv02",
+          "id": "pirate-adventure",
+          "edition": "shareware",
+          "title": "Pirate Adventure",
+          "updated": "1997",
+          "engine": "original-adventure-collection/scott-free",
+          "engineName": "ScottFree",
+          "requires": [],
+          "description": "The Scott Adams Collection 2.2 · v4.08",
+          "web": "https://www.takealantern.com/games/pirate-adventure/shareware",
+          "package": "original-adventure-collection"
+        },
+        {
+          "game": "adv03",
+          "id": "secret-mission",
+          "edition": "shareware",
+          "title": "Secret Mission",
+          "updated": "1997",
+          "engine": "original-adventure-collection/scott-free",
+          "engineName": "ScottFree",
+          "requires": [],
+          "description": "The Scott Adams Collection 2.2 · v3.06",
+          "web": "https://www.takealantern.com/games/secret-mission/shareware",
+          "package": "original-adventure-collection"
+        },
+        {
+          "game": "adv04",
+          "id": "voodoo-castle",
+          "edition": "shareware",
+          "title": "Voodoo Castle",
+          "updated": "1997",
+          "engine": "original-adventure-collection/scott-free",
+          "engineName": "ScottFree",
+          "requires": [],
+          "description": "The Scott Adams Collection 2.2 · v1.19",
+          "web": "https://www.takealantern.com/games/voodoo-castle/shareware",
+          "package": "original-adventure-collection"
+        },
+        {
+          "game": "adv05",
+          "id": "the-count",
+          "edition": "shareware",
+          "title": "The Count",
+          "updated": "1997",
+          "engine": "original-adventure-collection/scott-free",
+          "engineName": "ScottFree",
+          "requires": [],
+          "description": "The Scott Adams Collection 2.2 · v1.15",
+          "web": "https://www.takealantern.com/games/the-count/shareware",
+          "package": "original-adventure-collection"
+        },
+        {
+          "game": "adv06",
+          "id": "strange-odyssey",
+          "edition": "shareware",
+          "title": "Strange Odyssey",
+          "updated": "1997",
+          "engine": "original-adventure-collection/scott-free",
+          "engineName": "ScottFree",
+          "requires": [],
+          "description": "The Scott Adams Collection 2.2 · v1.19",
+          "web": "https://www.takealantern.com/games/strange-odyssey/shareware",
+          "package": "original-adventure-collection"
+        },
+        {
+          "game": "adv07",
+          "id": "mystery-fun-house",
+          "edition": "shareware",
+          "title": "Mystery Fun House",
+          "updated": "1997",
+          "engine": "original-adventure-collection/scott-free",
+          "engineName": "ScottFree",
+          "requires": [],
+          "description": "The Scott Adams Collection 2.2 · v1.45",
+          "web": "https://www.takealantern.com/games/mystery-fun-house/shareware",
+          "package": "original-adventure-collection"
+        },
+        {
+          "game": "adv08",
+          "id": "pyramid-of-doom",
+          "edition": "shareware",
+          "title": "Pyramid of Doom",
+          "updated": "1997",
+          "engine": "original-adventure-collection/scott-free",
+          "engineName": "ScottFree",
+          "requires": [],
+          "description": "The Scott Adams Collection 2.2 · v1.25",
+          "web": "https://www.takealantern.com/games/pyramid-of-doom/shareware",
+          "package": "original-adventure-collection"
+        },
+        {
+          "game": "adv09",
+          "id": "ghost-town",
+          "edition": "shareware",
+          "title": "Ghost Town",
+          "updated": "1997",
+          "engine": "original-adventure-collection/scott-free",
+          "engineName": "ScottFree",
+          "requires": [],
+          "description": "The Scott Adams Collection 2.2 · v2.23",
+          "web": "https://www.takealantern.com/games/ghost-town/shareware",
+          "package": "original-adventure-collection"
+        },
+        {
+          "game": "adv10",
+          "id": "savage-island-part-i",
+          "edition": "shareware",
+          "title": "Savage Island, Part I",
+          "updated": "1997",
+          "engine": "original-adventure-collection/scott-free",
+          "engineName": "ScottFree",
+          "requires": [],
+          "description": "The Scott Adams Collection 2.2 · v1.23",
+          "web": "https://www.takealantern.com/games/savage-island-part-i/shareware",
+          "package": "original-adventure-collection"
+        },
+        {
+          "game": "adv11",
+          "id": "savage-island-part-ii",
+          "edition": "shareware",
+          "title": "Savage Island, Part II",
+          "updated": "1997",
+          "engine": "original-adventure-collection/scott-free",
+          "engineName": "ScottFree",
+          "requires": [],
+          "description": "The Scott Adams Collection 2.2 · v1.33",
+          "web": "https://www.takealantern.com/games/savage-island-part-ii/shareware",
+          "package": "original-adventure-collection"
+        },
+        {
+          "game": "adv12",
+          "id": "the-golden-voyage",
+          "edition": "shareware",
+          "title": "The Golden Voyage",
+          "updated": "1997",
+          "engine": "original-adventure-collection/scott-free",
+          "engineName": "ScottFree",
+          "requires": [],
+          "description": "The Scott Adams Collection 2.2 · v1.84",
+          "web": "https://www.takealantern.com/games/the-golden-voyage/shareware",
+          "package": "original-adventure-collection"
+        },
+        {
+          "game": "adv13",
+          "id": "sorcerer-of-claymorgue-castle",
+          "edition": "shareware",
+          "title": "Sorcerer of Claymorgue Castle",
+          "updated": "1997",
+          "engine": "original-adventure-collection/scott-free",
+          "engineName": "ScottFree",
+          "requires": [],
+          "description": "The Scott Adams Collection 2.2 · v1.26",
+          "web": "https://www.takealantern.com/games/sorcerer-of-claymorgue-castle/shareware",
+          "package": "original-adventure-collection"
+        },
+        {
+          "game": "adv14a",
+          "id": "return-to-pirates-isle",
+          "edition": "shareware",
+          "title": "Return to Pirate's Isle",
+          "updated": "1997",
+          "engine": "original-adventure-collection/scott-free",
+          "engineName": "ScottFree",
+          "requires": [],
+          "description": "The Scott Adams Collection 2.2",
+          "web": "https://www.takealantern.com/games/return-to-pirates-isle/shareware",
+          "package": "original-adventure-collection"
+        },
+        {
+          "game": "adv14b",
+          "id": "buckaroo-banzai",
+          "edition": "shareware",
+          "title": "Buckaroo Banzai",
+          "updated": "1997",
+          "engine": "original-adventure-collection/scott-free",
+          "engineName": "ScottFree",
+          "requires": [],
+          "description": "The Scott Adams Collection 2.2",
+          "web": "https://www.takealantern.com/games/buckaroo-banzai/shareware",
+          "package": "original-adventure-collection"
+        },
+        {
+          "game": "quest1",
+          "id": "the-hulk",
+          "edition": "shareware",
+          "title": "The Hulk",
+          "updated": "1997",
+          "engine": "original-adventure-collection/scott-free",
+          "engineName": "ScottFree",
+          "requires": [],
+          "description": "The Scott Adams Collection 2.2 · v1.27",
+          "web": "https://www.takealantern.com/games/the-hulk/shareware",
+          "package": "original-adventure-collection"
+        },
+        {
+          "game": "quest2",
+          "id": "spiderman",
+          "edition": "shareware",
+          "title": "Spiderman",
+          "updated": "1997",
+          "engine": "original-adventure-collection/scott-free",
+          "engineName": "ScottFree",
+          "requires": [],
+          "description": "The Scott Adams Collection 2.2",
+          "web": "https://www.takealantern.com/games/spiderman/shareware",
+          "package": "original-adventure-collection"
+        },
+        {
+          "game": "sampler1",
+          "id": "adventureland-sampler-version",
+          "edition": "shareware",
+          "title": "Adventureland (sampler version)",
+          "updated": "1997",
+          "engine": "original-adventure-collection/scott-free",
+          "engineName": "ScottFree",
+          "requires": [],
+          "description": "The Scott Adams Collection 2.2 · v1.01",
+          "web": "https://www.takealantern.com/games/adventureland-sampler-version/shareware",
+          "package": "original-adventure-collection"
+        }
+      ]
+    }
+  ]
+}

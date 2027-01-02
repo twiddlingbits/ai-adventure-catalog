@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "packages": {
+    "lantern-games": {
+      "github": "twiddlingbits/aw-uai-kit-adventures",
+      "release": "v0.1.0-preview.1",
+      "asset": "lantern-games-0.1.0-preview.1.tgz",
+      "sha256": "6475ecbaaa5591a47ecb17bfb0c59dd6938d1cf19e19c658276aa2cd4539ebd6"
+    },
+    "aw-early-adventures": {
+      "github": "twiddlingbits/uai-ports-aw-early-adventures",
+      "release": "v0.1.0-local.15",
+      "asset": "aw-early-adventures-0.1.0-local.15.tgz",
+      "sha256": "75e266744a30be03f429b7f31a83e49d7d7102e4e38c6312fdf821ce9b13886b"
+    },
+    "original-adventure-collection": {
+      "github": "twiddlingbits/original-adventure-collection",
+      "release": "v0.1.0-experimental.8",
+      "asset": "original-adventure-collection-0.1.0-experimental.8.tgz",
+      "sha256": "f98d480241366b22dabcbabf716c34d5c0e721378c5555b27f1e8bc3e1906ca2"
+    }
+  }
+}
