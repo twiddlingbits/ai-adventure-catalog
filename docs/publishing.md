@@ -58,7 +58,7 @@ After final approval, check the target commit, tag, attachments and notes on Git
 
 ## Request catalog inclusion
 
-[Submit your game](contributing.md) with the release link and test results. The maintainer can copy the reviewed `catalog` entry into `packages` in [catalog.json](../catalog.json). A category’s `editions` list selects an edition with a pointer such as `{"package":"harbor-games","gameKey":"harbor"}`. The package maps that key to the listing. The catalog controls order. A website separately reviews executable code and decides what it hosts. See the [maintainer checks](maintaining.md).
+[Submit your game](contributing.md) with the release link and test results. The maintainer can copy the reviewed `catalog` entry into `packages` in [catalog.json](../catalog.json). The catalog includes every edition named in the package’s `uai.listings` map. The generator reads each listing’s engine to group the games. To leave an edition out, omit it and its listing from the public package. A website separately reviews executable code and decides what it hosts. See the [maintainer checks](maintaining.md).
 
 ## Working examples
 
