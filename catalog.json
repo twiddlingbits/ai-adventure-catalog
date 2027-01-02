@@ -7,11 +7,11 @@
       "asset": "lantern-games-0.1.0-preview.1.tgz",
       "sha256": "6475ecbaaa5591a47ecb17bfb0c59dd6938d1cf19e19c658276aa2cd4539ebd6"
     },
-    "aw-youth-adventures": {
+    "aw-early-adventures": {
       "github": "twiddlingbits/uai-ports-aw-early-adventures",
-      "release": "v0.1.0-local.14",
-      "asset": "aw-youth-adventures-0.1.0-local.14.tgz",
-      "sha256": "e3bf25352d75c3b0af1c0b6548acd888256eaf4424f0e6965183ecd0c6ad2b50"
+      "release": "v0.1.0-local.15",
+      "asset": "aw-early-adventures-0.1.0-local.15.tgz",
+      "sha256": "75e266744a30be03f429b7f31a83e49d7d7102e4e38c6312fdf821ce9b13886b"
     },
     "colossal-cave-1977": {
       "github": "twiddlingbits/original-adventure-collection",
@@ -20,59 +20,59 @@
       "sha256": "781b242a68d244f0cac57ef644bc2ed957bc81d0b8062db28f5450f5820b163c"
     }
   },
-  "shelves": [
+  "categories": [
     {
       "id": "thinking",
-      "games": [
+      "editions": [
         {
           "package": "lantern-games",
-          "game": "the-dragons-small-lair-thinking"
+          "gameKey": "the-dragons-small-lair-thinking"
         },
         {
           "package": "lantern-games",
-          "game": "telling-the-bees-thinking"
+          "gameKey": "telling-the-bees-thinking"
         },
         {
           "package": "lantern-games",
-          "game": "the-hollow-that-answers-thinking"
+          "gameKey": "the-hollow-that-answers-thinking"
         }
       ]
     },
     {
       "id": "classic",
-      "games": [
+      "editions": [
         {
           "package": "lantern-games",
-          "game": "the-hollow-that-answers-classic"
+          "gameKey": "the-hollow-that-answers-classic"
         }
       ]
     },
     {
       "id": "original",
-      "games": [
+      "editions": [
         {
-          "package": "aw-youth-adventures",
-          "game": "germany-1942"
+          "package": "aw-early-adventures",
+          "gameKey": "germany-1942"
         },
         {
-          "package": "aw-youth-adventures",
-          "game": "ruins-at-times-edge"
+          "package": "aw-early-adventures",
+          "gameKey": "ruins-at-times-edge"
         },
         {
-          "package": "aw-youth-adventures",
-          "game": "space-hunt"
+          "package": "aw-early-adventures",
+          "gameKey": "space-hunt"
         },
         {
-          "package": "aw-youth-adventures",
-          "game": "quest-for-fire"
-        },
-        {
-          "package": "colossal-cave-1977",
-          "game": "march-31"
+          "package": "aw-early-adventures",
+          "gameKey": "quest-for-fire"
         },
         {
           "package": "colossal-cave-1977",
-          "game": "woods-350"
+          "gameKey": "march-31"
+        },
+        {
+          "package": "colossal-cave-1977",
+          "gameKey": "woods-350"
         }
       ]
     }

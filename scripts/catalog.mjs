@@ -5,10 +5,10 @@ const fields=(entry,keys)=>assert.deepEqual(Object.keys(entry).sort(),keys.split
 
 // Inspect only data. Package acquisition and executable approval belong to the host.
 export function selections(catalog){
-  fields(catalog,'version packages shelves')
+  fields(catalog,'version packages categories')
   assert.equal(catalog.version,1)
-  const {packages,shelves}=catalog
-  assert.deepEqual(shelves.map(s=>s.id),['thinking','classic','original'])
+  const {packages,categories}=catalog
+  assert.deepEqual(categories.map(s=>s.id),['thinking','classic','original'])
   for(const [name,record] of Object.entries(packages)){
     assert.match(name,slug)
     fields(record,'github release asset sha256')
@@ -18,20 +18,18 @@ export function selections(catalog){
     assert.match(record.sha256,/^[a-f0-9]{64}$/)
   }
   const seen=new Set(), used=new Set(), result={}
-  for(const shelf of shelves){
-    fields(shelf,'id games')
-    assert.ok(Array.isArray(shelf.games)&&shelf.games.length<=128)
-    result[shelf.id]=shelf.games.map(item=>{
-      fields(item,'package game')
-      assert.ok(Object.hasOwn(packages,item.package),'Unknown package')
-      assert.match(item.game,slug,'Invalid game folder or selector')
-      const key=item.package+'/'+item.game
-      assert.ok(!seen.has(key),'Repeated game folder or selector')
+  for(const category of categories){
+    fields(category,'id editions')
+    assert.ok(Array.isArray(category.editions)&&category.editions.length<=128)
+    result[category.id]=category.editions.map(item=>{
+      fields(item,'package gameKey')
+      assert.ok(typeof item.package==='string'&&Object.hasOwn(packages,item.package),'Unknown package')
+      assert.match(item.gameKey,slug,'Invalid game key')
+      const key=item.package+'/'+item.gameKey
+      assert.ok(!seen.has(key),'Repeated game in the same package')
       seen.add(key)
       used.add(item.package)
-      if(shelf.id==='original')return key
-      assert.equal(item.package,'lantern-games','Expected a lantern-games package selector')
-      return item.game
+      return key
     })
   }
   assert.equal(used.size,Object.keys(packages).length,'Unused package in catalog')

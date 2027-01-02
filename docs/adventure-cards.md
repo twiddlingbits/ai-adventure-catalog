@@ -12,7 +12,7 @@ For example, [Telling the Bees](https://github.com/twiddlingbits/aw-uai-kit-adve
 
 Choose the instructions for the files you’re submitting.
 
-- **AW UAI Kit Adventures.** Follow the [publisher listing rules](publisher-validation.md). Match the title and ID to the game source. Use the actual engine, entry file and required services. A cover is required here too.
+- **Classic Adventure Kit or AI Adventure Kit.** Follow the [publisher listing rules](publisher-validation.md). Match the title and ID to the game source. Use the actual engine, entry file and required services. A cover is required here too.
 - **Historical package.** Follow its publisher’s format. Some [historical editions](development-releases.md) have no cover. Identify the edition by its author, year and distinguishing features. For example, distinguish Will Crowther’s March 31, 1977 original from the 350-point expansion by Crowther and Don Woods.
 
 The historical year identifies the edition. Where the listing uses [`updated`](publisher-validation.md#dating-an-edition), record the last change to playable content at the precision you know. A cover, description or packaging change leaves that date alone. Don’t add a `year` field.
@@ -27,7 +27,7 @@ Thinking and Classic show difficulty, duration and playable media when known. Le
 
 Prefer original artwork you’re authorized to use. Compose a **16:9 landscape** with one clear subject near the center. When making new art, a source of **1600 × 900 pixels** or larger gives you room to refine the crop. Preserve authorized historical art at its native quality. Leave room around faces, hands and important objects for cropping. Check details against the game. Keep text, interface elements, borders, logos and spoilers out of the picture. Avoid scenes that suggest gameplay the adventure does not offer.
 
-For an AW UAI Kit Adventures cover, aim for **768 × 432 pixels** and **200 KB or less** in WebP. These sizes are recommendations. Compare the optimized file with the source at phone and desktop widths, checking for lost details in fine lines and shadows. Keep the original artwork so other hosts can present it differently.
+For a Classic or Thinking game cover, aim for **768 × 432 pixels** and **200 KB or less** in WebP. These sizes are recommendations. Compare the optimized file with the source at phone and desktop widths, checking for lost details in fine lines and shadows. Keep the original artwork so other hosts can present it differently.
 
 | Take a Lantern card | How to preview the art |
 | --- | --- |

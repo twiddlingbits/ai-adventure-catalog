@@ -13,12 +13,12 @@ node scripts/validate.mjs
 node --test tests/*.test.mjs
 ```
 
-For a submission, run `node scripts/validate.mjs ../candidate` from the trusted checkout. Both checkouts must contain the intended commits. The check reads the candidate’s Git tree and JSON only. It rejects changes outside `catalog.json`, missing selections, invalid package references and duplicate selectors. Review removals separately.
+For a submission, run `node scripts/validate.mjs ../candidate` from the trusted checkout. Both checkouts must contain the intended commits. The check reads the candidate’s Git tree and JSON only. It rejects changes outside `catalog.json`, missing selections, invalid package references and duplicate package and game key pairs. Review removals separately.
 
 ## Review a release
 
-1. Check the publisher, release tag, exact asset and checksum. Confirm that every selector resolves in `uai.listings`. Read the credits, license, playtest results and save compatibility notes.
+1. Check the publisher, release tag, exact asset and checksum. Confirm that every game key resolves in `uai.listings`. Read the credits, license, playtest results and save compatibility notes.
 2. Check the [listings, covers](adventure-cards.md) and [publisher files](publisher-validation.md). The publisher runs game tests. The host decides which engines may execute.
-3. [Generate the index](publisher-validation.md#generate-the-uai-player-index) from the verified archives outside the checkout. Verify shelf order, search, links and download permissions with a clean player. Publish the reviewed output as `index.json` alongside the matching directory revision.
+3. [Generate the index](publisher-validation.md#generate-the-uai-player-index) from the verified archives outside the checkout. Verify the order of categories and editions, search, links and download permissions with a clean player. Publish the reviewed output as `index.json` alongside the matching directory revision.
 
 A website deployment is a separate operation. Keep the previous reviewed catalog revision available for rollback.

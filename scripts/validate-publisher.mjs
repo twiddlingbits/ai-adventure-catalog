@@ -70,7 +70,7 @@ function validateEdition(root,selector,relative,packed,budget){
   if(!packed)for(const name of ['tests','NOTES.md','ART-PROMPTS.md'])allowed.add(name)
   const media=new Set()
   if(thinking){
-    // Only the existing kit's simple front matter is supported in this four-game cutover.
+    // Read public identity from the kit’s simple front matter without running the module.
     const head=/^---\r?\n([\s\S]*?)\r?\n---(?:\r?\n|$)/.exec(source)?.[1]
     const header=name=>{
       const hits=head?.split(/\r?\n/).filter(line=>line.startsWith(name+':'))??[]

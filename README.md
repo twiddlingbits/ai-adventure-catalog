@@ -1,12 +1,22 @@
 # Universal Adventure Catalog
 
-The Universal Adventure Catalog is a directory of text adventures for the [Universal Adventure Interface (UAI)](https://github.com/twiddlingbits/universal-adventure-interface). It tells Take a Lantern and the UAI terminal and browser players which games are available and where to find each edition.
+The Universal Adventure Catalog is a directory of text adventures that use the [Universal Adventure Interface (UAI)](https://github.com/twiddlingbits/universal-adventure-interface). It tells Take a Lantern and the UAI terminal and browser players which games are available and where to find each edition.
 
 [Play on Take a Lantern](https://www.takealantern.com/) · [View the catalog](catalog.json) · [Submit a game](docs/contributing.md)
 
+## Who does what
+
+| Who | Responsibility |
+| --- | --- |
+| Game authors and publishers | Create and test games. Keep the game files, artwork and audio in their own repositories and publish releases. |
+| [Classic Adventure Kit](https://github.com/twiddlingbits/classic-adventure-kit) and [AI Adventure Kit](https://github.com/twiddlingbits/ai-adventure-kit) | Provide the game engines and tools for writing, testing and validating adventures. |
+| Universal Adventure Catalog | Lists reviewed games from any publisher and links each edition to a specific release. |
+| [Universal Adventure Interface](https://github.com/twiddlingbits/universal-adventure-interface) | Defines how players and engines work together. Its terminal and browser players can load and run compatible games. |
+| [Take a Lantern](https://www.takealantern.com/) | Chooses which games to host and which engines to run on the website. |
+
 ## Where the games live
 
-Authors keep their games, artwork, audio and tests in their own repositories. One game can have several editions. For example, *The Hollow That Answers* has a Classic edition that follows written rules and a Thinking edition run by an AI Game Master.
+One game can have several editions. For example, *The Hollow That Answers* has a Classic edition that follows written rules and a Thinking edition run by an AI Game Master.
 
 | Game repository | What you’ll find there |
 | --- | --- |
@@ -16,8 +26,10 @@ Authors keep their games, artwork, audio and tests in their own repositories. On
 
 ## Submit an adventure
 
-You can write a game with [Classic Adventure Kit](https://github.com/twiddlingbits/classic-adventure-kit) or [AI Adventure Kit](https://github.com/twiddlingbits/ai-adventure-kit). [Publish your game](docs/publishing.md) in your own repository, then [request a catalog review](docs/contributing.md) with a link to your GitHub release.
+Anyone can submit a game. [Publish your game](docs/publishing.md) in your own repository, then [request a catalog review](docs/contributing.md) with a link to your GitHub release. Take a Lantern reviews games separately for hosting.
 
 ## How it works
 
-[`catalog.json`](catalog.json) groups games into Thinking, Classic and Original adventures. It sets the order in which games appear and identifies the release that contains each edition. The [maintainer guide](docs/maintaining.md) explains how to check the releases and generate `index.json` so players can search the catalog without downloading any games.
+[`catalog.json`](catalog.json) groups games into Thinking, Classic and Original adventures. Each entry in `categories` has an ordered list of `editions`. Each edition names a `package` and a `gameKey`. The package identifies a specific release, and the key selects a listing inside it. This lets the catalog include individual editions from a larger collection.
+
+The [maintainer guide](docs/maintaining.md) explains how to check releases and generate `index.json` so players can search the catalog without downloading any games.

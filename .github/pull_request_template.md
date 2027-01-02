@@ -1,6 +1,6 @@
 ## Catalog change
 
-Which shelf, package and game does this change? Link the reviewed publisher release and its listing. Include the archive checksum, credits, distribution terms and playtest results.
+Which category, package and edition does this change? Link the reviewed publisher release and its listing. Include the archive checksum, credits, distribution terms and playtest results.
 
 - [ ] I changed only `catalog.json`.
 - [ ] I checked the package and game keys against the publisher’s manifest.

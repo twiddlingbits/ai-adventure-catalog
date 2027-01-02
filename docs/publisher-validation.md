@@ -1,15 +1,15 @@
-# Check an AW UAI Kit Adventures release
+# Check a Classic or Thinking game release
 
 Use the validator in a reviewed catalog checkout. Give it the publisher source and a separate, verified extraction of the release archive. It reads the files as data without installing or running the game.
 
 ```sh
-node scripts/validate-publisher.mjs ../aw-uai-kit-adventures
-node scripts/validate-publisher.mjs ../aw-uai-kit-adventures ../extracted/package
+node scripts/validate-publisher.mjs ../your-game
+node scripts/validate-publisher.mjs ../your-game ../extracted/package
 ```
 
-Supply a previously verified extraction of the package as the final argument. The directory contains `package.json`. The validator reads the package’s `uai.listings` map. Selectors, folders and public game IDs have separate purposes. Each combination of game ID and edition must be unique.
+Supply a previously verified extraction of the package as the final argument. The directory contains `package.json`. The validator reads the package’s `uai.listings` map. Each game key points to a listing file. The key can differ from the folder name and the public game ID. Each combination of game ID and edition must be unique.
 
-Each listing supplies `id`, `edition`, `title`, `entry`, `engine`, `requires`, `description`, `difficulty`, `duration` and `updated`. The adjacent `cover.webp` is required. Compare title and ID to the JSON document or Markdown front matter. For these four editions only, the supported inputs are `adventure.cak.json` with no required service and `module.aak.md` with the AI service. A source-only `game.cak.ts` and `setting.ts` may accompany the reviewed Classic rules. No TypeScript or test files belong in the playable package.
+Each listing supplies `id`, `edition`, `title`, `entry`, `engine`, `requires`, `description`, `difficulty`, `duration` and `updated`. The adjacent `cover.webp` is required. Compare title and ID to the JSON document or Markdown front matter. Classic Adventure Kit uses `adventure.cak.json` with no required service. AI Adventure Kit uses `module.aak.md` with the AI service. A source-only `game.cak.ts` and `setting.ts` may accompany the reviewed Classic rules. No TypeScript or test files belong in the playable package.
 
 The check enforces manifest membership for images, video, narration and effects. It verifies file headers and compares SHA-256 digests for every launch file against the reviewed source. The two sets must agree even if an entire optional resource directory was omitted from the package. Cover and media header checks do not prove files render correctly. Run kit content validation and gameplay tests separately. The source checkout remains the review boundary for story content, rights and authoring alternatives.
 
@@ -25,6 +25,11 @@ Keep selection and release pins in [catalog.json](../catalog.json). Generate the
 node scripts/public-index.mjs /path/to/archives /path/to/index.json
 ```
 
-The default result includes website links and no downloads. Append the full SHA-256 of each release cleared for public download as a separate argument. Review the package, notices, availability without credentials, engine requirements and links first. A package update requires a fresh decision. Keep web-only packages out of the download list. The generator checks each archive against the catalog digest and reads only package and listing JSON without extracting files or executing game code. It publishes only the selected metadata and approved download records.
+By default, the index lists the selected editions without download or website links. Verify the package, notices, availability without credentials, engine requirements and website paths before adding either kind of link.
+
+- To approve a download, append the archive’s full SHA-256 as a separate argument. That approval covers the entire package. Review it again when the archive changes.
+- For each edition confirmed on Take a Lantern, append `--hosted=id/edition`, for example `--hosted=dragon/thinking`. Use the public ID and edition from the listing.
+
+The generator checks each archive against the catalog checksum and reads only the package and listing JSON. It never extracts game files or runs publisher code. A host reviews executable engines separately.
 
 Check the staged result with the matching UAI CLI and a fresh install. Verify the website paths before promoting the generated `index.json` to the catalog repository root. A new catalog revision, publication of the index and a website deployment are separate actions. Do not check archive caches, private manifests, access tokens or unpublished game files into this repository.

@@ -9,18 +9,21 @@ import {checkSubmission, readCatalog} from '../scripts/validate.mjs'
 const json = readFileSync(new URL('../catalog.json',import.meta.url),'utf8')
 
 test('the public directory is sufficient without installed kits or game files', () => {
-  const shelves = readCatalog(json)
-  assert.deepEqual(Object.keys(shelves), ['thinking','classic','original'])
-  for (const shelf of Object.values(shelves)) assert.ok(shelf.length)
+  const categories = readCatalog(json)
+  assert.deepEqual(Object.keys(categories), ['thinking','classic','original'])
+  for (const category of Object.values(categories)) assert.ok(category.length)
 })
 
 test('reject invalid pins, unlisted packages, repeated selectors and unsafe names', () => {
   for (const edit of [
-    c => c.shelves.pop(),
-    c => c.shelves[0].games.push(c.shelves[0].games[0]),
-    c => c.shelves[1].games[0].package = 'missing',
-    c => c.shelves[0].games[0].game = '../folder',
-    c => c.shelves[0].games[0].entry = 'code.js',
+    c => { c.shelves = c.categories; delete c.categories },
+    c => { const group = c.categories[0]; group.games = group.editions; delete group.editions },
+    c => { const item = c.categories[0].editions[0]; item.game = item.gameKey; delete item.gameKey },
+    c => c.categories.pop(),
+    c => c.categories[0].editions.push(c.categories[0].editions[0]),
+    c => c.categories[1].editions[0].package = 'missing',
+    c => c.categories[0].editions[0].gameKey = '../folder',
+    c => c.categories[0].editions[0].entry = 'code.js',
     c => c.packages.extra = c.packages['lantern-games'],
     c => c.packages['lantern-games'].asset = '../release.tgz',
     c => c.packages['lantern-games'].github = 'https://example.org',
@@ -41,7 +44,7 @@ test('a submission may add a selector but cannot remove entries or add files', t
     const cwd = join(root, name)
     mkdirSync(cwd)
     const data = JSON.parse(json)
-    change?.(data.shelves[0].games)
+    change?.(data.categories[0].editions, data)
     writeFileSync(join(cwd,'catalog.json'), JSON.stringify(data))
     mkdirSync(join(cwd,'scripts'))
     writeFileSync(join(cwd,'scripts/example.mjs'), file ?? 'throw Error("never run")')
@@ -53,9 +56,24 @@ test('a submission may add a selector but cannot remove entries or add files', t
     return cwd
   }
   const base = repo('base')
-  const add = repo('add', games => games.push({package:'lantern-games',game:'sample-thinking'}))
-  assert.ok(checkSubmission(base,add).thinking.includes('sample-thinking'))
-  const remove = repo('remove', games => games.pop())
+  const add = repo('add', games => games.push({package:'lantern-games',gameKey:'sample-thinking'}))
+  assert.ok(checkSubmission(base,add).thinking.includes('lantern-games/sample-thinking'))
+  const author = (data) => {
+    data.packages['harbor-games'] = {github:'example/harbor-games',release:'v1',
+      asset:'harbor-games-1.0.0.tgz',sha256:'b'.repeat(64)}
+  }
+  const independent = repo('independent', (editions, data) => {
+    author(data)
+    editions.push({...editions[0], package:'harbor-games'})
+  })
+  const keys = checkSubmission(base, independent).thinking
+  assert.ok(keys.includes('harbor-games/' + keys[0].split('/')[1]))
+  const redirected = repo('redirected', (editions, data) => {
+    author(data)
+    editions[0].package = 'harbor-games'
+  })
+  assert.throws(() => checkSubmission(base,redirected), /removals/)
+  const remove = repo('remove', editions => editions.pop())
   assert.throws(() => checkSubmission(base,remove), /removals/)
   const changed = repo('changed',null,'throw Error("untrusted")')
   assert.throws(() => checkSubmission(base,changed), /Change only catalog.json/)

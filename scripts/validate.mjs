@@ -17,7 +17,7 @@ function checkout(path) {
   const index = entries.findIndex(entry => /^100644 blob [0-9a-f]+\tcatalog\.json$/.test(entry))
   if (index < 0) throw Error('Expected a regular catalog.json')
   entries.splice(index, 1)
-  return {entries, shelves:readCatalog(git('show', 'HEAD:catalog.json'))}
+  return {entries, categories:readCatalog(git('show', 'HEAD:catalog.json'))}
 }
 
 export function checkSubmission(original, candidate) {
@@ -26,14 +26,14 @@ export function checkSubmission(original, candidate) {
   // Each directory entry includes the hash of its complete subtree.
   if (before.entries.join('\0') !== after.entries.join('\0'))
     throw Error('Change only catalog.json. Send game files to the publisher.')
-  for (const [shelf, keys] of Object.entries(before.shelves))
-    if (keys.some(key => !after.shelves[shelf].includes(key)))
+  for (const [category, keys] of Object.entries(before.categories))
+    if (keys.some(key => !after.categories[category].includes(key)))
       throw Error('Review removals separately from submissions.')
-  return after.shelves
+  return after.categories
 }
 
 if (import.meta.main) {
-  const shelves = process.argv[2] ? checkSubmission(base, resolve(process.argv[2]))
+  const categories = process.argv[2] ? checkSubmission(base, resolve(process.argv[2]))
     : readCatalog(readFileSync(resolve(base,'catalog.json'), 'utf8'))
-  console.log(Object.entries(shelves).map(([id, games]) => id + ' ' + games.length).join(', '))
+  console.log(Object.entries(categories).map(([id, games]) => id + ' ' + games.length).join(', '))
 }
