@@ -1,6 +1,8 @@
 # Universal Adventure Catalog
 
-The Universal Adventure Catalog is a directory of text adventures that use the [Universal Adventure Interface (UAI)](https://github.com/twiddlingbits/universal-adventure-interface). It tells Take a Lantern and the UAI terminal and browser players which games are available and where to find each edition.
+The Universal Adventure Catalog is a directory of text adventures that use the [Universal Adventure Interface (UAI)](https://github.com/twiddlingbits/universal-adventure-interface). You can browse games ranging from a 1970s classic like *Colossal Cave Adventure* to an illustrated RPG run by an AI Game Master.
+
+With UAI, you can publish an adventure once and make it playable in a browser, a terminal, or someone else’s app. The catalog tells Take a Lantern and other apps where to find each edition and which engine it needs.
 
 [Play on Take a Lantern](https://www.takealantern.com/) · [View the catalog](catalog.json) · [Submit a game](docs/contributing.md) · [Requirements](REQUIREMENTS.md)
 
@@ -11,7 +13,7 @@ The Universal Adventure Catalog is a directory of text adventures that use the [
 | Game authors and publishers | Create and test games. Keep the game files, artwork and audio in their own repositories and publish releases. |
 | [Classic Adventure Kit](https://github.com/twiddlingbits/classic-adventure-kit) and [AI Adventure Kit](https://github.com/twiddlingbits/ai-adventure-kit) | Provide the game engines and tools for writing, testing and validating adventures. |
 | Universal Adventure Catalog | Lists reviewed games from any publisher and links each edition to a specific release. |
-| [Universal Adventure Interface](https://github.com/twiddlingbits/universal-adventure-interface) | Defines how players and engines work together. Its terminal and browser players can load and run compatible games. |
+| [Universal Adventure Interface](https://github.com/twiddlingbits/universal-adventure-interface) | Defines how a host app and a game engine work together. Its terminal and browser players can load and run compatible games. |
 | [Take a Lantern](https://www.takealantern.com/) | Publishes games from the Universal Adventure Catalog. Maintains a list of trusted game engines. |
 
 ## Where the games live
@@ -50,8 +52,8 @@ Follow the [publishing guide](docs/publishing.md) to build and attach `<package-
 | --- | --- |
 | `version` | The catalog format version. Use `1`. |
 | `packages` | One entry per game package. Each key must match the `name` in that package’s `package.json`. |
-| `github` | The public GitHub repository in `owner/repository` form. |
-| `release` | Use `"latest"` to follow published releases or a specific Git tag to pin one release. |
+| `github` | The public repository in `owner/repository` form. You must attach the game package (`.tgz`) to a **public GitHub Release** in this repository. |
+| `release` | Use `"latest"` to follow the newest full GitHub Release with a matching package, or specify a release’s Git tag to pin it. |
 | `asset` | For a pin only, the exact filename of the attached `.tgz` archive. |
 | `sha256` | For a pin only, the archive’s SHA-256 checksum as 64 lowercase hexadecimal characters. |
 
