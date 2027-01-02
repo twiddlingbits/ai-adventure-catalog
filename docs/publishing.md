@@ -33,7 +33,7 @@ Your `release:prepare` script runs with your permissions. Run it only in a revie
 | Setting in `uaiRelease` | Use |
 | --- | --- |
 | `github` | Public GitHub owner and repository in lowercase, such as `your-account/harbor-games` |
-| `packageDir` | Directory containing the game package manifest. Defaults to the repository root. |
+| `packageDir` | Directory containing the game package manifest after preparation. Defaults to the repository root. |
 | `tagPrefix` | Prefix before the package version. Defaults to `v`. Give each package in a collection a distinct prefix. |
 | `notices` | Optional array of paths to trusted text or Markdown notices to include alongside the archive |
 
