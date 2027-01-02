@@ -1,9 +1,12 @@
-# UAI Adventure Catalog
+# Universal Adventure Catalog
 
-The [catalog](catalog.json) selects the editions and reading order for [Take a Lantern](https://www.takealantern.com/). Thinking and Classic game folders contain source, listings, covers and tests. The Original shelf points to historical publisher packages. See [release status](docs/development-releases.md) for availability.
+The [catalog](catalog.json) selects the editions and their order for Universal Adventure Interface (UAI) players, including Take a Lantern. Edit this file to change the three shelves. Each entry points to a reviewed publisher package. See [release status and index generation](docs/development-releases.md).
 
-- **AI adventures** use the Thinking engine in [AI Adventure Kit](https://github.com/twiddlingbits/ai-adventure-kit). You write a module in plain English. An AI Game Master plays the characters and decides what happens when players try something.
+- **Thinking adventures** use the Thinking engine in [AI Adventure Kit](https://github.com/twiddlingbits/ai-adventure-kit). You write a module in plain English. An AI Game Master plays the characters and decides what happens when players try something.
 - **Classic adventures** use [Classic Adventure Kit](https://github.com/twiddlingbits/classic-adventure-kit). You write the rules in JSON or TypeScript. A parser turns the player’s words into actions and your rules decide what happens.
+- **Original adventures** run historical games through compatible engines. The publisher supplies the edition, its game data and the engine.
+
+The game folders here support submissions and regression tests. For the UAI release, update the playable files in the owning publisher project and pin the reviewed package here. Generate the public index from the catalog. Keep private downloads out of the index.
 
 ## Submit an adventure
 
