@@ -16,15 +16,17 @@ With UAI, you can publish an adventure once and make it playable in a browser, a
 | [Universal Adventure Interface](https://github.com/twiddlingbits/universal-adventure-interface) | Defines how a host app and a game engine work together. Its terminal and browser players can load and run compatible games. |
 | [Take a Lantern](https://www.takealantern.com/) | Publishes games from the Universal Adventure Catalog. Maintains a list of trusted game engines. |
 
-## Where the games live
+## Where games are published
 
-One game can have several editions. For example, *The Hollow That Answers* has a Classic edition that follows written rules and a Thinking edition run by an AI Game Master.
+Game authors maintain their own GitHub repositories and publish their games as downloadable packages using GitHub Releases. The Universal Adventure Catalog lists these packages and automatically discovers the games declared in each one.
 
-| Game repository | What you’ll find there |
-| --- | --- |
-| [Anthony Wood’s kit adventures](https://github.com/twiddlingbits/aw-uai-kit-adventures) | *The Dragon’s Small Lair*, *Telling the Bees* and both editions of *The Hollow That Answers* |
-| [Anthony Wood’s early adventures](https://github.com/twiddlingbits/uai-ports-aw-early-adventures) | Four TRS-80 games from 1983 |
-| [Original Adventure Collection](https://github.com/twiddlingbits/original-adventure-collection) | Two editions of *Colossal Cave Adventure* and the Scott Adams adventures |
+A package can contain multiple games, editions and game engines.
+
+### Example game repositories
+
+- [Anthony Wood’s kit adventures](https://github.com/twiddlingbits/aw-uai-kit-adventures) — Classic and AI-powered adventures.
+- [Anthony Wood’s early adventures](https://github.com/twiddlingbits/uai-ports-aw-early-adventures) — Four TRS-80 games from 1983.
+- [Original Adventure Collection](https://github.com/twiddlingbits/original-adventure-collection) — Colossal Cave and Scott Adams adventures.
 
 ## Submit an adventure
 
