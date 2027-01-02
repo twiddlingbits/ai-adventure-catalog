@@ -26,7 +26,9 @@ One game can have several editions. For example, *The Hollow That Answers* has a
 
 ## Submit an adventure
 
-Anyone can submit a game. [Publish your game](docs/publishing.md) in your own repository, then [request a catalog review](docs/contributing.md) with a link to your GitHub release.
+Anyone can submit a game. **You must attach your game package to a public GitHub Release.** A link to the source repository alone isn’t enough.
+
+Follow the [publishing guide](docs/publishing.md) to build and attach `<package-name>-<version>.tgz`, then [request a catalog review](docs/contributing.md) with a link to the published release.
 
 ## How it works
 
