@@ -3,21 +3,15 @@
   "packages": {
     "lantern-games": {
       "github": "twiddlingbits/aw-uai-kit-adventures",
-      "release": "v0.1.0-preview.1",
-      "asset": "lantern-games-0.1.0-preview.1.tgz",
-      "sha256": "6475ecbaaa5591a47ecb17bfb0c59dd6938d1cf19e19c658276aa2cd4539ebd6"
+      "release": "latest"
     },
     "aw-early-adventures": {
       "github": "twiddlingbits/uai-ports-aw-early-adventures",
-      "release": "v0.1.0-local.15",
-      "asset": "aw-early-adventures-0.1.0-local.15.tgz",
-      "sha256": "75e266744a30be03f429b7f31a83e49d7d7102e4e38c6312fdf821ce9b13886b"
+      "release": "latest"
     },
     "colossal-cave-1977": {
       "github": "twiddlingbits/original-adventure-collection",
-      "release": "colossal-cave-1977-v0.1.0-experimental.7",
-      "asset": "colossal-cave-1977-0.1.0-experimental.7.tgz",
-      "sha256": "781b242a68d244f0cac57ef644bc2ed957bc81d0b8062db28f5450f5820b163c"
+      "release": "latest"
     }
   }
 }

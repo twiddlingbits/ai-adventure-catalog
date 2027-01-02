@@ -13,7 +13,7 @@ const clean=s=>typeof s==='string'&&s.trim().length>0&&!/[\x00-\x1f\x7f-\x9f]/.t
 export function publicIndex(catalog,inspect,approved=[],hostedKeys=[]){
   const allowed=new Set(approved),hosted=new Set(hostedKeys)
   const packages={},seen=new Set(),groups={thinking:[],classic:[],original:[]}
-  for(const [name,record] of Object.entries(releases(catalog))){
+  for(const [name,record] of Object.entries(releases(catalog,{resolved:true}))){
     const listings=inspect(name,record)
     assert.ok(listings&&typeof listings==='object'&&!Array.isArray(listings)&&
       Object.keys(listings).length,'Expected at least one listing per package')
@@ -42,15 +42,18 @@ export function publicIndex(catalog,inspect,approved=[],hostedKeys=[]){
   return {version:1,packages,shelves}
 }
 
+export function inspectArchive(folder,name,record){
+  return JSON.parse(execFileSync(process.platform==='win32'?'python':'python3',
+    ['-I',join(import.meta.dirname,'listings.py'),join(folder,record.asset),record.sha256,name],
+    {encoding:'utf8',stdio:'pipe',maxBuffer:4*1024*1024}))
+}
+
 if(import.meta.main){
   const {positionals:[folder,output,...allowed],values}=parseArgs({
     allowPositionals:true,options:{hosted:{type:'string',multiple:true}}
   })
   assert.ok(folder&&output,'Usage: node scripts/public-index.mjs <archive-folder> <new-index.json> [approved-sha256 ...] [--hosted=id/edition ...]')
-  const catalog=JSON.parse(readFileSync(new URL('../catalog.json',import.meta.url),'utf8'))
-  const index=publicIndex(catalog,(name,record)=>JSON.parse(execFileSync(
-    process.platform==='win32'?'python':'python3',
-    [join(import.meta.dirname,'listings.py'),join(folder,record.asset),record.sha256,name],
-    {encoding:'utf8',maxBuffer:4*1024*1024})),allowed,values.hosted)
+  const catalog=JSON.parse(readFileSync(join(folder,'..','resolved-catalog.json'),'utf8'))
+  const index=publicIndex(catalog,(name,record)=>inspectArchive(folder,name,record),allowed,values.hosted)
   writeFileSync(output,JSON.stringify(index,null,2)+'\n',{flag:'wx'})
 }

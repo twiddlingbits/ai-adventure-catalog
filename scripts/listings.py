@@ -41,6 +41,8 @@ def listings(path, digest, name):
     manifest = files.pop("./package.json")
     if manifest["name"] != name:
         raise ValueError("Package name mismatch")
+    if path.name != f"{name}-{manifest['version']}.tgz":
+        raise ValueError("Archive name does not match package version")
     entries = manifest["uai"]["listings"]
     if not isinstance(entries, dict) or not entries:
         raise ValueError("Expected at least one listing per package")

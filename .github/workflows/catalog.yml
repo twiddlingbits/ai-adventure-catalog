@@ -34,5 +34,16 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: /catalog.json
-      - if: github.event_name == 'pull_request'
-        run: node scripts/validate.mjs candidate
+      - name: Check a submission or a generated refresh
+        if: github.event_name == 'pull_request'
+        env:
+          REFRESH: ${{ github.event.pull_request.head.repo.full_name == github.repository && startsWith(github.head_ref, 'automation/game-releases-') && github.event.pull_request.user.login == 'github-actions[bot]' }}
+        run: |
+          if [[ "$REFRESH" == true ]]; then
+            files() {
+              git -C "$1" ls-tree HEAD | grep -vE $'\t(index|resolved-catalog)[.]json$'
+            }
+            diff <(files .) <(files candidate)
+          else
+            node scripts/validate.mjs candidate
+          fi

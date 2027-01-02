@@ -19,10 +19,10 @@ Require `updated` in a published listing. Record the last change to the playable
 
 ## Generate the UAI player index
 
-Keep the package references in [catalog.json](../catalog.json). The index includes every game declared in `package.json` under `uai.listings`. Each `listing.json` in the archive must be declared exactly once. An unknown engine or duplicate game ID and edition pair stops generation. From the repository root, with Node 24 and Python 3 installed, run the following command with a new destination file.
+Keep the package references in [catalog.json](../catalog.json). The index includes every game declared in `package.json` under `uai.listings`. Each `listing.json` in the archive must be declared exactly once. An unknown engine or duplicate game ID and edition pair stops generation. With Node.js 24 and Python 3 installed, [refresh the catalog](maintaining.md#refresh-the-catalog) into a new folder. To rebuild the index from the verified local archives in that folder, run the following command with a new destination file.
 
 ```sh
-node scripts/public-index.mjs /path/to/archives /path/to/index.json
+node scripts/public-index.mjs ../refresh/archives ../refresh/checked-index.json
 ```
 
 By default, the index lists all editions without download or website links. Verify the package, notices, availability without credentials, engine requirements and website paths before adding either kind of link.
@@ -30,6 +30,6 @@ By default, the index lists all editions without download or website links. Veri
 - To approve a download, append the archive’s full SHA-256 as a separate argument. That approval covers the entire package. Review it again when the archive changes.
 - For each edition confirmed on Take a Lantern, append `--hosted=id/edition`, for example `--hosted=dragon/thinking`. Use the public ID and edition from the listing.
 
-The generator checks each archive against the catalog checksum and reads only the package and listing JSON. It never extracts game files or runs publisher code. A host reviews executable engines separately.
+The generator reads `resolved-catalog.json` alongside the `archives` directory. It checks each archive against its recorded checksum and reads only the package and listing JSON. It never extracts game files or runs publisher code. A host reviews executable engines separately.
 
 Check the staged result with the matching UAI CLI and a fresh install. Verify the website paths before promoting the generated `index.json` to the catalog repository root. A new catalog revision, publication of the index and a website deployment are separate actions. Do not check archive caches, private manifests, access tokens or unpublished game files into this repository.

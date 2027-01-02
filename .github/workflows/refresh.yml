@@ -1,0 +1,47 @@
+name: Refresh game releases
+on:
+  schedule:
+    - cron: '21 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+concurrency: refresh-game-releases
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - name: Check published archives without running game code
+        run: |
+          if [[ ! -f index.json || ! -f resolved-catalog.json ]]; then
+            echo 'Waiting for the initial catalog release.'
+            exit 0
+          fi
+          node scripts/refresh.mjs "$RUNNER_TEMP/refresh" --previous=index.json
+          if ! cmp -s resolved-catalog.json "$RUNNER_TEMP/refresh/resolved-catalog.json"; then
+            cp "$RUNNER_TEMP/refresh/"{resolved-catalog,index}.json .
+          fi
+      - name: Propose changed releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- index.json resolved-catalog.json; then exit 0; fi
+          open="$(gh pr list --base main --state open --json headRefName --jq '[.[] | select(.headRefName | startswith("automation/game-releases-"))] | length')"
+          if [[ "$open" != 0 ]]; then echo 'A refresh is already pending.'; exit 0; fi
+          branch="automation/game-releases-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          git switch -c "$branch"
+          git -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m 'Refresh published game releases' -- resolved-catalog.json index.json
+          gh auth setup-git
+          git push origin "HEAD:refs/heads/$branch"
+          gh pr create --base main --head "$branch" --title 'Refresh published game releases' --body 'Check the changed packages and links. Only unchanged archives retain download approval. See docs/maintaining.md for the release steps.'

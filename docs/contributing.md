@@ -6,8 +6,8 @@
 
 Any publisher can submit a game that uses a supported engine. A new engine needs a separate review. You can open an issue as described above or propose the catalog change yourself.
 
-1. Find the publisher’s GitHub release, archive filename and SHA-256 checksum. Include only games intended for the catalog. Declare every game once under `uai.listings` in the package’s `package.json`.
-2. Edit [catalog.json](../catalog.json). Add the release once under `packages`, using the package name from its manifest. The catalog includes every listing in that package. For an update, change just the package’s release tag, archive filename and checksum.
+1. Publish the package in a GitHub release. Include only games intended for the catalog. Declare every game once under `uai.listings` in the package’s `package.json`.
+2. Edit [catalog.json](../catalog.json). Under `packages`, use the name from `package.json`. To track new releases, add a record such as `"harbor-games": {"github":"your-account/harbor-games","release":"latest"}`. The catalog picks up later releases during its regular refresh. For a fixed version, use the [exact release reference](development-releases.md).
 3. Run `node scripts/validate.mjs` using Node.js 24 or later. Open a catalog pull request with only the change to `catalog.json`. Include the release link, permissions and test results.
 
 Two packages can use the same game key. Each public game ID and edition pair must be unique. Keep stories, rules, art and walkthroughs with the publisher. See the [maintainer checklist](maintaining.md) for review and index generation.

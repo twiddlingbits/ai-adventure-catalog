@@ -20,7 +20,7 @@ export function engineName(engine) {
 
 const fields = (entry, keys) => assert.deepEqual(Object.keys(entry).sort(), keys.split(' ').sort())
 
-export function releases(catalog) {
+export function releases(catalog, {resolved=false}={}) {
   fields(catalog, 'version packages')
   assert.equal(catalog.version, 1)
   const {packages} = catalog
@@ -28,8 +28,13 @@ export function releases(catalog) {
     Object.keys(packages).length, 'Expected a nonempty package directory')
   for (const [name, record] of Object.entries(packages)) {
     assert.match(name, /^[a-z0-9][a-z0-9-]{0,80}$/)
-    fields(record, 'github release asset sha256')
     assert.match(record.github, /^[a-z0-9-]+\/[a-z0-9-]+$/)
+    if (record.release === 'latest') {
+      assert.ok(!resolved, 'Resolve latest before indexing')
+      fields(record, 'github release')
+      continue
+    }
+    fields(record, 'github release asset sha256')
     assert.match(record.release, /^[A-Za-z0-9][A-Za-z0-9_.+-]{0,100}$/)
     assert.match(record.asset, /^[A-Za-z0-9][A-Za-z0-9_.+-]{0,174}\.tgz$/)
     assert.match(record.sha256, /^[a-f0-9]{64}$/)
