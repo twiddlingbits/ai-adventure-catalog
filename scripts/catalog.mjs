@@ -30,7 +30,7 @@ export function selections(catalog){
       seen.add(key)
       used.add(item.package)
       if(shelf.id==='original')return key
-      assert.equal(item.package,'lantern-games','Expected a Lantern Games folder')
+      assert.equal(item.package,'lantern-games','Expected a lantern-games package selector')
       return item.game
     })
   }

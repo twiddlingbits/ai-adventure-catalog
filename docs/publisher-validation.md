@@ -1,10 +1,10 @@
-# Check a Lantern Games release
+# Check an AW UAI Kit Adventures release
 
 Use the validator in a reviewed catalog checkout. Give it the publisher source and a separate, verified extraction of the release archive. It reads the files as data without installing or running the game.
 
 ```sh
-node scripts/validate-publisher.mjs ../lantern-games
-node scripts/validate-publisher.mjs ../lantern-games ../extracted/package
+node scripts/validate-publisher.mjs ../aw-uai-kit-adventures
+node scripts/validate-publisher.mjs ../aw-uai-kit-adventures ../extracted/package
 ```
 
 Supply a previously verified extraction of the package as the final argument. The directory contains `package.json`. The validator reads the package’s `uai.listings` map. Selectors, folders and public game IDs have separate purposes. Each combination of game ID and edition must be unique.

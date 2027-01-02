@@ -15,10 +15,10 @@ This directory tells players which adventures are available and where to find th
 }
 ```
 
-The package record gives the GitHub repository, release, archive filename and SHA-256 checksum. The [publisher’s manifest](https://github.com/twiddlingbits/lantern-games/blob/main/package.json) points to the [game listing](https://github.com/twiddlingbits/lantern-games/blob/main/the-hollow-that-answers-classic/listing.json).
+The package record gives the GitHub repository, release, archive filename and SHA-256 checksum. The [publisher’s manifest](https://github.com/twiddlingbits/aw-uai-kit-adventures/blob/main/package.json) points to the [game listing](https://github.com/twiddlingbits/aw-uai-kit-adventures/blob/main/the-hollow-that-answers-classic/listing.json).
 
 Players browse a generated `index.json` without downloading the games. [Release instructions](docs/maintaining.md) explain how to build and verify it.
 
 ## Submit an adventure
 
-Keep your game in your own repository. [Request a catalog review](docs/contributing.md) with a link to your release. [Lantern Games](https://github.com/twiddlingbits/lantern-games) is one publisher in the directory.
+Keep your game in your own repository. [Request a catalog review](docs/contributing.md) with a link to your release. [AW UAI Kit Adventures](https://github.com/twiddlingbits/aw-uai-kit-adventures) is one publisher in the directory.

@@ -22,8 +22,8 @@ You must have the right to grant that permission for everything you submit, incl
 
 ## Game files
 
-The [publisher manifest](https://github.com/twiddlingbits/lantern-games/blob/main/package.json) links game keys to their listings. The [cover guide](adventure-cards.md#prepare-the-cover) and [publisher checks](publisher-validation.md) describe the files a host needs.
+The [publisher manifest](https://github.com/twiddlingbits/aw-uai-kit-adventures/blob/main/package.json) links game keys to their listings. The [cover guide](adventure-cards.md#prepare-the-cover) and [publisher checks](publisher-validation.md) describe the files a host needs.
 
 ## Example `listing.json`
 
-See [Telling the Bees](https://github.com/twiddlingbits/lantern-games/blob/main/telling-the-bees-thinking/listing.json) for a Thinking listing and [The Hollow That Answers](https://github.com/twiddlingbits/lantern-games/blob/main/the-hollow-that-answers-classic/listing.json) for a Classic listing.
+See [Telling the Bees](https://github.com/twiddlingbits/aw-uai-kit-adventures/blob/main/telling-the-bees-thinking/listing.json) for a Thinking listing and [The Hollow That Answers](https://github.com/twiddlingbits/aw-uai-kit-adventures/blob/main/the-hollow-that-answers-classic/listing.json) for a Classic listing.

@@ -2,13 +2,13 @@
   "version": 1,
   "packages": {
     "lantern-games": {
-      "github": "twiddlingbits/lantern-games",
+      "github": "twiddlingbits/aw-uai-kit-adventures",
       "release": "v0.1.0-preview.1",
       "asset": "lantern-games-0.1.0-preview.1.tgz",
       "sha256": "6475ecbaaa5591a47ecb17bfb0c59dd6938d1cf19e19c658276aa2cd4539ebd6"
     },
     "aw-youth-adventures": {
-      "github": "twiddlingbits/aw-adv-dist",
+      "github": "twiddlingbits/uai-ports-aw-early-adventures",
       "release": "v0.1.0-local.14",
       "asset": "aw-youth-adventures-0.1.0-local.14.tgz",
       "sha256": "e3bf25352d75c3b0af1c0b6548acd888256eaf4424f0e6965183ecd0c6ad2b50"
