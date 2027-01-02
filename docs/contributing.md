@@ -1,8 +1,10 @@
 # Submit an adventure
 
-**Have a game to share?** Follow the [Lantern Games submission checklist](https://github.com/twiddlingbits/lantern-games/blob/main/docs/contributing.md). Open one pull request there with the game files, credits and playtest results. The publisher prepares the release. Maintainers add it to this directory.
+Publish your game in your own repository. [Open a catalog issue](https://github.com/twiddlingbits/universal-adventure-catalog/issues/new) with a link to your release, the game listing, credits, permissions and playtest results. Keep the source and media in your repository. A request for review does not by itself grant permission to republish your game. Catalog inclusion and hosting are separate decisions.
 
 ## List a published game
+
+Maintainers check that the package and engine are supported first. The current Classic and Thinking shelves accept the `lantern-games` package. A different publisher needs a separate compatibility review and a change to the validation rules before its games can be listed.
 
 1. Find the publisher’s GitHub release, archive filename and SHA-256 checksum. Check the release permissions and the game’s key in the package’s `uai.listings` map.
 2. Edit [catalog.json](../catalog.json). Reference the release once in `packages`. Add the package name and game key to the appropriate shelf in `shelves`. If you update a shared release, check every game that uses it.

@@ -21,4 +21,4 @@ Players browse a generated `index.json` without downloading the games. [Release 
 
 ## Submit an adventure
 
-Send your game to [Lantern Games](https://github.com/twiddlingbits/lantern-games). To list an existing publisher release, follow the [catalog checklist](docs/contributing.md).
+Keep your game in your own repository. [Request a catalog review](docs/contributing.md) with a link to your release. [Lantern Games](https://github.com/twiddlingbits/lantern-games) is one publisher in the directory.
