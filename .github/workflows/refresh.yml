@@ -44,4 +44,4 @@ jobs:
           git -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m 'Refresh published game releases' -- resolved-catalog.json index.json
           gh auth setup-git
           git push origin "HEAD:refs/heads/$branch"
-          gh pr create --base main --head "$branch" --title 'Refresh published game releases' --body 'Check the changed packages and links. Only unchanged archives retain download approval. See docs/maintaining.md for the release steps.'
+          gh pr create --base main --head "$branch" --title 'Refresh published game releases' --body 'Check the changed packages and links. Only unchanged archives retain download approval. See https://github.com/twiddlingbits/universal-adventure-catalog#maintain-the-catalog for the release steps.'

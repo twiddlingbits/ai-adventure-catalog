@@ -26,4 +26,4 @@ Help players find text adventures that use the Universal Adventure Interface. An
 - Verify package identity, checksums, listing structure, supported engine names and unique edition identities. A malformed or ambiguous release must produce a clear error. The catalog does not test gameplay, guarantee an update works or roll back a game on the publisher’s behalf.
 - Keep catalog inclusion, permission to distribute an archive, website links and trust in executable code separate. Updating a game grants no new execution privileges.
 
-See [publishing a game](docs/publishing.md) and [maintaining the catalog](docs/maintaining.md) for procedures.
+See [Publish a game](README.md#publish-a-game) and [Maintain the catalog](README.md#maintain-the-catalog) for procedures.

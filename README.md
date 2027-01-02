@@ -4,7 +4,7 @@ The Universal Adventure Catalog is the authoritative list of publicly available 
 
 With UAI, you can publish an adventure once and make it playable in a browser, a terminal, or someone else’s app.
 
-[Play on Take a Lantern](https://www.takealantern.com/) · [View the catalog](catalog.json) · [Submit a game](docs/contributing.md) · [Requirements](REQUIREMENTS.md)
+[Play on Take a Lantern](https://www.takealantern.com/) · [View the catalog](catalog.json) · [Publish a game](#publish-a-game) · [Submit an adventure](#submit-an-adventure) · [Catalog format](#the-catalogjson-format) · [Maintenance](#maintain-the-catalog) · [Requirements](REQUIREMENTS.md)
 
 ## Who does what
 
@@ -18,25 +18,30 @@ With UAI, you can publish an adventure once and make it playable in a browser, a
 
 ## Where games are published
 
-Game authors maintain their own GitHub repositories and publish their games as downloadable packages using GitHub Releases. The Universal Adventure Catalog lists these packages and automatically discovers the games declared in each one.
-
-A package can contain multiple games, editions and game engines.
+Game authors maintain their own GitHub repositories and publish their games as downloadable packages using GitHub Releases. The catalog discovers every game listed in each package. A package can contain multiple games, editions and game engines.
 
 ### Example game repositories
 
-- [Anthony Wood’s kit adventures](https://github.com/twiddlingbits/aw-uai-kit-adventures) — Classic and AI-powered adventures.
-- [Anthony Wood’s early adventures](https://github.com/twiddlingbits/uai-ports-aw-early-adventures) — Four TRS-80 games from 1983.
+- [Some Adventure Kit games](https://github.com/twiddlingbits/aw-uai-kit-adventures) — Classic and AI-powered adventures.
 - [Original Adventure Collection](https://github.com/twiddlingbits/original-adventure-collection) — Colossal Cave and Scott Adams adventures.
 
 ## Submit an adventure
 
-Anyone can submit a game. **You must attach your game package to a public GitHub Release.** A link to the source repository alone isn’t enough.
+Anyone can submit a game. **Attach your game package to a public GitHub Release.** A source repository or Git tag alone isn’t enough. If you haven’t published a package yet, follow [Publish a game](#publish-a-game).
 
-Follow the [publishing guide](docs/publishing.md) to build and attach `<package-name>-<version>.tgz`, then [request a catalog review](docs/contributing.md) with a link to the published release.
+[Open a catalog issue](https://github.com/twiddlingbits/universal-adventure-catalog/issues/new) with the release link, listings, credits, permissions and playtest results. Mention any new engine so maintainers can review it.
+
+You can also open a pull request. Add your package to [`catalog.json`](catalog.json), run `node scripts/validate.mjs` with Node.js 24 or later and include the same information. Change only `catalog.json`. Keep game files, artwork, media and tests in your repository.
+
+### Permissions
+
+You retain ownership of your game. The [catalog’s MIT license](LICENSE) covers the catalog tools, tests and documentation. Listing a game gives no permission to redistribute or host it.
+
+If you request hosting on Take a Lantern, include nonexclusive, royalty-free permission to include the game in our public GitHub repositories, run and publish it on Take a Lantern and make necessary technical changes. Make sure you can grant those rights for the game and all its media.
 
 ## The catalog.json format
 
-[`catalog.json`](catalog.json) lists packages. Each package supplies its own games. Here’s a catalog with one package.
+[`catalog.json`](catalog.json) has one entry per package. For example, this entry covers both engines and every game in the Original Adventure Collection.
 
 ```json
 {
@@ -52,22 +57,123 @@ Follow the [publishing guide](docs/publishing.md) to build and attach `<package-
 
 | Field | Meaning |
 | --- | --- |
-| `version` | The catalog format version. Use `1`. |
-| `packages` | One entry per game package. Each key must match the `name` in that package’s `package.json`. |
-| `github` | The public repository in `owner/repository` form. You must attach the game package (`.tgz`) to a **public GitHub Release** in this repository. |
-| `release` | Use `"latest"` to follow the newest full GitHub Release with a matching package, or specify a release’s Git tag to pin it. |
+| `version` | Catalog format version. Use `1`. |
+| `packages` | Each key must match the `name` in the publisher’s `package.json`. |
+| `github` | Lowercase `owner/repository`. You must attach the package to a **public GitHub Release** in this repository. |
+| `release` | Use `"latest"` to follow updates or a release’s Git tag to pin one version. |
 | `asset` | For a pin only, the exact filename of the attached `.tgz` archive. |
-| `sha256` | For a pin only, the archive’s SHA-256 checksum as 64 lowercase hexadecimal characters. |
+| `sha256` | For a pin only, the archive’s SHA-256 checksum in 64 lowercase hexadecimal characters. |
 
-The package name tells the catalog which attachment to look for. In this example, the daily refresh looks for `original-adventure-collection-<version>.tgz`. It proposes the most recently published release with a matching attachment, skipping drafts and prereleases. The same repository can publish other packages under different names. See [how to pin a release](docs/development-releases.md#pin-one-release).
+The daily refresh finds the most recently published full release with a matching `<package-name>-<version>.tgz` attachment. It skips drafts, prereleases and unrelated packages in the same repository. The release must have exactly one matching archive with a GitHub SHA-256 digest.
 
-Every entry in the package’s `uai.listings` map points to a `listing.json` file. Each listing names its own engine. For example, the collection uses `original-adventure-collection/cave` for Colossal Cave and `original-adventure-collection/scott-free` for Scott Adams games. Both engines ship in the same archive and run independently.
+To update a game tracked by `"latest"`, publish a new package version. The refresh proposes the update without changing `catalog.json`.
+
+### Pin one release
+
+Copy the package record from the publisher’s `dist/release-review.json` under `catalog` into `packages`. Confirm the tag, filename and checksum match the public download. To follow updates again, set `release` to `"latest"` and remove `asset` and `sha256`.
 
 ### How the catalog finds *The Dragon’s Small Lair*
 
-1. [`catalog.json`](catalog.json) lists the `lantern-games` package and points to the latest release in [Anthony Wood’s kit adventures](https://github.com/twiddlingbits/aw-uai-kit-adventures). A catalog refresh records the exact release tag, archive filename and SHA-256 checksum in `resolved-catalog.json`.
-2. The package’s [`package.json`](https://github.com/twiddlingbits/aw-uai-kit-adventures/blob/main/package.json) lists four editions under `uai.listings`. The key `the-dragons-small-lair-thinking` points to [`the-dragons-small-lair-thinking/listing.json`](https://github.com/twiddlingbits/aw-uai-kit-adventures/blob/main/the-dragons-small-lair-thinking/listing.json).
-3. That listing gives the game its public ID, `dragon`, and edition, `thinking`. It names the engine `ai-adventure-kit/engine` and says the game requires an AI service.
-4. When you play, the host starts the engine with `module.aak.md` from the same folder as the listing. The AI Game Master uses that file to run the adventure.
+1. [`catalog.json`](catalog.json) names the `lantern-games` package. The refresh records the exact release, archive and checksum in `resolved-catalog.json`.
+2. The publisher’s [`package.json`](https://github.com/twiddlingbits/aw-uai-kit-adventures/blob/main/package.json) maps the key `the-dragons-small-lair-thinking` in `uai.listings` to [the game’s listing](https://github.com/twiddlingbits/aw-uai-kit-adventures/blob/main/the-dragons-small-lair-thinking/listing.json).
+3. The listing identifies the game as `dragon`, edition `thinking`. It names `ai-adventure-kit/engine`, requires an AI service and tells the host to open `module.aak.md` beside the listing.
 
-The [index generator](docs/publisher-validation.md#generate-the-uai-player-index) reads listings as data and groups games by engine. It produces `index.json` so players can search without downloading the games. The [maintainer guide](docs/maintaining.md) explains the checks for package updates, downloads and website links.
+## Publish a game
+
+Use Node.js 24 or later. Install UAI with `npm install --save-dev universal-adventure-interface` and install the kit your game uses. You can publish your game on GitHub without an npm account.
+
+### Game listings
+
+Declare each `listing.json` once in `package.json` under `uai.listings`. Include only editions you want listed. A key such as `harbor` belongs to its package. The combination of `id` and `edition` must be unique across the catalog.
+
+Each listing chooses its engine. For example, the Original Adventure Collection ships two independent engines, `original-adventure-collection/cave` and `original-adventure-collection/scott-free`.
+
+For a kit adventure, match `id` and `title` to the game source. Include `edition`, `engine`, `entry`, `requires`, `description`, `difficulty`, `duration` and `updated`.
+
+| Example listing | `engine` | `entry` | `requires` |
+| --- | --- | --- | --- |
+| [Classic](https://github.com/twiddlingbits/aw-uai-kit-adventures/blob/main/the-hollow-that-answers-classic/listing.json) | `classic-adventure-kit/engine` | `adventure.cak.json` | `[]` |
+| [Thinking](https://github.com/twiddlingbits/aw-uai-kit-adventures/blob/main/telling-the-bees-thinking/listing.json) | `ai-adventure-kit/engine` | `module.aak.md` | `["ai"]` |
+
+Describe the goal in 15–30 words without spoilers. Use playtests to estimate duration and select Easy, Moderate, Hard or Expert.
+
+### Dating an edition
+
+Set `updated` to the last change to the playable story, rules, puzzles or in-game media. Use a real date such as `"2026-12-27"`. Preserve known historical precision with `"1983"` or `"1983-08"`. Keep the existing date when only the packaging, listing copy, cover or engine changes.
+
+### Prepare the cover
+
+Place `cover.webp` beside each Classic or Thinking listing. Historical editions may omit it. Aim for a 16:9 landscape image, 768 × 432 pixels and 200 KB or less. Keep the subject near the center. Avoid lettering and spoilers. Check the crop on a phone.
+
+Credit the artist and source, document permissions and edits, and suggest short alt text in your submission. Identify generated artwork and keep the [prompt history](https://github.com/twiddlingbits/ai-adventure-kit/blob/main/authoring/ILLUSTRATIONS.md#keep-a-prompt-history) with the source.
+
+### Prepare the package
+
+Adapt this Classic example in your `package.json`. Supply your own game, tests and repository. Add `dist/` to `.gitignore`.
+
+```json
+{
+  "name": "harbor-games",
+  "version": "1.0.0",
+  "private": true,
+  "files": ["harbor-classic/listing.json", "harbor-classic/adventure.cak.json", "harbor-classic/cover.webp"],
+  "uai": { "listings": { "harbor": "./harbor-classic/listing.json" } },
+  "uaiRelease": { "github": "your-account/harbor-games" },
+  "scripts": {
+    "test": "node --test test/game.test.mjs",
+    "release:prepare": "npm test && npm pack --ignore-scripts --pack-destination dist",
+    "release": "uai release"
+  }
+}
+```
+
+`private` prevents accidental npm publication. The GitHub files are public. Include all playable media and compiled engine files. Keep tests, TypeScript source, credentials and private notes out of the archive.
+
+Under `uaiRelease`, set `packageDir` if the prepared package lives outside the repository root. The default `tagPrefix` is `v`. Use distinct prefixes for multiple packages in one repository. List additional credit or license files in `notices`.
+
+### Release on GitHub
+
+1. From your clean, committed checkout, run `npm run release`. Your `release:prepare` script runs locally with your permissions. Run it only on trusted source.
+2. Inspect the archive, `dist/release-review.json` and `dist/SHA256SUMS`. Test a fresh installation, including media and saved games.
+3. Push the reviewed commit to the default branch. Sign in with the [GitHub CLI](https://cli.github.com/) and run `npm run release -- --draft` to upload the verified files as a draft.
+4. Review the tag, commit, attachments and notices on GitHub. Choose **Publish release**. Verify the download and checksum while signed out, then [submit your adventure](#submit-an-adventure). Give each subsequent release a new version.
+
+## Maintain the catalog
+
+Use Node.js 24 or later and Python 3 in a trusted catalog checkout. Run `node scripts/validate.mjs` and `node --test tests/*.test.mjs`. Check a proposed submission from this checkout with `node scripts/validate.mjs ../candidate`. The catalog reads package data without running publisher code.
+
+### Check a game package
+
+For Classic and Thinking games, compare the publisher source with a separately verified extraction of the archive.
+
+```sh
+node scripts/validate-publisher.mjs ../your-game ../extracted/package
+```
+
+Omit the last path to check just the source. The validator checks the listing, entry, cover, media references and file hashes. Publishers test playability and fix game issues.
+
+### Refresh the catalog
+
+For the initial refresh, choose a new output folder outside the repository.
+
+```sh
+node scripts/refresh.mjs ../refresh
+```
+
+This downloads archives into `../refresh/archives/` and writes two files. `resolved-catalog.json` records exact releases and checksums. `index.json` lets players search without downloading games. It groups editions by engine under Thinking, Classic or Original, preserving package and listing order within each group.
+
+### Generate the UAI player index
+
+The first refresh omits download and website links. To rebuild the index from verified archives, use a new output filename.
+
+```sh
+node scripts/public-index.mjs ../refresh/archives ../refresh/checked-index.json
+```
+
+Append each approved archive’s full SHA-256 to allow downloads of that package. Append `--hosted=dragon/thinking` for a verified website link, using the actual game ID and edition. Hosts independently decide which engines to run.
+
+Check the result with a clean UAI installation. Commit the reviewed index as `index.json` alongside `resolved-catalog.json`. Keep the archives outside Git.
+
+For later updates, run `node scripts/refresh.mjs ../next-refresh --previous=index.json`. A download approval requires the same publisher, package and checksum. Website links carry forward only when the publisher, package, game key, public edition and engine still match.
+
+The [daily workflow](.github/workflows/refresh.yml) needs permission to open pull requests. Review changed listings and approvals before merging. A changed archive requires a new download approval.
