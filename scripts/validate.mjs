@@ -1,3 +1,4 @@
+import { selections } from './catalog.mjs';
 import { lstatSync, readFileSync, readdirSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { prepare } from "ai-adventure-kit";
@@ -125,9 +126,7 @@ export async function validate(root, { submission = false } = {}) {
     "Missing or incorrectly capitalized catalog.json");
   check(!names.some(name => engines.includes(name.toLowerCase())), "Use top-level game folders");
   const budget = { bytes: 0 };
-  const selection = read(join(root, "catalog.json"), 65_536, budget);
-  check(selection && Object.keys(selection).length === 2 && engines.every(engine => Array.isArray(selection[engine])),
-    "Expected classic and thinking lists in catalog.json");
+  const selection = selections(read(join(root, "catalog.json"), 65_536, budget));
   for (const engine of engines) {
     const list = selection[engine];
     const suffix = "-" + engine;
@@ -154,7 +153,7 @@ export async function validate(root, { submission = false } = {}) {
     }
   }
   check(selection.classic.length + selection.thinking.length, "Empty catalog");
-  return { classic: selection.classic.length, thinking: selection.thinking.length };
+  return { classic: selection.classic.length, thinking: selection.thinking.length, original: selection.original.length };
 }
 
 if (import.meta.main) {
@@ -162,7 +161,7 @@ if (import.meta.main) {
     const [root = ".", mode, ...rest] = process.argv.slice(2);
     check((!mode || mode === "--submission") && !rest.length, "Expected [catalog directory] [--submission]");
     const summary = await validate(resolve(root), { submission: mode === "--submission" });
-    console.log(`Validated the catalog with ${summary.classic} Classic and ${summary.thinking} Thinking entries.`);
+    console.log(`Validated the catalog with ${summary.classic} Classic, ${summary.thinking} Thinking and ${summary.original} Original entries.`);
     console.log("Run Classic walkthroughs in Classic Adventure Kit and rehearse Thinking scenarios separately with a Game Master.");
   } catch (error) {
     // Keep candidate text on one log line, including on GitHub Actions.

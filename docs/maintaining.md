@@ -7,7 +7,7 @@ Authors follow the [submission checklist](contributing.md). We review their game
 - [ ] Check that the author confirmed the [submission permissions](contributing.md#permissions). Preserve credits and license notices with each game.
 - [ ] Review the playtest notes and try the game ourselves, including a failed attempt and recovery.
 - [ ] For Classic, review the source and every import before running it. Check the game ID against the folder name. Supply a walkthrough if the author has none. Run it against each edition and register the approved game on the website. The catalog workflow only reads submitted files as data.
-- [ ] Add the full folder name to the matching list in [`catalog.json`](../catalog.json). Run the [catalog checks](#check-the-proposed-merge) before merging. Keep useful regression cases with the game.
+- [ ] Review the [card](adventure-cards.md). Select the game by package and selector on the appropriate shelf in [`catalog.json`](../catalog.json). Run the [catalog checks](#check-the-proposed-merge) before merging. Keep useful regression cases with the game.
 - [ ] Test the listing, cover, opening, media and saves in a website preview. Publish approved games in a separate release and verify them on the live site.
 
 ### Check the proposed merge

@@ -1,3 +1,4 @@
+import { selections } from './catalog.mjs';
 import { execFileSync } from "node:child_process";
 import { resolve } from "node:path";
 
@@ -28,9 +29,9 @@ function menu(directory) {
   return JSON.parse(execFileSync("git", ["-C", directory, "show", "HEAD:catalog.json"],
     { encoding: "utf8", maxBuffer: 65_536 }));
 }
-const before = menu(base);
-const after = menu(candidate);
-for (const engine of ["classic", "thinking"]) {
+const before = selections(menu(base));
+const after = selections(menu(candidate));
+for (const engine of ["classic", "thinking", "original"]) {
   if (!Array.isArray(after[engine]) || before[engine].some(name => !after[engine].includes(name)))
     throw Error("Keep existing catalog entries when submitting an adventure.");
 }

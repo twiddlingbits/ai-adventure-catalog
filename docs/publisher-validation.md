@@ -33,7 +33,7 @@ Require `updated` in a published listing. Record the last change to the playable
 
 ## Local Take a Lantern catalog
 
-[The local catalog](../catalog.local.json) lists ten editions on two shelves. Each pointer names a reviewed package and a selector in its `uai.listings`. The package name identifies the local installation. It does not imply that the publisher distributes the game on npm. The publisher supplies the listing, edition ID and game files. The host supplies the approved engine installation and controls where it runs.
+[The catalog](../catalog.json) lists ten editions on three shelves, Thinking, Classic and Original. Each pointer names a reviewed package and a selector in its `uai.listings`. The package name identifies the local installation. It does not imply that the publisher distributes the game on npm. The publisher supplies the listing, edition ID and game files. The host supplies the approved engine installation and controls where it runs.
 
 The isolated `codex/tal-uai-player` site reads this file on the next request and validates the complete replacement. To check an edit without changing the shared preview, use a disposable copy as `TAL_CATALOG` and select another port. Remove one pointer or reorder entries. Confirm the menu changes without a new build and a duplicate or unknown entry leaves the previous list intact. Never include a source folder, secret, script or engine approval here.
 

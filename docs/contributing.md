@@ -31,7 +31,7 @@ If you used `create`, copy just the files listed above. Leave `node_modules/`, `
 
 ## Example `listing.json`
 
-Save your cover as `cover.webp` beside `listing.json`. Take a Lantern finds it by filename, so leave it out of the JSON. We recommend **768 × 432 pixels** (16∶9) and 200 KB or less.
+Save your cover as `cover.webp` beside `listing.json`. Take a Lantern finds it by filename, so leave it out of the JSON. See the [cover guide](adventure-cards.md#prepare-the-cover) for source artwork and web sizes.
 
 Describe the game without giving away the solution. Set `difficulty` to `Easy`, `Moderate`, `Hard` or `Expert`. Use `duration` for the estimated playing time.
 
